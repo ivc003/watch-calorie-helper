@@ -105,7 +105,7 @@ export function TimelineChart({ projection, units }: { projection: Projection; u
               x={today}
               stroke="var(--c-text-2)"
               strokeDasharray="2 3"
-              label={{ value: 'Today', position: 'top', fill: 'var(--c-text-2)', fontSize: 12 }}
+              label={{ value: 'Today', position: 'insideTopRight', fill: 'var(--c-text-2)', fontSize: 12 }}
             />
           )}
           <Line

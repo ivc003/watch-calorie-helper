@@ -3,7 +3,7 @@
  *   npm run screenshots            (builds, starts `vite preview`, writes docs/screenshots/*.png)
  *   npm run screenshots -- quiz    (only shots whose name contains "quiz")
  */
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 import { chromium, type Locator, type Page } from 'playwright';
 
@@ -168,9 +168,12 @@ async function main() {
     }
     await browser.close();
   } finally {
-    server.kill();
+    // Kill the whole tree (npx -> node vite). On Windows this must run before the shell exits,
+    // otherwise the vite child is orphaned and keeps the port and Vite's preview lock.
     if (process.platform === 'win32' && server.pid) {
-      spawn('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' });
+      spawnSync('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' });
+    } else {
+      server.kill();
     }
   }
 }
