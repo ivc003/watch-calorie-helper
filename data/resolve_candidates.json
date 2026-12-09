@@ -1,0 +1,3408 @@
+{
+ "jasmine_rice_cooked": [
+  {
+   "fdcId": 169708,
+   "description": "Rice, white, long-grain, parboiled, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 169759,
+   "description": "Rice, white, long-grain, parboiled, unenriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 168878,
+   "description": "Rice, white, long-grain, regular, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  },
+  {
+   "fdcId": 169753,
+   "description": "Rice, white, long-grain, regular, cooked, enriched, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  },
+  {
+   "fdcId": 168935,
+   "description": "Rice, white, long-grain, regular, cooked, unenriched, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  }
+ ],
+ "white_rice_raw": [
+  {
+   "fdcId": 168877,
+   "description": "Rice, white, long-grain, regular, raw, enriched",
+   "dataType": "SR Legacy",
+   "kcal": 365
+  },
+  {
+   "fdcId": 2512381,
+   "description": "Rice, white, long grain, unenriched, raw",
+   "dataType": "Foundation",
+   "kcal": 370
+  },
+  {
+   "fdcId": 168879,
+   "description": "Rice, white, medium-grain, raw, enriched",
+   "dataType": "SR Legacy",
+   "kcal": 360
+  },
+  {
+   "fdcId": 169708,
+   "description": "Rice, white, long-grain, parboiled, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 169707,
+   "description": "Rice, white, long-grain, parboiled, enriched, dry",
+   "dataType": "SR Legacy",
+   "kcal": 374
+  }
+ ],
+ "brown_rice_cooked": [
+  {
+   "fdcId": 2512380,
+   "description": "Rice, brown, long grain, unenriched, raw",
+   "dataType": "Foundation",
+   "kcal": 368
+  },
+  {
+   "fdcId": 169704,
+   "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 169708,
+   "description": "Rice, white, long-grain, parboiled, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 169759,
+   "description": "Rice, white, long-grain, parboiled, unenriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 123
+  },
+  {
+   "fdcId": 168878,
+   "description": "Rice, white, long-grain, regular, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  }
+ ],
+ "rolled_oats": [
+  {
+   "fdcId": 173904,
+   "description": "Cereals, oats, regular and quick, not fortified, dry",
+   "dataType": "SR Legacy",
+   "kcal": 379
+  },
+  {
+   "fdcId": 171661,
+   "description": "Cereals, oats, instant, fortified, plain, dry",
+   "dataType": "SR Legacy",
+   "kcal": 362
+  },
+  {
+   "fdcId": 172989,
+   "description": "Cereals, QUAKER, Quick Oats, Dry",
+   "dataType": "SR Legacy",
+   "kcal": 371
+  },
+  {
+   "fdcId": 174640,
+   "description": "Cereals, QUAKER, Quick Oats with Iron, Dry",
+   "dataType": "SR Legacy",
+   "kcal": 371
+  },
+  {
+   "fdcId": 171664,
+   "description": "Cereals, oats, instant, fortified, with cinnamon and spice, dry",
+   "dataType": "SR Legacy",
+   "kcal": 369
+  }
+ ],
+ "semolina": [
+  {
+   "fdcId": 169715,
+   "description": "Semolina, enriched",
+   "dataType": "SR Legacy",
+   "kcal": 360
+  },
+  {
+   "fdcId": 168933,
+   "description": "Semolina, unenriched",
+   "dataType": "SR Legacy",
+   "kcal": 360
+  },
+  {
+   "fdcId": 2003589,
+   "description": "Flour, semolina, fine",
+   "dataType": "Foundation",
+   "kcal": 366
+  },
+  {
+   "fdcId": 2003588,
+   "description": "Flour, semolina, coarse and semi-coarse",
+   "dataType": "Foundation",
+   "kcal": 365
+  },
+  {
+   "fdcId": 172024,
+   "description": "Pasta, whole grain, 51% whole wheat, remaining enriched semolina, cooked (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 156
+  }
+ ],
+ "all_purpose_flour": [
+  {
+   "fdcId": 168894,
+   "description": "Wheat flour, white, all-purpose, enriched, bleached",
+   "dataType": "SR Legacy",
+   "kcal": 364
+  },
+  {
+   "fdcId": 789890,
+   "description": "Flour, wheat, all-purpose, enriched, bleached",
+   "dataType": "Foundation",
+   "kcal": 366
+  },
+  {
+   "fdcId": 168936,
+   "description": "Wheat flour, white, all-purpose, enriched, unbleached",
+   "dataType": "SR Legacy",
+   "kcal": 364
+  },
+  {
+   "fdcId": 169754,
+   "description": "Wheat flour, white, all-purpose, enriched, calcium-fortified",
+   "dataType": "SR Legacy",
+   "kcal": 364
+  },
+  {
+   "fdcId": 168895,
+   "description": "Wheat flour, white, all-purpose, self-rising, enriched",
+   "dataType": "SR Legacy",
+   "kcal": 354
+  }
+ ],
+ "whole_wheat_bread": [
+  {
+   "fdcId": 172688,
+   "description": "Bread, whole-wheat, commercially prepared",
+   "dataType": "SR Legacy",
+   "kcal": 252
+  },
+  {
+   "fdcId": 172689,
+   "description": "Bread, whole-wheat, commercially prepared, toasted",
+   "dataType": "SR Legacy",
+   "kcal": 306
+  },
+  {
+   "fdcId": 174077,
+   "description": "Bread, naan, whole wheat, commercially prepared, refrigerated",
+   "dataType": "SR Legacy",
+   "kcal": 286
+  },
+  {
+   "fdcId": 174076,
+   "description": "Bread, paratha, whole wheat, commercially prepared, frozen",
+   "dataType": "SR Legacy",
+   "kcal": 326
+  },
+  {
+   "fdcId": 174075,
+   "description": "Bread, chapati or roti, whole wheat, commercially prepared, frozen",
+   "dataType": "SR Legacy",
+   "kcal": 299
+  }
+ ],
+ "flour_tortilla": [
+  {
+   "fdcId": 175037,
+   "description": "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+   "dataType": "SR Legacy",
+   "kcal": 306
+  },
+  {
+   "fdcId": 167535,
+   "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+   "dataType": "SR Legacy",
+   "kcal": 297
+  },
+  {
+   "fdcId": 173242,
+   "description": "Tortillas, ready-to-bake or -fry, flour, without added calcium",
+   "dataType": "SR Legacy",
+   "kcal": 325
+  },
+  {
+   "fdcId": 175036,
+   "description": "Tortillas, ready-to-bake or -fry, corn",
+   "dataType": "SR Legacy",
+   "kcal": 218
+  },
+  {
+   "fdcId": 174081,
+   "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+   "dataType": "SR Legacy",
+   "kcal": 310
+  }
+ ],
+ "corn_tortilla": [
+  {
+   "fdcId": 175036,
+   "description": "Tortillas, ready-to-bake or -fry, corn",
+   "dataType": "SR Legacy",
+   "kcal": 218
+  },
+  {
+   "fdcId": 173241,
+   "description": "Tortillas, ready-to-bake or -fry, corn, without added salt",
+   "dataType": "SR Legacy",
+   "kcal": 222
+  },
+  {
+   "fdcId": 175037,
+   "description": "Tortillas, ready-to-bake or -fry, flour, refrigerated",
+   "dataType": "SR Legacy",
+   "kcal": 306
+  },
+  {
+   "fdcId": 174081,
+   "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+   "dataType": "SR Legacy",
+   "kcal": 310
+  },
+  {
+   "fdcId": 167535,
+   "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+   "dataType": "SR Legacy",
+   "kcal": 297
+  }
+ ],
+ "rice_noodles_cooked": [
+  {
+   "fdcId": 168914,
+   "description": "Rice noodles, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 108
+  },
+  {
+   "fdcId": 169742,
+   "description": "Rice noodles, dry",
+   "dataType": "SR Legacy",
+   "kcal": 364
+  },
+  {
+   "fdcId": 169732,
+   "description": "Noodles, egg, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 138
+  },
+  {
+   "fdcId": 168907,
+   "description": "Noodles, japanese, soba, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 99
+  },
+  {
+   "fdcId": 168909,
+   "description": "Noodles, japanese, somen, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 131
+  }
+ ],
+ "wheat_noodles_cooked": [
+  {
+   "fdcId": 169737,
+   "description": "Pasta, cooked, enriched, without added salt",
+   "dataType": "SR Legacy",
+   "kcal": 158
+  },
+  {
+   "fdcId": 168928,
+   "description": "Pasta, cooked, unenriched, without added salt",
+   "dataType": "SR Legacy",
+   "kcal": 158
+  },
+  {
+   "fdcId": 169751,
+   "description": "Pasta, cooked, enriched, with added salt",
+   "dataType": "SR Legacy",
+   "kcal": 157
+  },
+  {
+   "fdcId": 168926,
+   "description": "Noodles, egg, unenriched, cooked, without added salt",
+   "dataType": "SR Legacy",
+   "kcal": 138
+  },
+  {
+   "fdcId": 172014,
+   "description": "Pasta, cooked, unenriched, with added salt",
+   "dataType": "SR Legacy",
+   "kcal": 157
+  }
+ ],
+ "potato": [
+  {
+   "fdcId": 170026,
+   "description": "Potatoes, flesh and skin, raw",
+   "dataType": "SR Legacy",
+   "kcal": 77
+  },
+  {
+   "fdcId": 170029,
+   "description": "Potatoes, red, flesh and skin, raw",
+   "dataType": "SR Legacy",
+   "kcal": 70
+  },
+  {
+   "fdcId": 170028,
+   "description": "Potatoes, white, flesh and skin, raw",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 2346404,
+   "description": "Sweet potatoes, orange flesh, without skin, raw",
+   "dataType": "Foundation",
+   "kcal": 77
+  },
+  {
+   "fdcId": 170111,
+   "description": "Potatoes, baked, flesh and skin, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 93
+  }
+ ],
+ "sweet_potato": [
+  {
+   "fdcId": 168016,
+   "description": "Sweet Potato puffs, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 161
+  },
+  {
+   "fdcId": 168482,
+   "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 86
+  },
+  {
+   "fdcId": 168015,
+   "description": "Sweet Potatoes, french fried, crosscut, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 209
+  },
+  {
+   "fdcId": 170047,
+   "description": "Potato puffs, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 178
+  },
+  {
+   "fdcId": 170453,
+   "description": "Potatoes, o'brien, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 76
+  }
+ ],
+ "urad_dal": [
+  {
+   "fdcId": 174259,
+   "description": "Mungo beans, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  },
+  {
+   "fdcId": 175256,
+   "description": "Mungo beans, mature seeds, cooked, boiled, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 105
+  },
+  {
+   "fdcId": 172427,
+   "description": "Mungo beans, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 105
+  },
+  {
+   "fdcId": 173727,
+   "description": "Beans, adzuki, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 329
+  },
+  {
+   "fdcId": 173734,
+   "description": "Beans, black, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  }
+ ],
+ "moong_dal": [
+  {
+   "fdcId": 174256,
+   "description": "Mung beans, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 347
+  },
+  {
+   "fdcId": 169957,
+   "description": "Mung beans, mature seeds, sprouted, raw",
+   "dataType": "SR Legacy",
+   "kcal": 30
+  },
+  {
+   "fdcId": 175255,
+   "description": "Mung beans, mature seeds, cooked, boiled, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 105
+  },
+  {
+   "fdcId": 173727,
+   "description": "Beans, adzuki, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 329
+  },
+  {
+   "fdcId": 173734,
+   "description": "Beans, black, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  }
+ ],
+ "red_lentils": [
+  {
+   "fdcId": 174284,
+   "description": "Lentils, pink or red, raw",
+   "dataType": "SR Legacy",
+   "kcal": 358
+  },
+  {
+   "fdcId": 174675,
+   "description": "Grapefruit, raw, pink and red, Florida",
+   "dataType": "SR Legacy",
+   "kcal": 30
+  },
+  {
+   "fdcId": 172420,
+   "description": "Lentils, raw",
+   "dataType": "SR Legacy",
+   "kcal": 352
+  },
+  {
+   "fdcId": 174673,
+   "description": "Grapefruit, raw, pink and red, all areas",
+   "dataType": "SR Legacy",
+   "kcal": 42
+  },
+  {
+   "fdcId": 174674,
+   "description": "Grapefruit, raw, pink and red, California and Arizona",
+   "dataType": "SR Legacy",
+   "kcal": 37
+  }
+ ],
+ "lentils_cooked": [
+  {
+   "fdcId": 172421,
+   "description": "Lentils, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 116
+  },
+  {
+   "fdcId": 175254,
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 114
+  },
+  {
+   "fdcId": 172424,
+   "description": "Lupins, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 119
+  },
+  {
+   "fdcId": 172426,
+   "description": "Mothbeans, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 117
+  },
+  {
+   "fdcId": 173728,
+   "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 128
+  }
+ ],
+ "chickpeas_canned_drained": [
+  {
+   "fdcId": 2644288,
+   "description": "Chickpeas (garbanzo beans, bengal gram), canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 133
+  },
+  {
+   "fdcId": 173800,
+   "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+   "dataType": "SR Legacy",
+   "kcal": 139
+  },
+  {
+   "fdcId": 173801,
+   "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water",
+   "dataType": "SR Legacy",
+   "kcal": 138
+  },
+  {
+   "fdcId": 175206,
+   "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, solids and liquids",
+   "dataType": "SR Legacy",
+   "kcal": 88
+  },
+  {
+   "fdcId": 2644282,
+   "description": "Chickpeas, (garbanzo beans, bengal gram), dry",
+   "dataType": "Foundation",
+   "kcal": 372
+  }
+ ],
+ "kidney_beans_canned_drained": [
+  {
+   "fdcId": 174285,
+   "description": "Beans, kidney, red, mature seeds, canned, drained solids",
+   "dataType": "SR Legacy",
+   "kcal": 124
+  },
+  {
+   "fdcId": 175243,
+   "description": "Beans, kidney, red, mature seeds, canned, drained solids, rinsed in tap water",
+   "dataType": "SR Legacy",
+   "kcal": 121
+  },
+  {
+   "fdcId": 175195,
+   "description": "Beans, kidney, red, mature seeds, canned, solids and liquids",
+   "dataType": "SR Legacy",
+   "kcal": 81
+  },
+  {
+   "fdcId": 170079,
+   "description": "Beans, mung, mature seeds, sprouted, canned, drained solids",
+   "dataType": "SR Legacy",
+   "kcal": 12
+  },
+  {
+   "fdcId": 175245,
+   "description": "Beans, kidney, red, mature seeds, canned, solids and liquid, low sodium",
+   "dataType": "SR Legacy",
+   "kcal": 81
+  }
+ ],
+ "edamame": [
+  {
+   "fdcId": 168411,
+   "description": "Edamame, frozen, prepared",
+   "dataType": "SR Legacy",
+   "kcal": 121
+  },
+  {
+   "fdcId": 2758981,
+   "description": "Edamame, frozen, prepared",
+   "dataType": "Foundation",
+   "kcal": 48
+  },
+  {
+   "fdcId": 168410,
+   "description": "Edamame, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 109
+  },
+  {
+   "fdcId": 173345,
+   "description": "Corn dogs, frozen, prepared",
+   "dataType": "SR Legacy",
+   "kcal": 250
+  },
+  {
+   "fdcId": 173333,
+   "description": "Lasagna, cheese, frozen, prepared",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  }
+ ],
+ "firm_tofu": [
+  {
+   "fdcId": 172475,
+   "description": "Tofu, raw, firm, prepared with calcium sulfate",
+   "dataType": "SR Legacy",
+   "kcal": 144
+  },
+  {
+   "fdcId": 172448,
+   "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+   "dataType": "SR Legacy",
+   "kcal": 78
+  },
+  {
+   "fdcId": 174304,
+   "description": "Tofu, fried, prepared with calcium sulfate",
+   "dataType": "SR Legacy",
+   "kcal": 270
+  },
+  {
+   "fdcId": 172476,
+   "description": "Tofu, raw, regular, prepared with calcium sulfate",
+   "dataType": "SR Legacy",
+   "kcal": 76
+  },
+  {
+   "fdcId": 174303,
+   "description": "Tofu, dried-frozen (koyadofu), prepared with calcium sulfate",
+   "dataType": "SR Legacy",
+   "kcal": 470
+  }
+ ],
+ "soymilk": [
+  {
+   "fdcId": 175223,
+   "description": "SILK Unsweetened, soymilk",
+   "dataType": "SR Legacy",
+   "kcal": 33
+  },
+  {
+   "fdcId": 175215,
+   "description": "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D",
+   "dataType": "SR Legacy",
+   "kcal": 33
+  },
+  {
+   "fdcId": 173768,
+   "description": "Soymilk, original and vanilla, light, unsweetened, with added calcium, vitamins A and D",
+   "dataType": "SR Legacy",
+   "kcal": 34
+  },
+  {
+   "fdcId": 173776,
+   "description": "SILK Chai, soymilk",
+   "dataType": "SR Legacy",
+   "kcal": 53
+  },
+  {
+   "fdcId": 173770,
+   "description": "SILK Chocolate, soymilk",
+   "dataType": "SR Legacy",
+   "kcal": 58
+  }
+ ],
+ "chicken_breast": [
+  {
+   "fdcId": 171052,
+   "description": "Chicken, broilers or fryers, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 119
+  },
+  {
+   "fdcId": 171077,
+   "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 120
+  },
+  {
+   "fdcId": 171073,
+   "description": "Chicken, broilers or fryers, back, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 137
+  },
+  {
+   "fdcId": 173619,
+   "description": "Chicken, broilers or fryers, leg, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 120
+  },
+  {
+   "fdcId": 173623,
+   "description": "Chicken, broilers or fryers, neck, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 154
+  }
+ ],
+ "chicken_thigh": [
+  {
+   "fdcId": 173627,
+   "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 121
+  },
+  {
+   "fdcId": 171052,
+   "description": "Chicken, broilers or fryers, meat only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 119
+  },
+  {
+   "fdcId": 172385,
+   "description": "Chicken, broilers or fryers, thigh, meat and skin, raw",
+   "dataType": "SR Legacy",
+   "kcal": 221
+  },
+  {
+   "fdcId": 172387,
+   "description": "Chicken, broilers or fryers, thigh, meat only, cooked, fried",
+   "dataType": "SR Legacy",
+   "kcal": 218
+  },
+  {
+   "fdcId": 172388,
+   "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+   "dataType": "SR Legacy",
+   "kcal": 179
+  }
+ ],
+ "ground_turkey": [
+  {
+   "fdcId": 172850,
+   "description": "Turkey, ground, 93% lean, 7% fat, raw",
+   "dataType": "SR Legacy",
+   "kcal": 150
+  },
+  {
+   "fdcId": 2514747,
+   "description": "Turkey, ground, 93% lean/ 7% fat, raw",
+   "dataType": "Foundation",
+   "kcal": 158
+  },
+  {
+   "fdcId": 174492,
+   "description": "Turkey, ground, 93% lean, 7% fat, patties, broiled",
+   "dataType": "SR Legacy",
+   "kcal": 207
+  },
+  {
+   "fdcId": 173110,
+   "description": "Beef, ground, 93% lean meat / 7% fat, raw",
+   "dataType": "SR Legacy",
+   "kcal": 152
+  },
+  {
+   "fdcId": 172851,
+   "description": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
+   "dataType": "SR Legacy",
+   "kcal": 213
+  }
+ ],
+ "beef_flank": [
+  {
+   "fdcId": 168609,
+   "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 149
+  },
+  {
+   "fdcId": 174777,
+   "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, select, raw",
+   "dataType": "SR Legacy",
+   "kcal": 137
+  },
+  {
+   "fdcId": 173078,
+   "description": "Beef, New Zealand, imported, flank, separable lean only, raw",
+   "dataType": "SR Legacy",
+   "kcal": 142
+  },
+  {
+   "fdcId": 174776,
+   "description": "Beef, flank, steak, separable lean only, trimmed to 0\" fat, all grades, raw",
+   "dataType": "SR Legacy",
+   "kcal": 141
+  },
+  {
+   "fdcId": 169433,
+   "description": "Beef, flank, steak, separable lean and fat, trimmed to 0\" fat, choice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 165
+  }
+ ],
+ "ground_pork": [
+  {
+   "fdcId": 167902,
+   "description": "Pork, fresh, ground, raw",
+   "dataType": "SR Legacy",
+   "kcal": 263
+  },
+  {
+   "fdcId": 2514745,
+   "description": "Pork, ground, raw",
+   "dataType": "Foundation",
+   "kcal": 233
+  },
+  {
+   "fdcId": 167903,
+   "description": "Pork, fresh, ground, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 297
+  },
+  {
+   "fdcId": 167811,
+   "description": "Pork, fresh, backfat, raw",
+   "dataType": "SR Legacy",
+   "kcal": 812
+  },
+  {
+   "fdcId": 167812,
+   "description": "Pork, fresh, belly, raw",
+   "dataType": "SR Legacy",
+   "kcal": 518
+  }
+ ],
+ "salmon": [
+  {
+   "fdcId": 175167,
+   "description": "Fish, salmon, Atlantic, farmed, raw",
+   "dataType": "SR Legacy",
+   "kcal": 208
+  },
+  {
+   "fdcId": 2684441,
+   "description": "Fish, salmon, Atlantic, farm raised, raw",
+   "dataType": "Foundation",
+   "kcal": 203
+  },
+  {
+   "fdcId": 173686,
+   "description": "Fish, salmon, Atlantic, wild, raw",
+   "dataType": "SR Legacy",
+   "kcal": 142
+  },
+  {
+   "fdcId": 173715,
+   "description": "Fish, salmon, coho, farmed, raw",
+   "dataType": "SR Legacy",
+   "kcal": 160
+  },
+  {
+   "fdcId": 175168,
+   "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+   "dataType": "SR Legacy",
+   "kcal": 206
+  }
+ ],
+ "cod": [
+  {
+   "fdcId": 171955,
+   "description": "Fish, cod, Atlantic, raw",
+   "dataType": "SR Legacy",
+   "kcal": 82
+  },
+  {
+   "fdcId": 2684444,
+   "description": "Fish, cod, Atlantic, wild caught, raw",
+   "dataType": "Foundation",
+   "kcal": 70
+  },
+  {
+   "fdcId": 174190,
+   "description": "Fish, cod, Atlantic, dried and salted",
+   "dataType": "SR Legacy",
+   "kcal": 290
+  },
+  {
+   "fdcId": 174192,
+   "description": "Fish, croaker, Atlantic, raw",
+   "dataType": "SR Legacy",
+   "kcal": 104
+  },
+  {
+   "fdcId": 175116,
+   "description": "Fish, herring, Atlantic, raw",
+   "dataType": "SR Legacy",
+   "kcal": 158
+  }
+ ],
+ "shrimp": [
+  {
+   "fdcId": 175179,
+   "description": "Crustaceans, shrimp, raw",
+   "dataType": "SR Legacy",
+   "kcal": 85
+  },
+  {
+   "fdcId": 2684443,
+   "description": "Crustaceans, shrimp, farm raised, raw",
+   "dataType": "Foundation",
+   "kcal": 76
+  },
+  {
+   "fdcId": 175180,
+   "description": "Crustaceans, shrimp, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 99
+  },
+  {
+   "fdcId": 174204,
+   "description": "Crustaceans, crab, blue, raw",
+   "dataType": "SR Legacy",
+   "kcal": 87
+  },
+  {
+   "fdcId": 171968,
+   "description": "Crustaceans, crab, dungeness, raw",
+   "dataType": "SR Legacy",
+   "kcal": 86
+  }
+ ],
+ "egg": [
+  {
+   "fdcId": 171287,
+   "description": "Egg, whole, raw, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 143
+  },
+  {
+   "fdcId": 172189,
+   "description": "Egg, duck, whole, fresh, raw",
+   "dataType": "SR Legacy",
+   "kcal": 185
+  },
+  {
+   "fdcId": 172190,
+   "description": "Egg, goose, whole, fresh, raw",
+   "dataType": "SR Legacy",
+   "kcal": 185
+  },
+  {
+   "fdcId": 172191,
+   "description": "Egg, quail, whole, fresh, raw",
+   "dataType": "SR Legacy",
+   "kcal": 158
+  },
+  {
+   "fdcId": 172192,
+   "description": "Egg, turkey, whole, fresh, raw",
+   "dataType": "SR Legacy",
+   "kcal": 171
+  }
+ ],
+ "greek_yogurt": [
+  {
+   "fdcId": 170903,
+   "description": "Yogurt, Greek, plain, lowfat",
+   "dataType": "SR Legacy",
+   "kcal": 73
+  },
+  {
+   "fdcId": 330137,
+   "description": "Yogurt, Greek, plain, nonfat",
+   "dataType": "Foundation",
+   "kcal": 61
+  },
+  {
+   "fdcId": 171300,
+   "description": "Yogurt, Greek, strawberry, lowfat",
+   "dataType": "SR Legacy",
+   "kcal": 105
+  },
+  {
+   "fdcId": 170907,
+   "description": "Yogurt, Greek, vanilla, lowfat",
+   "dataType": "SR Legacy",
+   "kcal": 95
+  },
+  {
+   "fdcId": 171312,
+   "description": "Yogurt, Greek, nonfat, plain, CHOBANI",
+   "dataType": "SR Legacy",
+   "kcal": 54
+  }
+ ],
+ "plain_yogurt": [
+  {
+   "fdcId": 170886,
+   "description": "Yogurt, plain, low fat",
+   "dataType": "SR Legacy",
+   "kcal": 63
+  },
+  {
+   "fdcId": 170888,
+   "description": "Yogurt, vanilla, low fat.",
+   "dataType": "SR Legacy",
+   "kcal": 85
+  },
+  {
+   "fdcId": 168090,
+   "description": "Babyfood, banana juice with low fat yogurt",
+   "dataType": "SR Legacy",
+   "kcal": 86
+  },
+  {
+   "fdcId": 2647437,
+   "description": "Yogurt, plain, nonfat",
+   "dataType": "Foundation",
+   "kcal": 50
+  },
+  {
+   "fdcId": 168091,
+   "description": "Babyfood, mixed fruit juice with low fat yogurt",
+   "dataType": "SR Legacy",
+   "kcal": 74
+  }
+ ],
+ "milk": [
+  {
+   "fdcId": 171267,
+   "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+   "dataType": "SR Legacy",
+   "kcal": 50
+  },
+  {
+   "fdcId": 746778,
+   "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+   "dataType": "Foundation",
+   "kcal": 50
+  },
+  {
+   "fdcId": 172205,
+   "description": "Milk, reduced fat, fluid, 2% milkfat, without added vitamin A and vitamin D",
+   "dataType": "SR Legacy",
+   "kcal": 50
+  },
+  {
+   "fdcId": 170870,
+   "description": "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids and vitamin A and vitamin D",
+   "dataType": "SR Legacy",
+   "kcal": 51
+  },
+  {
+   "fdcId": 172193,
+   "description": "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids, without added vitamin A",
+   "dataType": "SR Legacy",
+   "kcal": 56
+  }
+ ],
+ "feta": [
+  {
+   "fdcId": 173420,
+   "description": "Cheese, feta",
+   "dataType": "SR Legacy",
+   "kcal": 265
+  },
+  {
+   "fdcId": 2259796,
+   "description": "Cheese, feta, whole milk, crumbled",
+   "dataType": "Foundation",
+   "kcal": 273
+  },
+  {
+   "fdcId": 169081,
+   "description": "Cheese spread, cream cheese base",
+   "dataType": "SR Legacy",
+   "kcal": 295
+  },
+  {
+   "fdcId": 167944,
+   "description": "Bread, cheese",
+   "dataType": "SR Legacy",
+   "kcal": 408
+  },
+  {
+   "fdcId": 172175,
+   "description": "Cheese, blue",
+   "dataType": "SR Legacy",
+   "kcal": 353
+  }
+ ],
+ "cheddar": [
+  {
+   "fdcId": 328637,
+   "description": "Cheese, cheddar",
+   "dataType": "Foundation",
+   "kcal": 408
+  },
+  {
+   "fdcId": 169901,
+   "description": "Cheese, american cheddar, imitation",
+   "dataType": "SR Legacy",
+   "kcal": 239
+  },
+  {
+   "fdcId": 170899,
+   "description": "Cheese, cheddar, sharp, sliced",
+   "dataType": "SR Legacy",
+   "kcal": 410
+  },
+  {
+   "fdcId": 171295,
+   "description": "Cheese, cheddar, nonfat or fat free",
+   "dataType": "SR Legacy",
+   "kcal": 157
+  },
+  {
+   "fdcId": 173439,
+   "description": "Cheese, low fat, cheddar or colby",
+   "dataType": "SR Legacy",
+   "kcal": 173
+  }
+ ],
+ "onion": [
+  {
+   "fdcId": 170000,
+   "description": "Onions, raw",
+   "dataType": "SR Legacy",
+   "kcal": 40
+  },
+  {
+   "fdcId": 790577,
+   "description": "Onions, red, raw",
+   "dataType": "Foundation",
+   "kcal": 44
+  },
+  {
+   "fdcId": 170008,
+   "description": "Onions, sweet, raw",
+   "dataType": "SR Legacy",
+   "kcal": 32
+  },
+  {
+   "fdcId": 170007,
+   "description": "Onions, welsh, raw",
+   "dataType": "SR Legacy",
+   "kcal": 34
+  },
+  {
+   "fdcId": 1104962,
+   "description": "Onions, white, raw",
+   "dataType": "Foundation",
+   "kcal": 35
+  }
+ ],
+ "garlic": [
+  {
+   "fdcId": 1104647,
+   "description": "Garlic, raw",
+   "dataType": "Foundation",
+   "kcal": 143
+  },
+  {
+   "fdcId": 169230,
+   "description": "Garlic, raw",
+   "dataType": "SR Legacy",
+   "kcal": 149
+  },
+  {
+   "fdcId": 167782,
+   "description": "Abiyuch, raw",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 171697,
+   "description": "Apricots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  },
+  {
+   "fdcId": 169203,
+   "description": "Arrowhead, raw",
+   "dataType": "SR Legacy",
+   "kcal": 99
+  }
+ ],
+ "ginger": [
+  {
+   "fdcId": 169231,
+   "description": "Ginger root, raw",
+   "dataType": "SR Legacy",
+   "kcal": 80
+  },
+  {
+   "fdcId": 169974,
+   "description": "Burdock root, raw",
+   "dataType": "SR Legacy",
+   "kcal": 72
+  },
+  {
+   "fdcId": 169993,
+   "description": "Chicory roots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 72
+  },
+  {
+   "fdcId": 169250,
+   "description": "Lotus root, raw",
+   "dataType": "SR Legacy",
+   "kcal": 74
+  },
+  {
+   "fdcId": 168583,
+   "description": "Wasabi, root, raw",
+   "dataType": "SR Legacy",
+   "kcal": 109
+  }
+ ],
+ "scallion": [
+  {
+   "fdcId": 170005,
+   "description": "Onions, spring or scallions (includes tops and bulb), raw",
+   "dataType": "SR Legacy",
+   "kcal": 32
+  },
+  {
+   "fdcId": 2727585,
+   "description": "Green onion, (scallion), bulb and greens, root removed, raw",
+   "dataType": "Foundation",
+   "kcal": 3
+  },
+  {
+   "fdcId": 2747655,
+   "description": "Fennel, bulb, raw",
+   "dataType": "Foundation",
+   "kcal": 27
+  },
+  {
+   "fdcId": 169385,
+   "description": "Fennel, bulb, raw",
+   "dataType": "SR Legacy",
+   "kcal": 31
+  },
+  {
+   "fdcId": 169246,
+   "description": "Leeks, (bulb and lower leaf-portion), raw",
+   "dataType": "SR Legacy",
+   "kcal": 61
+  }
+ ],
+ "tomato": [
+  {
+   "fdcId": 170457,
+   "description": "Tomatoes, red, ripe, raw, year round average",
+   "dataType": "SR Legacy",
+   "kcal": 18
+  },
+  {
+   "fdcId": 170050,
+   "description": "Tomatoes, red, ripe, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 18
+  },
+  {
+   "fdcId": 333281,
+   "description": "Tomatoes, canned, red, ripe, diced",
+   "dataType": "Foundation",
+   "kcal": 18
+  },
+  {
+   "fdcId": 170052,
+   "description": "Tomatoes, red, ripe, canned, stewed",
+   "dataType": "SR Legacy",
+   "kcal": 26
+  },
+  {
+   "fdcId": 170089,
+   "description": "Tomatoes, red, ripe, cooked, stewed",
+   "dataType": "SR Legacy",
+   "kcal": 79
+  }
+ ],
+ "crushed_tomatoes": [
+  {
+   "fdcId": 170501,
+   "description": "Tomatoes, crushed, canned",
+   "dataType": "SR Legacy",
+   "kcal": 32
+  },
+  {
+   "fdcId": 2685581,
+   "description": "Tomatoes, crushed, canned",
+   "dataType": "Foundation",
+   "kcal": 32
+  },
+  {
+   "fdcId": 2685582,
+   "description": "Tomato, puree, canned",
+   "dataType": "Foundation",
+   "kcal": 35
+  },
+  {
+   "fdcId": 170463,
+   "description": "Tomato products, canned, sauce, with tomato tidbits",
+   "dataType": "SR Legacy",
+   "kcal": 32
+  },
+  {
+   "fdcId": 172882,
+   "description": "Soup, tomato, canned, condensed",
+   "dataType": "SR Legacy",
+   "kcal": 66
+  }
+ ],
+ "tomato_paste": [
+  {
+   "fdcId": 2685580,
+   "description": "Tomato, paste, canned, without salt added",
+   "dataType": "Foundation",
+   "kcal": 88
+  },
+  {
+   "fdcId": 170460,
+   "description": "Tomato products, canned, puree, without salt added",
+   "dataType": "SR Legacy",
+   "kcal": 38
+  },
+  {
+   "fdcId": 170545,
+   "description": "Tomato juice, canned, without salt added",
+   "dataType": "SR Legacy",
+   "kcal": 17
+  },
+  {
+   "fdcId": 170459,
+   "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 82
+  },
+  {
+   "fdcId": 170546,
+   "description": "Tomato products, canned, puree, with salt added",
+   "dataType": "SR Legacy",
+   "kcal": 38
+  }
+ ],
+ "spinach": [
+  {
+   "fdcId": 168462,
+   "description": "Spinach, raw",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 168438,
+   "description": "Mustard spinach, (tendergreen), raw",
+   "dataType": "SR Legacy",
+   "kcal": 22
+  },
+  {
+   "fdcId": 168440,
+   "description": "New Zealand spinach, raw",
+   "dataType": "SR Legacy",
+   "kcal": 14
+  },
+  {
+   "fdcId": 170494,
+   "description": "Spinach souffle",
+   "dataType": "SR Legacy",
+   "kcal": 172
+  },
+  {
+   "fdcId": 1999632,
+   "description": "Spinach, baby",
+   "dataType": "Foundation",
+   "kcal": 21
+  }
+ ],
+ "broccoli": [
+  {
+   "fdcId": 747447,
+   "description": "Broccoli, raw",
+   "dataType": "Foundation",
+   "kcal": 31
+  },
+  {
+   "fdcId": 170379,
+   "description": "Broccoli, raw",
+   "dataType": "SR Legacy",
+   "kcal": 34
+  },
+  {
+   "fdcId": 170381,
+   "description": "Broccoli raab, raw",
+   "dataType": "SR Legacy",
+   "kcal": 22
+  },
+  {
+   "fdcId": 169404,
+   "description": "Broccoli, chinese, raw",
+   "dataType": "SR Legacy",
+   "kcal": 26
+  },
+  {
+   "fdcId": 169329,
+   "description": "Broccoli, leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 28
+  }
+ ],
+ "bok_choy": [
+  {
+   "fdcId": 170390,
+   "description": "Cabbage, chinese (pak-choi), raw",
+   "dataType": "SR Legacy",
+   "kcal": 13
+  },
+  {
+   "fdcId": 168517,
+   "description": "Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 12
+  },
+  {
+   "fdcId": 170391,
+   "description": "Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 12
+  },
+  {
+   "fdcId": 2685572,
+   "description": "Cabbage, bok choy, raw",
+   "dataType": "Foundation",
+   "kcal": 17
+  },
+  {
+   "fdcId": 169979,
+   "description": "Cabbage, chinese (pe-tsai), raw",
+   "dataType": "SR Legacy",
+   "kcal": 16
+  }
+ ],
+ "cucumber": [
+  {
+   "fdcId": 169225,
+   "description": "Cucumber, peeled, raw",
+   "dataType": "SR Legacy",
+   "kcal": 10
+  },
+  {
+   "fdcId": 2346406,
+   "description": "Cucumber, with peel, raw",
+   "dataType": "Foundation",
+   "kcal": 14
+  },
+  {
+   "fdcId": 168409,
+   "description": "Cucumber, with peel, raw",
+   "dataType": "SR Legacy",
+   "kcal": 15
+  },
+  {
+   "fdcId": 167749,
+   "description": "Lemon peel, raw",
+   "dataType": "SR Legacy",
+   "kcal": 47
+  },
+  {
+   "fdcId": 169103,
+   "description": "Orange peel, raw",
+   "dataType": "SR Legacy",
+   "kcal": 97
+  }
+ ],
+ "carrot": [
+  {
+   "fdcId": 170393,
+   "description": "Carrots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 41
+  },
+  {
+   "fdcId": 2258587,
+   "description": "Carrots, baby, raw",
+   "dataType": "Foundation",
+   "kcal": 38
+  },
+  {
+   "fdcId": 168568,
+   "description": "Carrots, baby, raw",
+   "dataType": "SR Legacy",
+   "kcal": 35
+  },
+  {
+   "fdcId": 2258586,
+   "description": "Carrots, mature, raw",
+   "dataType": "Foundation",
+   "kcal": 45
+  },
+  {
+   "fdcId": 170500,
+   "description": "Carrot, dehydrated",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  }
+ ],
+ "bell_pepper": [
+  {
+   "fdcId": 170108,
+   "description": "Peppers, sweet, red, raw",
+   "dataType": "SR Legacy",
+   "kcal": 26
+  },
+  {
+   "fdcId": 2258590,
+   "description": "Peppers, bell, red, raw",
+   "dataType": "Foundation",
+   "kcal": 27
+  },
+  {
+   "fdcId": 170427,
+   "description": "Peppers, sweet, green, raw",
+   "dataType": "SR Legacy",
+   "kcal": 20
+  },
+  {
+   "fdcId": 169383,
+   "description": "Peppers, sweet, yellow, raw",
+   "dataType": "SR Legacy",
+   "kcal": 27
+  },
+  {
+   "fdcId": 168550,
+   "description": "Peppers, sweet, red, sauteed",
+   "dataType": "SR Legacy",
+   "kcal": 133
+  }
+ ],
+ "green_beans": [
+  {
+   "fdcId": 2346400,
+   "description": "Beans, snap, green, raw",
+   "dataType": "Foundation",
+   "kcal": 34
+  },
+  {
+   "fdcId": 169961,
+   "description": "Beans, snap, green, raw",
+   "dataType": "SR Legacy",
+   "kcal": 31
+  },
+  {
+   "fdcId": 169320,
+   "description": "Beans, snap, yellow, raw",
+   "dataType": "SR Legacy",
+   "kcal": 31
+  },
+  {
+   "fdcId": 169965,
+   "description": "Beans, snap, green, microwaved",
+   "dataType": "SR Legacy",
+   "kcal": 33
+  },
+  {
+   "fdcId": 169321,
+   "description": "Beans, snap, green, cooked, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 35
+  }
+ ],
+ "cabbage": [
+  {
+   "fdcId": 169975,
+   "description": "Cabbage, raw",
+   "dataType": "SR Legacy",
+   "kcal": 25
+  },
+  {
+   "fdcId": 2346407,
+   "description": "Cabbage, green, raw",
+   "dataType": "Foundation",
+   "kcal": 28
+  },
+  {
+   "fdcId": 2346408,
+   "description": "Cabbage, red, raw",
+   "dataType": "Foundation",
+   "kcal": 30
+  },
+  {
+   "fdcId": 169977,
+   "description": "Cabbage, red, raw",
+   "dataType": "SR Legacy",
+   "kcal": 31
+  },
+  {
+   "fdcId": 170388,
+   "description": "Cabbage, savoy, raw",
+   "dataType": "SR Legacy",
+   "kcal": 27
+  }
+ ],
+ "lettuce": [
+  {
+   "fdcId": 169247,
+   "description": "Lettuce, cos or romaine, raw",
+   "dataType": "SR Legacy",
+   "kcal": 17
+  },
+  {
+   "fdcId": 746769,
+   "description": "Lettuce, cos or romaine, raw",
+   "dataType": "Foundation",
+   "kcal": 17
+  },
+  {
+   "fdcId": 2346389,
+   "description": "Lettuce, romaine, green, raw",
+   "dataType": "Foundation",
+   "kcal": 18
+  },
+  {
+   "fdcId": 2346388,
+   "description": "Lettuce, iceberg, raw",
+   "dataType": "Foundation",
+   "kcal": 14
+  },
+  {
+   "fdcId": 169249,
+   "description": "Lettuce, green leaf, raw",
+   "dataType": "SR Legacy",
+   "kcal": 15
+  }
+ ],
+ "shiitake": [
+  {
+   "fdcId": 169242,
+   "description": "Mushrooms, shiitake, raw",
+   "dataType": "SR Legacy",
+   "kcal": 34
+  },
+  {
+   "fdcId": 1999628,
+   "description": "Mushrooms, shiitake",
+   "dataType": "Foundation",
+   "kcal": 36
+  },
+  {
+   "fdcId": 168436,
+   "description": "Mushrooms, shiitake, dried",
+   "dataType": "SR Legacy",
+   "kcal": 296
+  },
+  {
+   "fdcId": 170097,
+   "description": "Mushrooms, shiitake, cooked, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 56
+  },
+  {
+   "fdcId": 168435,
+   "description": "Mushrooms, shiitake, stir-fried",
+   "dataType": "SR Legacy",
+   "kcal": 39
+  }
+ ],
+ "zucchini": [
+  {
+   "fdcId": 169291,
+   "description": "Squash, summer, zucchini, includes skin, raw",
+   "dataType": "SR Legacy",
+   "kcal": 17
+  },
+  {
+   "fdcId": 2685568,
+   "description": "Squash, summer, green, zucchini, includes skin, raw",
+   "dataType": "Foundation",
+   "kcal": 16
+  },
+  {
+   "fdcId": 168469,
+   "description": "Squash, summer, zucchini, includes skin, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 17
+  },
+  {
+   "fdcId": 2685569,
+   "description": "Squash, summer, yellow, includes skin, raw",
+   "dataType": "Foundation",
+   "kcal": 19
+  },
+  {
+   "fdcId": 170534,
+   "description": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 15
+  }
+ ],
+ "eggplant": [
+  {
+   "fdcId": 169228,
+   "description": "Eggplant, raw",
+   "dataType": "SR Legacy",
+   "kcal": 25
+  },
+  {
+   "fdcId": 2685577,
+   "description": "Eggplant, raw",
+   "dataType": "Foundation",
+   "kcal": 22
+  },
+  {
+   "fdcId": 169892,
+   "description": "Eggplant, pickled",
+   "dataType": "SR Legacy",
+   "kcal": 49
+  },
+  {
+   "fdcId": 169352,
+   "description": "Eggplant, cooked, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 33
+  },
+  {
+   "fdcId": 169229,
+   "description": "Eggplant, cooked, boiled, drained, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 35
+  }
+ ],
+ "bean_sprouts": [
+  {
+   "fdcId": 169957,
+   "description": "Mung beans, mature seeds, sprouted, raw",
+   "dataType": "SR Legacy",
+   "kcal": 30
+  },
+  {
+   "fdcId": 174256,
+   "description": "Mung beans, mature seeds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 347
+  },
+  {
+   "fdcId": 170079,
+   "description": "Beans, mung, mature seeds, sprouted, canned, drained solids",
+   "dataType": "SR Legacy",
+   "kcal": 12
+  },
+  {
+   "fdcId": 169138,
+   "description": "Mung beans, mature seeds, sprouted, cooked, stir-fried",
+   "dataType": "SR Legacy",
+   "kcal": 50
+  },
+  {
+   "fdcId": 169213,
+   "description": "Beans, kidney, mature seeds, sprouted, raw",
+   "dataType": "SR Legacy",
+   "kcal": 29
+  }
+ ],
+ "cilantro": [
+  {
+   "fdcId": 169997,
+   "description": "Coriander (cilantro) leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 168416,
+   "description": "Drumstick leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 64
+  },
+  {
+   "fdcId": 168385,
+   "description": "Amaranth leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 169329,
+   "description": "Broccoli, leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 28
+  },
+  {
+   "fdcId": 168491,
+   "description": "Chrysanthemum leaves, raw",
+   "dataType": "SR Legacy",
+   "kcal": 24
+  }
+ ],
+ "basil": [
+  {
+   "fdcId": 172232,
+   "description": "Basil, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 171317,
+   "description": "Spices, basil, dried",
+   "dataType": "SR Legacy",
+   "kcal": 233
+  },
+  {
+   "fdcId": 170416,
+   "description": "Parsley, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 36
+  },
+  {
+   "fdcId": 173474,
+   "description": "Peppermint, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 70
+  },
+  {
+   "fdcId": 173473,
+   "description": "Rosemary, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 131
+  }
+ ],
+ "mint": [
+  {
+   "fdcId": 173475,
+   "description": "Spearmint, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 44
+  },
+  {
+   "fdcId": 172239,
+   "description": "Spearmint, dried",
+   "dataType": "SR Legacy",
+   "kcal": 285
+  },
+  {
+   "fdcId": 172232,
+   "description": "Basil, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 170416,
+   "description": "Parsley, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 36
+  },
+  {
+   "fdcId": 173474,
+   "description": "Peppermint, fresh",
+   "dataType": "SR Legacy",
+   "kcal": 70
+  }
+ ],
+ "lemongrass": [
+  {
+   "fdcId": 168573,
+   "description": "Lemon grass (citronella), raw",
+   "dataType": "SR Legacy",
+   "kcal": 99
+  },
+  {
+   "fdcId": 168608,
+   "description": "Beef, grass-fed, ground, raw",
+   "dataType": "SR Legacy",
+   "kcal": 198
+  },
+  {
+   "fdcId": 175293,
+   "description": "Bison, ground, grass-fed, raw",
+   "dataType": "SR Legacy",
+   "kcal": 146
+  },
+  {
+   "fdcId": 167747,
+   "description": "Lemon juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 22
+  },
+  {
+   "fdcId": 167749,
+   "description": "Lemon peel, raw",
+   "dataType": "SR Legacy",
+   "kcal": 47
+  }
+ ],
+ "lime_juice": [
+  {
+   "fdcId": 168156,
+   "description": "Lime juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 25
+  },
+  {
+   "fdcId": 168155,
+   "description": "Limes, raw",
+   "dataType": "SR Legacy",
+   "kcal": 30
+  },
+  {
+   "fdcId": 171687,
+   "description": "Acerola juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 167747,
+   "description": "Lemon juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 22
+  },
+  {
+   "fdcId": 169925,
+   "description": "Tangerine juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 43
+  }
+ ],
+ "lemon_juice": [
+  {
+   "fdcId": 167747,
+   "description": "Lemon juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 22
+  },
+  {
+   "fdcId": 167749,
+   "description": "Lemon peel, raw",
+   "dataType": "SR Legacy",
+   "kcal": 47
+  },
+  {
+   "fdcId": 171687,
+   "description": "Acerola juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 23
+  },
+  {
+   "fdcId": 168156,
+   "description": "Lime juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 25
+  },
+  {
+   "fdcId": 169925,
+   "description": "Tangerine juice, raw",
+   "dataType": "SR Legacy",
+   "kcal": 43
+  }
+ ],
+ "green_chili": [
+  {
+   "fdcId": 170497,
+   "description": "Peppers, hot chili, green, raw",
+   "dataType": "SR Legacy",
+   "kcal": 40
+  },
+  {
+   "fdcId": 170106,
+   "description": "Peppers, hot chili, red, raw",
+   "dataType": "SR Legacy",
+   "kcal": 40
+  },
+  {
+   "fdcId": 171605,
+   "description": "Sauce, chili, peppers, hot, immature green, canned",
+   "dataType": "SR Legacy",
+   "kcal": 20
+  },
+  {
+   "fdcId": 168577,
+   "description": "Peppers, chili, green, canned",
+   "dataType": "SR Legacy",
+   "kcal": 21
+  },
+  {
+   "fdcId": 2258588,
+   "description": "Peppers, bell, green, raw",
+   "dataType": "Foundation",
+   "kcal": 20
+  }
+ ],
+ "jalapeno": [
+  {
+   "fdcId": 168576,
+   "description": "Peppers, jalapeno, raw",
+   "dataType": "SR Legacy",
+   "kcal": 29
+  },
+  {
+   "fdcId": 2747661,
+   "description": "Peppers, jalapeno, seeded, raw",
+   "dataType": "Foundation",
+   "kcal": 24
+  },
+  {
+   "fdcId": 169394,
+   "description": "Pepper, banana, raw",
+   "dataType": "SR Legacy",
+   "kcal": 27
+  },
+  {
+   "fdcId": 168578,
+   "description": "Peppers, hungarian, raw",
+   "dataType": "SR Legacy",
+   "kcal": 29
+  },
+  {
+   "fdcId": 169395,
+   "description": "Peppers, serrano, raw",
+   "dataType": "SR Legacy",
+   "kcal": 32
+  }
+ ],
+ "avocado": [
+  {
+   "fdcId": 171705,
+   "description": "Avocados, raw, all commercial varieties",
+   "dataType": "SR Legacy",
+   "kcal": 160
+  },
+  {
+   "fdcId": 169097,
+   "description": "Oranges, raw, all commercial varieties",
+   "dataType": "SR Legacy",
+   "kcal": 47
+  },
+  {
+   "fdcId": 169124,
+   "description": "Pineapple, raw, all varieties",
+   "dataType": "SR Legacy",
+   "kcal": 50
+  },
+  {
+   "fdcId": 170487,
+   "description": "Squash, summer, all varieties, raw",
+   "dataType": "SR Legacy",
+   "kcal": 16
+  },
+  {
+   "fdcId": 170489,
+   "description": "Squash, winter, all varieties, raw",
+   "dataType": "SR Legacy",
+   "kcal": 34
+  }
+ ],
+ "corn": [
+  {
+   "fdcId": 168544,
+   "description": "Corn, sweet, white, frozen, kernels cut off cob, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 88
+  },
+  {
+   "fdcId": 168400,
+   "description": "Corn, sweet, yellow, frozen, kernels on cob, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 98
+  },
+  {
+   "fdcId": 169365,
+   "description": "Corn, sweet, white, frozen, kernels on cob, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 98
+  },
+  {
+   "fdcId": 169348,
+   "description": "Corn, sweet, yellow, frozen, kernels, cut off cob, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 79
+  },
+  {
+   "fdcId": 168398,
+   "description": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 88
+  }
+ ],
+ "papaya": [
+  {
+   "fdcId": 169926,
+   "description": "Papayas, raw",
+   "dataType": "SR Legacy",
+   "kcal": 43
+  },
+  {
+   "fdcId": 169107,
+   "description": "Papaya nectar, canned",
+   "dataType": "SR Legacy",
+   "kcal": 57
+  },
+  {
+   "fdcId": 169927,
+   "description": "Papaya, canned, heavy syrup, drained",
+   "dataType": "SR Legacy",
+   "kcal": 206
+  },
+  {
+   "fdcId": 171348,
+   "description": "Babyfood, fruit, guava and papaya with tapioca, strained",
+   "dataType": "SR Legacy",
+   "kcal": 63
+  },
+  {
+   "fdcId": 171350,
+   "description": "Babyfood, fruit, papaya and applesauce with tapioca, strained",
+   "dataType": "SR Legacy",
+   "kcal": 70
+  }
+ ],
+ "mango": [
+  {
+   "fdcId": 169910,
+   "description": "Mangos, raw",
+   "dataType": "SR Legacy",
+   "kcal": 60
+  },
+  {
+   "fdcId": 2710834,
+   "description": "Mango, Ataulfo, peeled, raw",
+   "dataType": "Foundation",
+   "kcal": 71
+  },
+  {
+   "fdcId": 2710833,
+   "description": "Mango, Tommy Atkins, peeled, raw",
+   "dataType": "Foundation",
+   "kcal": 62
+  },
+  {
+   "fdcId": 167782,
+   "description": "Abiyuch, raw",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 171697,
+   "description": "Apricots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  }
+ ],
+ "banana": [
+  {
+   "fdcId": 173944,
+   "description": "Bananas, raw",
+   "dataType": "SR Legacy",
+   "kcal": 89
+  },
+  {
+   "fdcId": 1105073,
+   "description": "Bananas, overripe, raw",
+   "dataType": "Foundation",
+   "kcal": 85
+  },
+  {
+   "fdcId": 169394,
+   "description": "Pepper, banana, raw",
+   "dataType": "SR Legacy",
+   "kcal": 27
+  },
+  {
+   "fdcId": 1105314,
+   "description": "Bananas, ripe and slightly ripe, raw",
+   "dataType": "Foundation",
+   "kcal": 97
+  },
+  {
+   "fdcId": 2747660,
+   "description": "Peppers, banana or Hungarian wax, seeded, raw",
+   "dataType": "Foundation",
+   "kcal": 24
+  }
+ ],
+ "blueberries": [
+  {
+   "fdcId": 2346411,
+   "description": "Blueberries, raw",
+   "dataType": "Foundation",
+   "kcal": 57
+  },
+  {
+   "fdcId": 171711,
+   "description": "Blueberries, raw",
+   "dataType": "SR Legacy",
+   "kcal": 57
+  },
+  {
+   "fdcId": 167640,
+   "description": "Blueberries, wild, raw (Alaska Native)",
+   "dataType": "SR Legacy",
+   "kcal": 61
+  },
+  {
+   "fdcId": 167782,
+   "description": "Abiyuch, raw",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 171697,
+   "description": "Apricots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  }
+ ],
+ "apple": [
+  {
+   "fdcId": 1750340,
+   "description": "Apples, fuji, with skin, raw",
+   "dataType": "Foundation",
+   "kcal": 58
+  },
+  {
+   "fdcId": 1750341,
+   "description": "Apples, gala, with skin, raw",
+   "dataType": "Foundation",
+   "kcal": 55
+  },
+  {
+   "fdcId": 1750343,
+   "description": "Apples, honeycrisp, with skin, raw",
+   "dataType": "Foundation",
+   "kcal": 54
+  },
+  {
+   "fdcId": 171689,
+   "description": "Apples, raw, without skin",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  },
+  {
+   "fdcId": 1750342,
+   "description": "Apples, granny smith, with skin, raw",
+   "dataType": "Foundation",
+   "kcal": 53
+  }
+ ],
+ "tamarind": [
+  {
+   "fdcId": 167763,
+   "description": "Tamarinds, raw",
+   "dataType": "SR Legacy",
+   "kcal": 239
+  },
+  {
+   "fdcId": 170281,
+   "description": "Candies, Tamarind",
+   "dataType": "SR Legacy",
+   "kcal": 331
+  },
+  {
+   "fdcId": 167786,
+   "description": "Tamarind nectar, canned",
+   "dataType": "SR Legacy",
+   "kcal": 57
+  },
+  {
+   "fdcId": 167782,
+   "description": "Abiyuch, raw",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 171697,
+   "description": "Apricots, raw",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  }
+ ],
+ "canola_oil": [
+  {
+   "fdcId": 748278,
+   "description": "Oil, canola",
+   "dataType": "Foundation",
+   "kcal": 0
+  },
+  {
+   "fdcId": 172336,
+   "description": "Oil, canola",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 169867,
+   "description": "Oil, corn and canola",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171042,
+   "description": "Oil, industrial, canola, high oleic",
+   "dataType": "SR Legacy",
+   "kcal": 900
+  },
+  {
+   "fdcId": 172360,
+   "description": "Oil, industrial, canola (partially hydrogenated) oil for deep fat frying",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  }
+ ],
+ "olive_oil": [
+  {
+   "fdcId": 171413,
+   "description": "Oil, olive, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171024,
+   "description": "Oil, cottonseed, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171410,
+   "description": "Oil, peanut, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171016,
+   "description": "Oil, sesame, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171411,
+   "description": "Oil, soybean, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  }
+ ],
+ "sesame_oil": [
+  {
+   "fdcId": 171016,
+   "description": "Oil, sesame, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171024,
+   "description": "Oil, cottonseed, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171413,
+   "description": "Oil, olive, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171410,
+   "description": "Oil, peanut, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  },
+  {
+   "fdcId": 171411,
+   "description": "Oil, soybean, salad or cooking",
+   "dataType": "SR Legacy",
+   "kcal": 884
+  }
+ ],
+ "sesame_seeds": [
+  {
+   "fdcId": 170150,
+   "description": "Seeds, sesame seeds, whole, dried",
+   "dataType": "SR Legacy",
+   "kcal": 573
+  },
+  {
+   "fdcId": 169412,
+   "description": "Seeds, sesame seed kernels, dried (decorticated)",
+   "dataType": "SR Legacy",
+   "kcal": 631
+  },
+  {
+   "fdcId": 170151,
+   "description": "Seeds, sesame seeds, whole, roasted and toasted",
+   "dataType": "SR Legacy",
+   "kcal": 565
+  },
+  {
+   "fdcId": 168587,
+   "description": "Seeds, sisymbrium sp. seeds, whole, dried",
+   "dataType": "SR Legacy",
+   "kcal": 318
+  },
+  {
+   "fdcId": 170554,
+   "description": "Seeds, chia seeds, dried",
+   "dataType": "SR Legacy",
+   "kcal": 486
+  }
+ ],
+ "soy_sauce": [
+  {
+   "fdcId": 174277,
+   "description": "Soy sauce made from soy and wheat (shoyu)",
+   "dataType": "SR Legacy",
+   "kcal": 53
+  },
+  {
+   "fdcId": 172473,
+   "description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+   "dataType": "SR Legacy",
+   "kcal": 57
+  },
+  {
+   "fdcId": 174278,
+   "description": "Soy sauce made from soy (tamari)",
+   "dataType": "SR Legacy",
+   "kcal": 60
+  },
+  {
+   "fdcId": 169884,
+   "description": "Vermicelli, made from soy",
+   "dataType": "SR Legacy",
+   "kcal": 331
+  },
+  {
+   "fdcId": 174279,
+   "description": "Soy sauce made from hydrolyzed vegetable protein",
+   "dataType": "SR Legacy",
+   "kcal": 60
+  }
+ ],
+ "fish_sauce": [
+  {
+   "fdcId": 174531,
+   "description": "Sauce, fish, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 35
+  },
+  {
+   "fdcId": 171191,
+   "description": "Sauce, cheese, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 174
+  },
+  {
+   "fdcId": 174067,
+   "description": "Sauce, cocktail, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 128
+  },
+  {
+   "fdcId": 171823,
+   "description": "Sauce, duck, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 245
+  },
+  {
+   "fdcId": 172886,
+   "description": "Sauce, hoisin, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 220
+  }
+ ],
+ "cornstarch": [
+  {
+   "fdcId": 169698,
+   "description": "Cornstarch",
+   "dataType": "SR Legacy",
+   "kcal": 381
+  },
+  {
+   "fdcId": 174806,
+   "description": "Snacks, Pretzels, gluten- free made with cornstarch and potato flour",
+   "dataType": "SR Legacy",
+   "kcal": 389
+  }
+ ],
+ "sugar": [
+  {
+   "fdcId": 746784,
+   "description": "Sugars, granulated",
+   "dataType": "Foundation",
+   "kcal": 385
+  },
+  {
+   "fdcId": 169655,
+   "description": "Sugars, granulated",
+   "dataType": "SR Legacy",
+   "kcal": 387
+  },
+  {
+   "fdcId": 170675,
+   "description": "Sweeteners, sugar substitute, granulated, brown",
+   "dataType": "SR Legacy",
+   "kcal": 347
+  },
+  {
+   "fdcId": 170041,
+   "description": "Potatoes, mashed, dehydrated, granules with milk, dry form",
+   "dataType": "SR Legacy",
+   "kcal": 357
+  },
+  {
+   "fdcId": 171613,
+   "description": "Soup, bouillon cubes and granules, low sodium, dry",
+   "dataType": "SR Legacy",
+   "kcal": 438
+  }
+ ],
+ "honey": [
+  {
+   "fdcId": 169640,
+   "description": "Honey",
+   "dataType": "SR Legacy",
+   "kcal": 304
+  },
+  {
+   "fdcId": 168138,
+   "description": "Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, honey roasted",
+   "dataType": "SR Legacy",
+   "kcal": 401
+  },
+  {
+   "fdcId": 174611,
+   "description": "Ham, honey, smoked, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 122
+  },
+  {
+   "fdcId": 172943,
+   "description": "Honey roll sausage, beef",
+   "dataType": "SR Legacy",
+   "kcal": 182
+  },
+  {
+   "fdcId": 170968,
+   "description": "Babyfood, cereal, oatmeal, with honey, dry",
+   "dataType": "SR Legacy",
+   "kcal": 391
+  }
+ ],
+ "maple_syrup": [
+  {
+   "fdcId": 169661,
+   "description": "Syrups, maple",
+   "dataType": "SR Legacy",
+   "kcal": 260
+  },
+  {
+   "fdcId": 170276,
+   "description": "Syrup, maple, Canadian",
+   "dataType": "SR Legacy",
+   "kcal": 270
+  },
+  {
+   "fdcId": 168838,
+   "description": "Syrups, table blends, pancake, with 2% maple",
+   "dataType": "SR Legacy",
+   "kcal": 265
+  },
+  {
+   "fdcId": 170646,
+   "description": "Syrups, table blends, pancake, with 2% maple, with added potassium",
+   "dataType": "SR Legacy",
+   "kcal": 265
+  },
+  {
+   "fdcId": 169658,
+   "description": "Sugars, maple",
+   "dataType": "SR Legacy",
+   "kcal": 354
+  }
+ ],
+ "peanut_butter": [
+  {
+   "fdcId": 172470,
+   "description": "Peanut butter, smooth style, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 598
+  },
+  {
+   "fdcId": 172469,
+   "description": "Peanut butter, chunk style, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 589
+  },
+  {
+   "fdcId": 173430,
+   "description": "Butter, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 717
+  },
+  {
+   "fdcId": 174266,
+   "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+   "dataType": "SR Legacy",
+   "kcal": 598
+  },
+  {
+   "fdcId": 174265,
+   "description": "Peanut butter, chunk style, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 589
+  }
+ ],
+ "peanuts": [
+  {
+   "fdcId": 173806,
+   "description": "Peanuts, all types, dry-roasted, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 587
+  },
+  {
+   "fdcId": 174262,
+   "description": "Peanuts, all types, dry-roasted, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 587
+  },
+  {
+   "fdcId": 175258,
+   "description": "Peanuts, all types, oil-roasted, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 599
+  },
+  {
+   "fdcId": 174261,
+   "description": "Peanuts, all types, oil-roasted, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 599
+  },
+  {
+   "fdcId": 174260,
+   "description": "Peanuts, all types, cooked, boiled, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 318
+  }
+ ],
+ "tahini": [
+  {
+   "fdcId": 170189,
+   "description": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+   "dataType": "SR Legacy",
+   "kcal": 595
+  },
+  {
+   "fdcId": 169410,
+   "description": "Seeds, sesame butter, tahini, from raw and stone ground kernels",
+   "dataType": "SR Legacy",
+   "kcal": 570
+  },
+  {
+   "fdcId": 168604,
+   "description": "Seeds, sesame butter, tahini, type of kernels unspecified",
+   "dataType": "SR Legacy",
+   "kcal": 592
+  },
+  {
+   "fdcId": 169406,
+   "description": "Seeds, sesame butter, tahini, from unroasted kernels (non-chemically removed seed coat)",
+   "dataType": "SR Legacy",
+   "kcal": 607
+  },
+  {
+   "fdcId": 170151,
+   "description": "Seeds, sesame seeds, whole, roasted and toasted",
+   "dataType": "SR Legacy",
+   "kcal": 565
+  }
+ ],
+ "coconut_milk": [
+  {
+   "fdcId": 170173,
+   "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+   "dataType": "SR Legacy",
+   "kcal": 197
+  },
+  {
+   "fdcId": 169409,
+   "description": "Nuts, coconut milk, frozen (liquid expressed from grated meat and water)",
+   "dataType": "SR Legacy",
+   "kcal": 202
+  },
+  {
+   "fdcId": 170172,
+   "description": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+   "dataType": "SR Legacy",
+   "kcal": 230
+  },
+  {
+   "fdcId": 170580,
+   "description": "Nuts, coconut cream, raw (liquid expressed from grated meat)",
+   "dataType": "SR Legacy",
+   "kcal": 330
+  },
+  {
+   "fdcId": 170174,
+   "description": "Nuts, coconut water (liquid from coconuts)",
+   "dataType": "SR Legacy",
+   "kcal": 19
+  }
+ ],
+ "chicken_broth": [
+  {
+   "fdcId": 171609,
+   "description": "Soup, chicken broth, low sodium, canned",
+   "dataType": "SR Legacy",
+   "kcal": 16
+  },
+  {
+   "fdcId": 172888,
+   "description": "Soup, chicken broth, less/reduced sodium, ready to serve",
+   "dataType": "SR Legacy",
+   "kcal": 7
+  },
+  {
+   "fdcId": 171596,
+   "description": "Soup, vegetable chicken, canned, prepared with water, low sodium",
+   "dataType": "SR Legacy",
+   "kcal": 69
+  },
+  {
+   "fdcId": 171591,
+   "description": "Soup, tomato, low sodium, with water",
+   "dataType": "SR Legacy",
+   "kcal": 30
+  },
+  {
+   "fdcId": 171179,
+   "description": "Soup, SWANSON, beef broth, lower sodium",
+   "dataType": "SR Legacy",
+   "kcal": 6
+  }
+ ],
+ "vegetable_broth": [
+  {
+   "fdcId": 171583,
+   "description": "Soup, vegetable broth, ready to serve",
+   "dataType": "SR Legacy",
+   "kcal": 5
+  },
+  {
+   "fdcId": 174536,
+   "description": "Soup, chicken broth, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 6
+  },
+  {
+   "fdcId": 171190,
+   "description": "Soup, beef and vegetables, canned, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 48
+  },
+  {
+   "fdcId": 171546,
+   "description": "Soup, chicken and vegetable, canned, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 33
+  },
+  {
+   "fdcId": 171559,
+   "description": "Soup, chunky vegetable, canned, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 39
+  }
+ ],
+ "salsa": [
+  {
+   "fdcId": 746777,
+   "description": "Sauce, salsa, ready-to-serve",
+   "dataType": "Foundation",
+   "kcal": 29
+  },
+  {
+   "fdcId": 174524,
+   "description": "Sauce, salsa, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 29
+  },
+  {
+   "fdcId": 171824,
+   "description": "Sauce, salsa, verde, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 38
+  },
+  {
+   "fdcId": 171191,
+   "description": "Sauce, cheese, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 174
+  },
+  {
+   "fdcId": 174067,
+   "description": "Sauce, cocktail, ready-to-serve",
+   "dataType": "SR Legacy",
+   "kcal": 128
+  }
+ ],
+ "sriracha": [
+  {
+   "fdcId": 171186,
+   "description": "Sauce, hot chile, sriracha",
+   "dataType": "SR Legacy",
+   "kcal": 93
+  },
+  {
+   "fdcId": 171188,
+   "description": "Sauce, hot chile, sriracha, TUONG OT SRIRACHA",
+   "dataType": "SR Legacy",
+   "kcal": 79
+  },
+  {
+   "fdcId": 171187,
+   "description": "Sauce, hot chile, sriracha, CHA! BY TEXAS PETE",
+   "dataType": "SR Legacy",
+   "kcal": 108
+  },
+  {
+   "fdcId": 168570,
+   "description": "Peppers, hot chile, sun-dried",
+   "dataType": "SR Legacy",
+   "kcal": 324
+  },
+  {
+   "fdcId": 174527,
+   "description": "Sauce, ready-to-serve, pepper or hot",
+   "dataType": "SR Legacy",
+   "kcal": 11
+  }
+ ],
+ "chia_seeds": [
+  {
+   "fdcId": 170554,
+   "description": "Seeds, chia seeds, dried",
+   "dataType": "SR Legacy",
+   "kcal": 486
+  },
+  {
+   "fdcId": 170149,
+   "description": "Seeds, lotus seeds, dried",
+   "dataType": "SR Legacy",
+   "kcal": 332
+  },
+  {
+   "fdcId": 170553,
+   "description": "Seeds, breadnut tree seeds, dried",
+   "dataType": "SR Legacy",
+   "kcal": 367
+  },
+  {
+   "fdcId": 170558,
+   "description": "Seeds, safflower seed kernels, dried",
+   "dataType": "SR Legacy",
+   "kcal": 517
+  },
+  {
+   "fdcId": 170150,
+   "description": "Seeds, sesame seeds, whole, dried",
+   "dataType": "SR Legacy",
+   "kcal": 573
+  }
+ ],
+ "salt": [
+  {
+   "fdcId": 173468,
+   "description": "Salt, table",
+   "dataType": "SR Legacy",
+   "kcal": 0
+  },
+  {
+   "fdcId": 746775,
+   "description": "Salt, table, iodized",
+   "dataType": "Foundation",
+   "kcal": 0
+  },
+  {
+   "fdcId": 169578,
+   "description": "Syrups, table blends, pancake",
+   "dataType": "SR Legacy",
+   "kcal": 234
+  },
+  {
+   "fdcId": 173185,
+   "description": "Alcoholic beverage, wine, table, all",
+   "dataType": "SR Legacy",
+   "kcal": 83
+  },
+  {
+   "fdcId": 173190,
+   "description": "Alcoholic beverage, wine, table, red",
+   "dataType": "SR Legacy",
+   "kcal": 85
+  }
+ ],
+ "cumin": [
+  {
+   "fdcId": 170923,
+   "description": "Spices, cumin seed",
+   "dataType": "SR Legacy",
+   "kcal": 375
+  },
+  {
+   "fdcId": 171316,
+   "description": "Spices, anise seed",
+   "dataType": "SR Legacy",
+   "kcal": 337
+  },
+  {
+   "fdcId": 170918,
+   "description": "Spices, caraway seed",
+   "dataType": "SR Legacy",
+   "kcal": 333
+  },
+  {
+   "fdcId": 170920,
+   "description": "Spices, celery seed",
+   "dataType": "SR Legacy",
+   "kcal": 392
+  },
+  {
+   "fdcId": 170922,
+   "description": "Spices, coriander seed",
+   "dataType": "SR Legacy",
+   "kcal": 298
+  }
+ ],
+ "turmeric": [
+  {
+   "fdcId": 172231,
+   "description": "Spices, turmeric, ground",
+   "dataType": "SR Legacy",
+   "kcal": 312
+  },
+  {
+   "fdcId": 171315,
+   "description": "Spices, allspice, ground",
+   "dataType": "SR Legacy",
+   "kcal": 263
+  },
+  {
+   "fdcId": 171320,
+   "description": "Spices, cinnamon, ground",
+   "dataType": "SR Legacy",
+   "kcal": 247
+  },
+  {
+   "fdcId": 171321,
+   "description": "Spices, cloves, ground",
+   "dataType": "SR Legacy",
+   "kcal": 274
+  },
+  {
+   "fdcId": 170926,
+   "description": "Spices, ginger, ground",
+   "dataType": "SR Legacy",
+   "kcal": 335
+  }
+ ],
+ "curry_powder": [
+  {
+   "fdcId": 170924,
+   "description": "Spices, curry powder",
+   "dataType": "SR Legacy",
+   "kcal": 325
+  },
+  {
+   "fdcId": 171319,
+   "description": "Spices, chili powder",
+   "dataType": "SR Legacy",
+   "kcal": 282
+  },
+  {
+   "fdcId": 171325,
+   "description": "Spices, garlic powder",
+   "dataType": "SR Legacy",
+   "kcal": 331
+  },
+  {
+   "fdcId": 171327,
+   "description": "Spices, onion powder",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  },
+  {
+   "fdcId": 171332,
+   "description": "Spices, pumpkin pie spice",
+   "dataType": "SR Legacy",
+   "kcal": 342
+  }
+ ],
+ "chili_powder": [
+  {
+   "fdcId": 171319,
+   "description": "Spices, chili powder",
+   "dataType": "SR Legacy",
+   "kcal": 282
+  },
+  {
+   "fdcId": 170924,
+   "description": "Spices, curry powder",
+   "dataType": "SR Legacy",
+   "kcal": 325
+  },
+  {
+   "fdcId": 171325,
+   "description": "Spices, garlic powder",
+   "dataType": "SR Legacy",
+   "kcal": 331
+  },
+  {
+   "fdcId": 171327,
+   "description": "Spices, onion powder",
+   "dataType": "SR Legacy",
+   "kcal": 341
+  },
+  {
+   "fdcId": 171332,
+   "description": "Spices, pumpkin pie spice",
+   "dataType": "SR Legacy",
+   "kcal": 342
+  }
+ ],
+ "cayenne": [
+  {
+   "fdcId": 170932,
+   "description": "Spices, pepper, red or cayenne",
+   "dataType": "SR Legacy",
+   "kcal": 318
+  },
+  {
+   "fdcId": 170931,
+   "description": "Spices, pepper, black",
+   "dataType": "SR Legacy",
+   "kcal": 251
+  },
+  {
+   "fdcId": 170933,
+   "description": "Spices, pepper, white",
+   "dataType": "SR Legacy",
+   "kcal": 296
+  },
+  {
+   "fdcId": 2258590,
+   "description": "Peppers, bell, red, raw",
+   "dataType": "Foundation",
+   "kcal": 27
+  },
+  {
+   "fdcId": 170108,
+   "description": "Peppers, sweet, red, raw",
+   "dataType": "SR Legacy",
+   "kcal": 26
+  }
+ ],
+ "paprika": [
+  {
+   "fdcId": 171329,
+   "description": "Spices, paprika",
+   "dataType": "SR Legacy",
+   "kcal": 282
+  },
+  {
+   "fdcId": 171332,
+   "description": "Spices, pumpkin pie spice",
+   "dataType": "SR Legacy",
+   "kcal": 342
+  },
+  {
+   "fdcId": 170919,
+   "description": "Spices, cardamom",
+   "dataType": "SR Legacy",
+   "kcal": 311
+  },
+  {
+   "fdcId": 170934,
+   "description": "Spices, saffron",
+   "dataType": "SR Legacy",
+   "kcal": 310
+  },
+  {
+   "fdcId": 171315,
+   "description": "Spices, allspice, ground",
+   "dataType": "SR Legacy",
+   "kcal": 263
+  }
+ ],
+ "mustard_seed": [
+  {
+   "fdcId": 170929,
+   "description": "Spices, mustard seed, ground",
+   "dataType": "SR Legacy",
+   "kcal": 508
+  },
+  {
+   "fdcId": 171315,
+   "description": "Spices, allspice, ground",
+   "dataType": "SR Legacy",
+   "kcal": 263
+  },
+  {
+   "fdcId": 171320,
+   "description": "Spices, cinnamon, ground",
+   "dataType": "SR Legacy",
+   "kcal": 247
+  },
+  {
+   "fdcId": 171321,
+   "description": "Spices, cloves, ground",
+   "dataType": "SR Legacy",
+   "kcal": 274
+  },
+  {
+   "fdcId": 170926,
+   "description": "Spices, ginger, ground",
+   "dataType": "SR Legacy",
+   "kcal": 335
+  }
+ ],
+ "black_pepper": [
+  {
+   "fdcId": 170931,
+   "description": "Spices, pepper, black",
+   "dataType": "SR Legacy",
+   "kcal": 251
+  },
+  {
+   "fdcId": 170933,
+   "description": "Spices, pepper, white",
+   "dataType": "SR Legacy",
+   "kcal": 296
+  },
+  {
+   "fdcId": 170932,
+   "description": "Spices, pepper, red or cayenne",
+   "dataType": "SR Legacy",
+   "kcal": 318
+  },
+  {
+   "fdcId": 171332,
+   "description": "Spices, pumpkin pie spice",
+   "dataType": "SR Legacy",
+   "kcal": 342
+  },
+  {
+   "fdcId": 170919,
+   "description": "Spices, cardamom",
+   "dataType": "SR Legacy",
+   "kcal": 311
+  }
+ ],
+ "coriander_ground": [
+  {
+   "fdcId": 170922,
+   "description": "Spices, coriander seed",
+   "dataType": "SR Legacy",
+   "kcal": 298
+  },
+  {
+   "fdcId": 170921,
+   "description": "Spices, coriander leaf, dried",
+   "dataType": "SR Legacy",
+   "kcal": 279
+  },
+  {
+   "fdcId": 171316,
+   "description": "Spices, anise seed",
+   "dataType": "SR Legacy",
+   "kcal": 337
+  },
+  {
+   "fdcId": 170918,
+   "description": "Spices, caraway seed",
+   "dataType": "SR Legacy",
+   "kcal": 333
+  },
+  {
+   "fdcId": 170920,
+   "description": "Spices, celery seed",
+   "dataType": "SR Legacy",
+   "kcal": 392
+  }
+ ],
+ "cinnamon": [
+  {
+   "fdcId": 171320,
+   "description": "Spices, cinnamon, ground",
+   "dataType": "SR Legacy",
+   "kcal": 247
+  },
+  {
+   "fdcId": 171315,
+   "description": "Spices, allspice, ground",
+   "dataType": "SR Legacy",
+   "kcal": 263
+  },
+  {
+   "fdcId": 171321,
+   "description": "Spices, cloves, ground",
+   "dataType": "SR Legacy",
+   "kcal": 274
+  },
+  {
+   "fdcId": 170926,
+   "description": "Spices, ginger, ground",
+   "dataType": "SR Legacy",
+   "kcal": 335
+  },
+  {
+   "fdcId": 170927,
+   "description": "Spices, mace, ground",
+   "dataType": "SR Legacy",
+   "kcal": 475
+  }
+ ],
+ "poha": [
+  {
+   "fdcId": 168877,
+   "description": "Rice, white, long-grain, regular, raw, enriched",
+   "dataType": "SR Legacy",
+   "kcal": 365
+  },
+  {
+   "fdcId": 168878,
+   "description": "Rice, white, long-grain, regular, enriched, cooked",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  },
+  {
+   "fdcId": 169756,
+   "description": "Rice, white, long-grain, regular, raw, unenriched",
+   "dataType": "SR Legacy",
+   "kcal": 365
+  },
+  {
+   "fdcId": 169753,
+   "description": "Rice, white, long-grain, regular, cooked, enriched, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 130
+  },
+  {
+   "fdcId": 2512381,
+   "description": "Rice, white, long grain, unenriched, raw",
+   "dataType": "Foundation",
+   "kcal": 370
+  }
+ ],
+ "rice_paper": [
+  {
+   "fdcId": 790214,
+   "description": "Flour, rice, white, unenriched",
+   "dataType": "Foundation",
+   "kcal": 359
+  },
+  {
+   "fdcId": 169714,
+   "description": "Rice flour, white, unenriched",
+   "dataType": "SR Legacy",
+   "kcal": 366
+  },
+  {
+   "fdcId": 2779263,
+   "description": "White rice, flour, pre-gelatinized",
+   "dataType": "Foundation",
+   "kcal": 379
+  },
+  {
+   "fdcId": 1104812,
+   "description": "Flour, rice, brown",
+   "dataType": "Foundation",
+   "kcal": 365
+  },
+  {
+   "fdcId": 1104867,
+   "description": "Flour, rice, glutinous",
+   "dataType": "Foundation",
+   "kcal": 358
+  }
+ ],
+ "black_beans_canned_drained": [
+  {
+   "fdcId": 2644285,
+   "description": "Beans, black, canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 115
+  },
+  {
+   "fdcId": 2644287,
+   "description": "Beans, cannellini, canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 112
+  },
+  {
+   "fdcId": 2644286,
+   "description": "Beans, navy, canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 116
+  },
+  {
+   "fdcId": 2644292,
+   "description": "Beans, pinto, canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 114
+  },
+  {
+   "fdcId": 2644294,
+   "description": "Beans, great northern, canned, sodium added, drained and rinsed",
+   "dataType": "Foundation",
+   "kcal": 114
+  }
+ ],
+ "peas": [
+  {
+   "fdcId": 170105,
+   "description": "Peas, green, frozen, cooked, boiled, drained, with salt",
+   "dataType": "SR Legacy",
+   "kcal": 78
+  },
+  {
+   "fdcId": 170017,
+   "description": "Peas, green, frozen, cooked, boiled, drained, without salt",
+   "dataType": "SR Legacy",
+   "kcal": 78
+  },
+  {
+   "fdcId": 170419,
+   "description": "Peas, green, raw",
+   "dataType": "SR Legacy",
+   "kcal": 81
+  },
+  {
+   "fdcId": 170425,
+   "description": "Peas and carrots, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 53
+  },
+  {
+   "fdcId": 170020,
+   "description": "Peas and onions, frozen, unprepared",
+   "dataType": "SR Legacy",
+   "kcal": 70
+  }
+ ],
+ "rice_vinegar": [
+  {
+   "fdcId": 172241,
+   "description": "Vinegar, balsamic",
+   "dataType": "SR Legacy",
+   "kcal": 88
+  },
+  {
+   "fdcId": 173469,
+   "description": "Vinegar, cider",
+   "dataType": "SR Legacy",
+   "kcal": 21
+  },
+  {
+   "fdcId": 172237,
+   "description": "Vinegar, distilled",
+   "dataType": "SR Legacy",
+   "kcal": 18
+  },
+  {
+   "fdcId": 172240,
+   "description": "Vinegar, red wine",
+   "dataType": "SR Legacy",
+   "kcal": 19
+  },
+  {
+   "fdcId": 173161,
+   "description": "Rice crackers",
+   "dataType": "SR Legacy",
+   "kcal": 416
+  }
+ ]
+}

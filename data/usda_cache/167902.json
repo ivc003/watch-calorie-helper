@@ -1,0 +1,1097 @@
+{
+ "fdcId": 167902,
+ "description": "Pork, fresh, ground, raw",
+ "publicationDate": "4/1/2019",
+ "foodNutrients": [
+  {
+   "nutrient": {
+    "id": 2045,
+    "number": "951",
+    "name": "Proximates",
+    "rank": 50,
+    "unitName": "g"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1051,
+    "number": "255",
+    "name": "Water",
+    "rank": 100,
+    "unitName": "g"
+   },
+   "id": 1315275,
+   "amount": 61.06,
+   "dataPoints": 12
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1008,
+    "number": "208",
+    "name": "Energy",
+    "rank": 300,
+    "unitName": "kcal"
+   },
+   "foodNutrientDerivation": {
+    "id": 49,
+    "code": "NC",
+    "description": "Calculated",
+    "foodNutrientSource": {
+     "id": 2,
+     "code": "4",
+     "description": "Calculated or imputed"
+    }
+   },
+   "id": 1315274,
+   "amount": 263.0,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1062,
+    "number": "268",
+    "name": "Energy",
+    "rank": 400,
+    "unitName": "kJ"
+   },
+   "id": 1315237,
+   "amount": 1100.0,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1003,
+    "number": "203",
+    "name": "Protein",
+    "rank": 600,
+    "unitName": "g"
+   },
+   "id": 1315260,
+   "amount": 16.88,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1004,
+    "number": "204",
+    "name": "Total lipid (fat)",
+    "rank": 800,
+    "unitName": "g"
+   },
+   "id": 1315272,
+   "amount": 21.19,
+   "dataPoints": 12
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1007,
+    "number": "207",
+    "name": "Ash",
+    "rank": 1000,
+    "unitName": "g"
+   },
+   "id": 1315261,
+   "amount": 0.87,
+   "dataPoints": 1
+  },
+  {
+   "nutrient": {
+    "id": 2039,
+    "number": "956",
+    "name": "Carbohydrates",
+    "rank": 1100,
+    "unitName": "g"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1005,
+    "number": "205",
+    "name": "Carbohydrate, by difference",
+    "rank": 1110,
+    "unitName": "g"
+   },
+   "foodNutrientDerivation": {
+    "id": 68,
+    "code": "Z",
+    "description": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+    "foodNutrientSource": {
+     "id": 5,
+     "code": "7",
+     "description": "Assumed zero"
+    }
+   },
+   "id": 1315273,
+   "amount": 0.0,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1079,
+    "number": "291",
+    "name": "Fiber, total dietary",
+    "rank": 1200,
+    "unitName": "g"
+   },
+   "foodNutrientDerivation": {
+    "id": 68,
+    "code": "Z",
+    "description": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+    "foodNutrientSource": {
+     "id": 5,
+     "code": "7",
+     "description": "Assumed zero"
+    }
+   },
+   "id": 1315238,
+   "amount": 0.0,
+   "dataPoints": 0
+  },
+  {
+   "nutrient": {
+    "id": 2043,
+    "number": "300",
+    "name": "Minerals",
+    "rank": 5200,
+    "unitName": "mg"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1087,
+    "number": "301",
+    "name": "Calcium, Ca",
+    "rank": 5300,
+    "unitName": "mg"
+   },
+   "id": 1315276,
+   "amount": 14.0,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1089,
+    "number": "303",
+    "name": "Iron, Fe",
+    "rank": 5400,
+    "unitName": "mg"
+   },
+   "id": 1315253,
+   "amount": 0.88,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1090,
+    "number": "304",
+    "name": "Magnesium, Mg",
+    "rank": 5500,
+    "unitName": "mg"
+   },
+   "id": 1315254,
+   "amount": 19.0,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1091,
+    "number": "305",
+    "name": "Phosphorus, P",
+    "rank": 5600,
+    "unitName": "mg"
+   },
+   "id": 1315255,
+   "amount": 175.0,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1092,
+    "number": "306",
+    "name": "Potassium, K",
+    "rank": 5700,
+    "unitName": "mg"
+   },
+   "id": 1315277,
+   "amount": 287.0,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1093,
+    "number": "307",
+    "name": "Sodium, Na",
+    "rank": 5800,
+    "unitName": "mg"
+   },
+   "id": 1315256,
+   "amount": 56.0,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1095,
+    "number": "309",
+    "name": "Zinc, Zn",
+    "rank": 5900,
+    "unitName": "mg"
+   },
+   "id": 1315278,
+   "amount": 2.2,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1098,
+    "number": "312",
+    "name": "Copper, Cu",
+    "rank": 6000,
+    "unitName": "mg"
+   },
+   "id": 1315257,
+   "amount": 0.045,
+   "dataPoints": 5
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1101,
+    "number": "315",
+    "name": "Manganese, Mn",
+    "rank": 6100,
+    "unitName": "mg"
+   },
+   "id": 1315258,
+   "amount": 0.01,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1103,
+    "number": "317",
+    "name": "Selenium, Se",
+    "rank": 6200,
+    "unitName": "\u00b5g"
+   },
+   "foodNutrientDerivation": {
+    "id": 1,
+    "code": "A",
+    "description": "Analytical",
+    "foodNutrientSource": {
+     "id": 1,
+     "code": "1",
+     "description": "Analytical or derived from analytical"
+    }
+   },
+   "id": 1315279,
+   "amount": 24.6,
+   "dataPoints": 5
+  },
+  {
+   "nutrient": {
+    "id": 2046,
+    "number": "952",
+    "name": "Vitamins and Other Components",
+    "rank": 6250,
+    "unitName": "g"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1162,
+    "number": "401",
+    "name": "Vitamin C, total ascorbic acid",
+    "rank": 6300,
+    "unitName": "mg"
+   },
+   "id": 1315243,
+   "amount": 0.7,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1165,
+    "number": "404",
+    "name": "Thiamin",
+    "rank": 6400,
+    "unitName": "mg"
+   },
+   "id": 1315244,
+   "amount": 0.732,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1166,
+    "number": "405",
+    "name": "Riboflavin",
+    "rank": 6500,
+    "unitName": "mg"
+   },
+   "id": 1315245,
+   "amount": 0.235,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1167,
+    "number": "406",
+    "name": "Niacin",
+    "rank": 6600,
+    "unitName": "mg"
+   },
+   "id": 1315280,
+   "amount": 4.338,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1170,
+    "number": "410",
+    "name": "Pantothenic acid",
+    "rank": 6700,
+    "unitName": "mg"
+   },
+   "id": 1315281,
+   "amount": 0.668,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1175,
+    "number": "415",
+    "name": "Vitamin B-6",
+    "rank": 6800,
+    "unitName": "mg"
+   },
+   "id": 1315282,
+   "amount": 0.383,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1177,
+    "number": "417",
+    "name": "Folate, total",
+    "rank": 6900,
+    "unitName": "\u00b5g"
+   },
+   "id": 1315246,
+   "amount": 5.0,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1186,
+    "number": "431",
+    "name": "Folic acid",
+    "rank": 7000,
+    "unitName": "\u00b5g"
+   },
+   "foodNutrientDerivation": {
+    "id": 68,
+    "code": "Z",
+    "description": "Assumed zero (Insignificant amount or not naturally occurring in a food, such as fiber in meat)",
+    "foodNutrientSource": {
+     "id": 5,
+     "code": "7",
+     "description": "Assumed zero"
+    }
+   },
+   "id": 1315239,
+   "amount": 0.0,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1187,
+    "number": "432",
+    "name": "Folate, food",
+    "rank": 7100,
+    "unitName": "\u00b5g"
+   },
+   "id": 1315248,
+   "amount": 5.0,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1190,
+    "number": "435",
+    "name": "Folate, DFE",
+    "rank": 7200,
+    "unitName": "\u00b5g"
+   },
+   "foodNutrientDerivation": {
+    "id": 49,
+    "code": "NC",
+    "description": "Calculated",
+    "foodNutrientSource": {
+     "id": 2,
+     "code": "4",
+     "description": "Calculated or imputed"
+    }
+   },
+   "id": 1315240,
+   "amount": 5.0,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1178,
+    "number": "418",
+    "name": "Vitamin B-12",
+    "rank": 7300,
+    "unitName": "\u00b5g"
+   },
+   "id": 1315247,
+   "amount": 0.7,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1106,
+    "number": "320",
+    "name": "Vitamin A, RAE",
+    "rank": 7420,
+    "unitName": "\u00b5g"
+   },
+   "id": 1315242,
+   "amount": 2.0,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1105,
+    "number": "319",
+    "name": "Retinol",
+    "rank": 7430,
+    "unitName": "\u00b5g"
+   },
+   "id": 1315241,
+   "amount": 2.0,
+   "dataPoints": 1
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1104,
+    "number": "318",
+    "name": "Vitamin A, IU",
+    "rank": 7500,
+    "unitName": "IU"
+   },
+   "id": 1315259,
+   "amount": 7.0,
+   "dataPoints": 1
+  },
+  {
+   "nutrient": {
+    "id": 2044,
+    "number": "950",
+    "name": "Lipids",
+    "rank": 9600,
+    "unitName": "g"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1258,
+    "number": "606",
+    "name": "Fatty acids, total saturated",
+    "rank": 9700,
+    "unitName": "g"
+   },
+   "id": 1315268,
+   "amount": 7.87,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1262,
+    "number": "610",
+    "name": "SFA 10:0",
+    "rank": 10100,
+    "unitName": "g"
+   },
+   "id": 1315292,
+   "amount": 0.01,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1263,
+    "number": "611",
+    "name": "SFA 12:0",
+    "rank": 10300,
+    "unitName": "g"
+   },
+   "id": 1315269,
+   "amount": 0.02,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1264,
+    "number": "612",
+    "name": "SFA 14:0",
+    "rank": 10500,
+    "unitName": "g"
+   },
+   "id": 1315270,
+   "amount": 0.33,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1265,
+    "number": "613",
+    "name": "SFA 16:0",
+    "rank": 10700,
+    "unitName": "g"
+   },
+   "id": 1315293,
+   "amount": 4.77,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1266,
+    "number": "614",
+    "name": "SFA 18:0",
+    "rank": 10900,
+    "unitName": "g"
+   },
+   "id": 1315294,
+   "amount": 2.55,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1292,
+    "number": "645",
+    "name": "Fatty acids, total monounsaturated",
+    "rank": 11400,
+    "unitName": "g"
+   },
+   "id": 1315300,
+   "amount": 9.44,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1275,
+    "number": "626",
+    "name": "MUFA 16:1",
+    "rank": 11700,
+    "unitName": "g"
+   },
+   "id": 1315271,
+   "amount": 0.65,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1268,
+    "number": "617",
+    "name": "MUFA 18:1",
+    "rank": 12100,
+    "unitName": "g"
+   },
+   "id": 1315295,
+   "amount": 8.5,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1277,
+    "number": "628",
+    "name": "MUFA 20:1",
+    "rank": 12400,
+    "unitName": "g"
+   },
+   "id": 1315299,
+   "amount": 0.16,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1293,
+    "number": "646",
+    "name": "Fatty acids, total polyunsaturated",
+    "rank": 12900,
+    "unitName": "g"
+   },
+   "id": 1315301,
+   "amount": 1.91,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1269,
+    "number": "618",
+    "name": "PUFA 18:2",
+    "rank": 13100,
+    "unitName": "g"
+   },
+   "id": 1315296,
+   "amount": 1.67,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1270,
+    "number": "619",
+    "name": "PUFA 18:3",
+    "rank": 13900,
+    "unitName": "g"
+   },
+   "id": 1315297,
+   "amount": 0.07,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1271,
+    "number": "620",
+    "name": "PUFA 20:4",
+    "rank": 14700,
+    "unitName": "g"
+   },
+   "id": 1315298,
+   "amount": 0.08,
+   "dataPoints": 13
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1253,
+    "number": "601",
+    "name": "Cholesterol",
+    "rank": 15700,
+    "unitName": "mg"
+   },
+   "id": 1315267,
+   "amount": 72.0,
+   "dataPoints": 1
+  },
+  {
+   "nutrient": {
+    "id": 2042,
+    "number": "500",
+    "name": "Amino acids",
+    "rank": 16250,
+    "unitName": "g"
+   },
+   "type": "FoodNutrient"
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1210,
+    "number": "501",
+    "name": "Tryptophan",
+    "rank": 16300,
+    "unitName": "g"
+   },
+   "id": 1315249,
+   "amount": 0.214,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1211,
+    "number": "502",
+    "name": "Threonine",
+    "rank": 16400,
+    "unitName": "g"
+   },
+   "id": 1315250,
+   "amount": 0.771,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1212,
+    "number": "503",
+    "name": "Isoleucine",
+    "rank": 16500,
+    "unitName": "g"
+   },
+   "id": 1315283,
+   "amount": 0.79,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1213,
+    "number": "504",
+    "name": "Leucine",
+    "rank": 16600,
+    "unitName": "g"
+   },
+   "id": 1315284,
+   "amount": 1.354,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1214,
+    "number": "505",
+    "name": "Lysine",
+    "rank": 16700,
+    "unitName": "g"
+   },
+   "id": 1315285,
+   "amount": 1.518,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1215,
+    "number": "506",
+    "name": "Methionine",
+    "rank": 16800,
+    "unitName": "g"
+   },
+   "id": 1315251,
+   "amount": 0.447,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1216,
+    "number": "507",
+    "name": "Cystine",
+    "rank": 16900,
+    "unitName": "g"
+   },
+   "id": 1315286,
+   "amount": 0.215,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1217,
+    "number": "508",
+    "name": "Phenylalanine",
+    "rank": 17000,
+    "unitName": "g"
+   },
+   "id": 1315252,
+   "amount": 0.674,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1218,
+    "number": "509",
+    "name": "Tyrosine",
+    "rank": 17100,
+    "unitName": "g"
+   },
+   "id": 1315262,
+   "amount": 0.588,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1219,
+    "number": "510",
+    "name": "Valine",
+    "rank": 17200,
+    "unitName": "g"
+   },
+   "id": 1315287,
+   "amount": 0.916,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1220,
+    "number": "511",
+    "name": "Arginine",
+    "rank": 17300,
+    "unitName": "g"
+   },
+   "id": 1315288,
+   "amount": 1.049,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1221,
+    "number": "512",
+    "name": "Histidine",
+    "rank": 17400,
+    "unitName": "g"
+   },
+   "id": 1315289,
+   "amount": 0.674,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1222,
+    "number": "513",
+    "name": "Alanine",
+    "rank": 17500,
+    "unitName": "g"
+   },
+   "id": 1315263,
+   "amount": 0.983,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1223,
+    "number": "514",
+    "name": "Aspartic acid",
+    "rank": 17600,
+    "unitName": "g"
+   },
+   "id": 1315290,
+   "amount": 1.566,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1224,
+    "number": "515",
+    "name": "Glutamic acid",
+    "rank": 17700,
+    "unitName": "g"
+   },
+   "id": 1315264,
+   "amount": 2.642,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1225,
+    "number": "516",
+    "name": "Glycine",
+    "rank": 17800,
+    "unitName": "g"
+   },
+   "id": 1315265,
+   "amount": 0.802,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1226,
+    "number": "517",
+    "name": "Proline",
+    "rank": 17900,
+    "unitName": "g"
+   },
+   "id": 1315266,
+   "amount": 0.678,
+   "dataPoints": 0
+  },
+  {
+   "type": "FoodNutrient",
+   "nutrient": {
+    "id": 1227,
+    "number": "518",
+    "name": "Serine",
+    "rank": 18000,
+    "unitName": "g"
+   },
+   "id": 1315291,
+   "amount": 0.697,
+   "dataPoints": 0
+  }
+ ],
+ "foodPortions": [
+  {
+   "id": 82190,
+   "gramWeight": 113.0,
+   "sequenceNumber": 2,
+   "amount": 4.0,
+   "modifier": "oz",
+   "measureUnit": {
+    "id": 9999,
+    "name": "undetermined",
+    "abbreviation": "undetermined"
+   }
+  },
+  {
+   "id": 82189,
+   "gramWeight": 28.35,
+   "sequenceNumber": 1,
+   "amount": 1.0,
+   "modifier": "oz",
+   "measureUnit": {
+    "id": 9999,
+    "name": "undetermined",
+    "abbreviation": "undetermined"
+   }
+  }
+ ],
+ "dataType": "SR Legacy",
+ "foodClass": "FinalFood",
+ "foodComponents": [],
+ "foodAttributes": [
+  {
+   "id": 3334419,
+   "value": "http://purl.obolibrary.org/obo/NCBITaxon_9823",
+   "name": "NCBI Taxon",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334420,
+   "value": "http://purl.obolibrary.org/obo/NCBITaxon_33208",
+   "name": "NCBI Taxon Parent",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334421,
+   "value": "Sus scrofa",
+   "name": "Scientific Name",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334422,
+   "value": "http://purl.obolibrary.org/obo/FOODON_02021719",
+   "name": "FoodOn Ontology ID #1 For FDC Item",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334423,
+   "value": "pork meat (ground, raw)",
+   "name": "FoodOn Ontology Name #1 For FDC Item",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334424,
+   "value": "http://purl.obolibrary.org/obo/FOODON_00001132",
+   "name": "Ontology ID For Source",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  },
+  {
+   "id": 3334425,
+   "value": "pork food product",
+   "name": "Ontology Name For Source",
+   "foodAttributeType": {
+    "id": 999,
+    "name": "Attribute",
+    "description": "Generic attributes"
+   }
+  }
+ ],
+ "nutrientConversionFactors": [
+  {
+   "id": 16644,
+   "value": 6.25,
+   "type": ".ProteinConversionFactor",
+   "name": "Protein From Nitrogen"
+  },
+  {
+   "id": 11875,
+   "proteinValue": 4.27,
+   "fatValue": 9.02,
+   "carbohydrateValue": 3.87,
+   "type": ".CalorieConversionFactor",
+   "name": "Calories From Proximates"
+  }
+ ],
+ "inputFoods": [],
+ "ndbNumber": 10219,
+ "isHistoricalReference": true,
+ "foodCategory": {
+  "id": 10,
+  "code": "1000",
+  "description": "Pork Products"
+ }
+}

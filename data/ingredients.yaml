@@ -1,0 +1,971 @@
+# Ingredient catalog: every ingredient used by any recipe.
+# fdc_id / fdc_description are pinned from `resolve` output after review. Never guess them.
+# animal: none | meat | poultry | fish | shellfish | dairy | egg | honey
+# allergens: peanut, tree_nut, dairy, gluten, egg, soy, shellfish, fish, sesame
+
+jasmine_rice_cooked:
+  name: "Jasmine rice, cooked"
+  query: "rice white long-grain cooked"
+  fdc_id: 168878
+  fdc_description: "Rice, white, long-grain, regular, enriched, cooked"
+  animal: none
+  allergens: []
+  tags: [rice]
+
+white_rice_raw:
+  name: "White rice, uncooked"
+  query: "rice white long-grain raw enriched"
+  fdc_id: 168877
+  fdc_description: "Rice, white, long-grain, regular, raw, enriched"
+  animal: none
+  allergens: []
+  tags: [rice]
+
+brown_rice_cooked:
+  name: "Brown rice, cooked"
+  query: "rice brown long-grain cooked"
+  fdc_id: 169704
+  fdc_description: "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+  animal: none
+  allergens: []
+  tags: [rice]
+
+rolled_oats:
+  name: "Rolled oats"
+  query: "oats regular and quick not fortified dry"
+  fdc_id: 173904
+  fdc_description: "Cereals, oats, regular and quick, not fortified, dry"
+  animal: none
+  allergens: []
+  tags: [oats]
+
+poha:
+  name: "Flattened rice (poha)"
+  query: "rice white long-grain regular raw enriched"
+  fdc_id: 168877
+  fdc_description: "Rice, white, long-grain, regular, raw, enriched"
+  animal: none
+  allergens: []
+  tags: [rice]
+  note: "FDC has no flattened-rice entry; poha is parboiled, flattened dry rice, so dry white rice is used as the nutritional proxy."
+
+semolina:
+  name: "Semolina (sooji)"
+  query: "semolina enriched"
+  fdc_id: 169715
+  fdc_description: "Semolina, enriched"
+  animal: none
+  allergens: [gluten]
+  tags: []
+
+all_purpose_flour:
+  name: "All-purpose flour"
+  query: "wheat flour white all-purpose enriched bleached"
+  fdc_id: 168894
+  fdc_description: "Wheat flour, white, all-purpose, enriched, bleached"
+  animal: none
+  allergens: [gluten]
+  tags: []
+
+whole_wheat_bread:
+  name: "Whole-wheat bread"
+  query: "bread whole-wheat commercially prepared"
+  fdc_id: 172688
+  fdc_description: "Bread, whole-wheat, commercially prepared"
+  animal: none
+  allergens: [gluten]
+  tags: []
+
+flour_tortilla:
+  name: "Flour tortilla"
+  query: "tortillas ready-to-bake flour"
+  fdc_id: 175037
+  fdc_description: "Tortillas, ready-to-bake or -fry, flour, refrigerated"
+  animal: none
+  allergens: [gluten]
+  tags: []
+
+corn_tortilla:
+  name: "Corn tortilla"
+  query: "tortillas ready-to-bake corn"
+  fdc_id: 175036
+  fdc_description: "Tortillas, ready-to-bake or -fry, corn"
+  animal: none
+  allergens: []
+  tags: []
+
+rice_noodles_cooked:
+  name: "Rice noodles, cooked"
+  query: "rice noodles cooked"
+  fdc_id: 168914
+  fdc_description: "Rice noodles, cooked"
+  animal: none
+  allergens: []
+  tags: [noodles]
+
+wheat_noodles_cooked:
+  name: "Wheat noodles, cooked"
+  query: "pasta cooked enriched without added salt"
+  fdc_id: 169737
+  fdc_description: "Pasta, cooked, enriched, without added salt"
+  animal: none
+  allergens: [gluten]
+  tags: [noodles]
+
+rice_paper:
+  name: "Rice paper wrappers"
+  query: "rice flour white"
+  fdc_id: 169714
+  fdc_description: "Rice flour, white, unenriched"
+  animal: none
+  allergens: []
+  tags: []
+  note: "FDC has no rice-paper entry; rice-paper wrappers are dried rice-flour sheets, so white rice flour is used as the proxy."
+
+potato:
+  name: "Potato"
+  query: "potatoes flesh and skin raw"
+  fdc_id: 170026
+  fdc_description: "Potatoes, flesh and skin, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+sweet_potato:
+  name: "Sweet potato"
+  query: "sweet potato raw unprepared"
+  fdc_id: 168482
+  fdc_description: "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+  animal: none
+  allergens: []
+  tags: []
+
+urad_dal:
+  name: "Urad dal (split black gram), dry"
+  query: "mungo beans mature seeds raw"
+  fdc_id: 174259
+  fdc_description: "Mungo beans, mature seeds, raw"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+moong_dal:
+  name: "Moong dal (split mung beans), dry"
+  query: "mung beans mature seeds raw"
+  fdc_id: 174256
+  fdc_description: "Mung beans, mature seeds, raw"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+red_lentils:
+  name: "Red lentils (masoor dal), dry"
+  query: "lentils pink or red raw"
+  fdc_id: 174284
+  fdc_description: "Lentils, pink or red, raw"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+lentils_cooked:
+  name: "Brown lentils, cooked"
+  query: "lentils mature seeds cooked boiled without salt"
+  fdc_id: 172421
+  fdc_description: "Lentils, mature seeds, cooked, boiled, without salt"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+chickpeas_canned_drained:
+  name: "Chickpeas, canned, drained"
+  query: "chickpeas garbanzo beans canned drained"
+  fdc_id: 173801
+  fdc_description: "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rinsed in tap water"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+black_beans_canned_drained:
+  name: "Black beans, canned, drained"
+  query: "black beans canned drained rinsed"
+  fdc_id: 2644285
+  fdc_description: "Beans, black, canned, sodium added, drained and rinsed"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+kidney_beans_canned_drained:
+  name: "Kidney beans, canned, drained"
+  query: "beans kidney red mature seeds canned drained solids"
+  fdc_id: 175243
+  fdc_description: "Beans, kidney, red, mature seeds, canned, drained solids, rinsed in tap water"
+  animal: none
+  allergens: []
+  tags: [legume]
+
+edamame:
+  name: "Edamame, shelled"
+  query: "edamame frozen prepared"
+  fdc_id: 168411
+  fdc_description: "Edamame, frozen, prepared"
+  animal: none
+  allergens: [soy]
+  tags: [soy]
+
+firm_tofu:
+  name: "Firm tofu"
+  query: "tofu firm prepared with calcium sulfate"
+  fdc_id: 172475
+  fdc_description: "Tofu, raw, firm, prepared with calcium sulfate"
+  animal: none
+  allergens: [soy]
+  tags: [tofu, soy]
+
+soymilk:
+  name: "Soy milk, unsweetened"
+  query: "soymilk unsweetened"
+  fdc_id: 175215
+  fdc_description: "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D"
+  animal: none
+  allergens: [soy]
+  tags: [soy]
+
+chicken_breast:
+  name: "Chicken breast, skinless"
+  query: "chicken broilers or fryers breast meat only raw"
+  fdc_id: 171077
+  fdc_description: "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"
+  animal: poultry
+  allergens: []
+  tags: [chicken]
+
+chicken_thigh:
+  name: "Chicken thigh, skinless"
+  query: "chicken broilers or fryers thigh meat only raw"
+  fdc_id: 173627
+  fdc_description: "Chicken, broilers or fryers, dark meat, thigh, meat only, raw"
+  animal: poultry
+  allergens: []
+  tags: [chicken]
+
+ground_turkey:
+  name: "Ground turkey (93% lean)"
+  query: "turkey ground 93% lean 7% fat raw"
+  fdc_id: 172850
+  fdc_description: "Turkey, ground, 93% lean, 7% fat, raw"
+  animal: poultry
+  allergens: []
+  tags: [turkey]
+
+beef_flank:
+  name: "Beef flank steak"
+  query: "beef flank steak separable lean only raw"
+  fdc_id: 168609
+  fdc_description: "Beef, flank, steak, separable lean only, trimmed to 0\" fat, choice, raw"
+  animal: meat
+  allergens: []
+  tags: [beef]
+
+ground_pork:
+  name: "Ground pork"
+  query: "pork fresh ground raw"
+  fdc_id: 167902
+  fdc_description: "Pork, fresh, ground, raw"
+  animal: meat
+  allergens: []
+  tags: [pork]
+
+salmon:
+  name: "Salmon fillet"
+  query: "fish salmon atlantic farmed raw"
+  fdc_id: 175167
+  fdc_description: "Fish, salmon, Atlantic, farmed, raw"
+  animal: fish
+  allergens: [fish]
+  tags: [seafood]
+
+cod:
+  name: "Cod fillet"
+  query: "fish cod atlantic raw"
+  fdc_id: 171955
+  fdc_description: "Fish, cod, Atlantic, raw"
+  animal: fish
+  allergens: [fish]
+  tags: [seafood]
+
+shrimp:
+  name: "Shrimp, peeled"
+  query: "crustaceans shrimp raw"
+  fdc_id: 175179
+  fdc_description: "Crustaceans, shrimp, raw"
+  animal: shellfish
+  allergens: [shellfish]
+  tags: [seafood]
+
+egg:
+  name: "Egg"
+  query: "egg whole raw fresh"
+  fdc_id: 171287
+  fdc_description: "Egg, whole, raw, fresh"
+  animal: egg
+  allergens: [egg]
+  tags: [egg]
+
+greek_yogurt:
+  name: "Greek yogurt, plain, low-fat"
+  query: "yogurt greek plain lowfat"
+  fdc_id: 170903
+  fdc_description: "Yogurt, Greek, plain, lowfat"
+  animal: dairy
+  allergens: [dairy]
+  tags: []
+
+plain_yogurt:
+  name: "Plain yogurt, low-fat"
+  query: "yogurt plain low fat"
+  fdc_id: 170886
+  fdc_description: "Yogurt, plain, low fat"
+  animal: dairy
+  allergens: [dairy]
+  tags: []
+
+milk:
+  name: "Milk, 2%"
+  query: "milk reduced fat fluid 2% milkfat"
+  fdc_id: 171267
+  fdc_description: "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+  animal: dairy
+  allergens: [dairy]
+  tags: []
+
+feta:
+  name: "Feta cheese"
+  query: "cheese feta"
+  fdc_id: 173420
+  fdc_description: "Cheese, feta"
+  animal: dairy
+  allergens: [dairy]
+  tags: []
+
+cheddar:
+  name: "Cheddar cheese"
+  query: "cheese cheddar"
+  fdc_id: 328637
+  fdc_description: "Cheese, cheddar"
+  animal: dairy
+  allergens: [dairy]
+  tags: []
+
+onion:
+  name: "Onion"
+  query: "onions raw"
+  fdc_id: 170000
+  fdc_description: "Onions, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+garlic:
+  name: "Garlic"
+  query: "garlic raw"
+  fdc_id: 169230
+  fdc_description: "Garlic, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+ginger:
+  name: "Fresh ginger"
+  query: "ginger root raw"
+  fdc_id: 169231
+  fdc_description: "Ginger root, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+scallion:
+  name: "Scallions"
+  query: "onions spring or scallions includes tops and bulb raw"
+  fdc_id: 170005
+  fdc_description: "Onions, spring or scallions (includes tops and bulb), raw"
+  animal: none
+  allergens: []
+  tags: []
+
+tomato:
+  name: "Tomato"
+  query: "tomatoes red ripe raw year round average"
+  fdc_id: 170457
+  fdc_description: "Tomatoes, red, ripe, raw, year round average"
+  animal: none
+  allergens: []
+  tags: []
+
+crushed_tomatoes:
+  name: "Crushed tomatoes, canned"
+  query: "tomatoes crushed canned"
+  fdc_id: 170501
+  fdc_description: "Tomatoes, crushed, canned"
+  animal: none
+  allergens: []
+  tags: []
+
+tomato_paste:
+  name: "Tomato paste"
+  query: "tomato products canned paste without salt added"
+  fdc_id: 170459
+  fdc_description: "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)"
+  animal: none
+  allergens: []
+  tags: []
+
+spinach:
+  name: "Spinach"
+  query: "spinach raw"
+  fdc_id: 168462
+  fdc_description: "Spinach, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+broccoli:
+  name: "Broccoli"
+  query: "broccoli raw"
+  fdc_id: 170379
+  fdc_description: "Broccoli, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+bok_choy:
+  name: "Bok choy"
+  query: "cabbage chinese pak-choi raw"
+  fdc_id: 170390
+  fdc_description: "Cabbage, chinese (pak-choi), raw"
+  animal: none
+  allergens: []
+  tags: []
+
+cucumber:
+  name: "Cucumber"
+  query: "cucumber with peel raw"
+  fdc_id: 168409
+  fdc_description: "Cucumber, with peel, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+carrot:
+  name: "Carrot"
+  query: "carrots raw"
+  fdc_id: 170393
+  fdc_description: "Carrots, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+bell_pepper:
+  name: "Red bell pepper"
+  query: "peppers sweet red raw"
+  fdc_id: 170108
+  fdc_description: "Peppers, sweet, red, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+green_beans:
+  name: "Green beans"
+  query: "beans snap green raw"
+  fdc_id: 169961
+  fdc_description: "Beans, snap, green, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+peas:
+  name: "Green peas, frozen"
+  query: "peas green frozen"
+  fdc_id: 170419
+  fdc_description: "Peas, green, raw"
+  animal: none
+  allergens: []
+  tags: []
+  note: "Frozen peas are blanched raw peas; SR raw green peas match the weighed state."
+
+cabbage:
+  name: "Cabbage"
+  query: "cabbage raw"
+  fdc_id: 169975
+  fdc_description: "Cabbage, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+lettuce:
+  name: "Romaine lettuce"
+  query: "lettuce cos or romaine raw"
+  fdc_id: 169247
+  fdc_description: "Lettuce, cos or romaine, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+shiitake:
+  name: "Shiitake mushrooms"
+  query: "mushrooms shiitake raw"
+  fdc_id: 169242
+  fdc_description: "Mushrooms, shiitake, raw"
+  animal: none
+  allergens: []
+  tags: [mushroom]
+
+zucchini:
+  name: "Zucchini"
+  query: "squash summer zucchini includes skin raw"
+  fdc_id: 169291
+  fdc_description: "Squash, summer, zucchini, includes skin, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+eggplant:
+  name: "Eggplant"
+  query: "eggplant raw"
+  fdc_id: 169228
+  fdc_description: "Eggplant, raw"
+  animal: none
+  allergens: []
+  tags: [eggplant]
+
+bean_sprouts:
+  name: "Bean sprouts"
+  query: "mung beans mature seeds sprouted raw"
+  fdc_id: 169957
+  fdc_description: "Mung beans, mature seeds, sprouted, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+cilantro:
+  name: "Cilantro"
+  query: "coriander cilantro leaves raw"
+  fdc_id: 169997
+  fdc_description: "Coriander (cilantro) leaves, raw"
+  animal: none
+  allergens: []
+  tags: [cilantro]
+
+basil:
+  name: "Basil (Thai or sweet)"
+  query: "basil fresh"
+  fdc_id: 172232
+  fdc_description: "Basil, fresh"
+  animal: none
+  allergens: []
+  tags: []
+
+mint:
+  name: "Mint"
+  query: "spearmint fresh"
+  fdc_id: 173475
+  fdc_description: "Spearmint, fresh"
+  animal: none
+  allergens: []
+  tags: []
+
+lemongrass:
+  name: "Lemongrass"
+  query: "lemon grass citronella raw"
+  fdc_id: 168573
+  fdc_description: "Lemon grass (citronella), raw"
+  animal: none
+  allergens: []
+  tags: []
+
+lime_juice:
+  name: "Lime juice"
+  query: "lime juice raw"
+  fdc_id: 168156
+  fdc_description: "Lime juice, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+lemon_juice:
+  name: "Lemon juice"
+  query: "lemon juice raw"
+  fdc_id: 167747
+  fdc_description: "Lemon juice, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+green_chili:
+  name: "Green chili"
+  query: "peppers hot chili green raw"
+  fdc_id: 170497
+  fdc_description: "Peppers, hot chili, green, raw"
+  animal: none
+  allergens: []
+  tags: [spicy]
+
+jalapeno:
+  name: "Jalapeño"
+  query: "peppers jalapeno raw"
+  fdc_id: 168576
+  fdc_description: "Peppers, jalapeno, raw"
+  animal: none
+  allergens: []
+  tags: [spicy]
+
+avocado:
+  name: "Avocado"
+  query: "avocados raw all commercial varieties"
+  fdc_id: 171705
+  fdc_description: "Avocados, raw, all commercial varieties"
+  animal: none
+  allergens: []
+  tags: []
+
+corn:
+  name: "Corn kernels, frozen"
+  query: "corn sweet yellow frozen kernels cut off cob unprepared"
+  fdc_id: 168398
+  fdc_description: "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)"
+  animal: none
+  allergens: []
+  tags: []
+
+papaya:
+  name: "Green papaya"
+  query: "papayas raw"
+  fdc_id: 169926
+  fdc_description: "Papayas, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+mango:
+  name: "Mango"
+  query: "mangos raw"
+  fdc_id: 169910
+  fdc_description: "Mangos, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+banana:
+  name: "Banana"
+  query: "bananas raw"
+  fdc_id: 173944
+  fdc_description: "Bananas, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+blueberries:
+  name: "Blueberries"
+  query: "blueberries raw"
+  fdc_id: 171711
+  fdc_description: "Blueberries, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+apple:
+  name: "Apple"
+  query: "apples raw with skin"
+  fdc_id: 1750341
+  fdc_description: "Apples, gala, with skin, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+tamarind:
+  name: "Tamarind pulp"
+  query: "tamarinds raw"
+  fdc_id: 167763
+  fdc_description: "Tamarinds, raw"
+  animal: none
+  allergens: []
+  tags: []
+
+canola_oil:
+  name: "Canola oil"
+  query: "oil canola"
+  fdc_id: 172336
+  fdc_description: "Oil, canola"
+  animal: none
+  allergens: []
+  tags: []
+
+olive_oil:
+  name: "Olive oil"
+  query: "oil olive salad or cooking"
+  fdc_id: 171413
+  fdc_description: "Oil, olive, salad or cooking"
+  animal: none
+  allergens: []
+  tags: []
+
+sesame_oil:
+  name: "Toasted sesame oil"
+  query: "oil sesame salad or cooking"
+  fdc_id: 171016
+  fdc_description: "Oil, sesame, salad or cooking"
+  animal: none
+  allergens: [sesame]
+  tags: []
+
+sesame_seeds:
+  name: "Sesame seeds"
+  query: "seeds sesame seeds whole dried"
+  fdc_id: 170150
+  fdc_description: "Seeds, sesame seeds, whole, dried"
+  animal: none
+  allergens: [sesame]
+  tags: []
+
+soy_sauce:
+  name: "Soy sauce"
+  query: "soy sauce made from soy and wheat shoyu"
+  fdc_id: 174277
+  fdc_description: "Soy sauce made from soy and wheat (shoyu)"
+  animal: none
+  allergens: [soy, gluten]
+  tags: [soy]
+
+fish_sauce:
+  name: "Fish sauce"
+  query: "sauce fish ready-to-serve"
+  fdc_id: 174531
+  fdc_description: "Sauce, fish, ready-to-serve"
+  animal: fish
+  allergens: [fish]
+  tags: []
+
+cornstarch:
+  name: "Cornstarch"
+  query: "cornstarch"
+  fdc_id: 169698
+  fdc_description: "Cornstarch"
+  animal: none
+  allergens: []
+  tags: []
+
+sugar:
+  name: "Sugar"
+  query: "sugars granulated"
+  fdc_id: 169655
+  fdc_description: "Sugars, granulated"
+  animal: none
+  allergens: []
+  tags: []
+
+honey:
+  name: "Honey"
+  query: "honey"
+  fdc_id: 169640
+  fdc_description: "Honey"
+  animal: honey
+  allergens: []
+  tags: []
+
+maple_syrup:
+  name: "Maple syrup"
+  query: "syrups maple"
+  fdc_id: 169661
+  fdc_description: "Syrups, maple"
+  animal: none
+  allergens: []
+  tags: []
+
+peanut_butter:
+  name: "Peanut butter"
+  query: "peanut butter smooth style without salt"
+  fdc_id: 172470
+  fdc_description: "Peanut butter, smooth style, without salt"
+  animal: none
+  allergens: [peanut]
+  tags: [peanut]
+
+peanuts:
+  name: "Roasted peanuts"
+  query: "peanuts all types dry-roasted without salt"
+  fdc_id: 173806
+  fdc_description: "Peanuts, all types, dry-roasted, without salt"
+  animal: none
+  allergens: [peanut]
+  tags: [peanut]
+
+tahini:
+  name: "Tahini"
+  query: "seeds sesame butter tahini from roasted and toasted kernels"
+  fdc_id: 170189
+  fdc_description: "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+  animal: none
+  allergens: [sesame]
+  tags: []
+
+coconut_milk:
+  name: "Coconut milk, canned"
+  query: "nuts coconut milk canned liquid expressed from grated meat and water"
+  fdc_id: 170173
+  fdc_description: "Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+  animal: none
+  allergens: []
+  tags: [coconut]
+
+chicken_broth:
+  name: "Chicken broth, low-sodium"
+  query: "soup chicken broth low sodium"
+  fdc_id: 171609
+  fdc_description: "Soup, chicken broth, low sodium, canned"
+  animal: poultry
+  allergens: []
+  tags: []
+
+vegetable_broth:
+  name: "Vegetable broth"
+  query: "soup vegetable broth ready to serve"
+  fdc_id: 171583
+  fdc_description: "Soup, vegetable broth, ready to serve"
+  animal: none
+  allergens: []
+  tags: []
+
+rice_vinegar:
+  name: "Rice vinegar"
+  query: "vinegar rice"
+  fdc_id: 172237
+  fdc_description: "Vinegar, distilled"
+  animal: none
+  allergens: []
+  tags: []
+  note: "FDC has no rice-vinegar entry; unseasoned rice vinegar is nutritionally close to distilled vinegar."
+
+salsa:
+  name: "Salsa"
+  query: "sauce salsa ready-to-serve"
+  fdc_id: 174524
+  fdc_description: "Sauce, salsa, ready-to-serve"
+  animal: none
+  allergens: []
+  tags: []
+
+sriracha:
+  name: "Sriracha"
+  query: "sauce hot chile sriracha"
+  fdc_id: 171186
+  fdc_description: "Sauce, hot chile, sriracha"
+  animal: none
+  allergens: []
+  tags: [spicy]
+
+chia_seeds:
+  name: "Chia seeds"
+  query: "seeds chia seeds dried"
+  fdc_id: 170554
+  fdc_description: "Seeds, chia seeds, dried"
+  animal: none
+  allergens: []
+  tags: []
+
+salt:
+  name: "Salt"
+  query: "salt table"
+  fdc_id: 173468
+  fdc_description: "Salt, table"
+  animal: none
+  allergens: []
+  tags: []
+
+cumin:
+  name: "Cumin"
+  query: "spices cumin seed"
+  fdc_id: 170923
+  fdc_description: "Spices, cumin seed"
+  animal: none
+  allergens: []
+  tags: []
+
+turmeric:
+  name: "Turmeric"
+  query: "spices turmeric ground"
+  fdc_id: 172231
+  fdc_description: "Spices, turmeric, ground"
+  animal: none
+  allergens: []
+  tags: []
+
+curry_powder:
+  name: "Curry powder / garam masala"
+  query: "spices curry powder"
+  fdc_id: 170924
+  fdc_description: "Spices, curry powder"
+  animal: none
+  allergens: []
+  tags: []
+
+chili_powder:
+  name: "Chili powder"
+  query: "spices chili powder"
+  fdc_id: 171319
+  fdc_description: "Spices, chili powder"
+  animal: none
+  allergens: []
+  tags: [spicy]
+
+cayenne:
+  name: "Red chili flakes / cayenne"
+  query: "spices pepper red or cayenne"
+  fdc_id: 170932
+  fdc_description: "Spices, pepper, red or cayenne"
+  animal: none
+  allergens: []
+  tags: [spicy]
+
+paprika:
+  name: "Paprika"
+  query: "spices paprika"
+  fdc_id: 171329
+  fdc_description: "Spices, paprika"
+  animal: none
+  allergens: []
+  tags: []
+
+mustard_seed:
+  name: "Mustard seeds"
+  query: "spices mustard seed ground"
+  fdc_id: 170929
+  fdc_description: "Spices, mustard seed, ground"
+  animal: none
+  allergens: []
+  tags: []
+
+black_pepper:
+  name: "Black pepper"
+  query: "spices pepper black"
+  fdc_id: 170931
+  fdc_description: "Spices, pepper, black"
+  animal: none
+  allergens: []
+  tags: []
+
+coriander_ground:
+  name: "Ground coriander"
+  query: "spices coriander seed"
+  fdc_id: 170922
+  fdc_description: "Spices, coriander seed"
+  animal: none
+  allergens: []
+  tags: []
+
+cinnamon:
+  name: "Cinnamon"
+  query: "spices cinnamon ground"
+  fdc_id: 171320
+  fdc_description: "Spices, cinnamon, ground"
+  animal: none
+  allergens: []
+  tags: []
