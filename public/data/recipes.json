@@ -1141,6 +1141,776 @@
    ]
   },
   {
+   "id": "salmon-teriyaki-bowl",
+   "name": "Salmon Teriyaki Bowl",
+   "cuisine": "japanese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "easy",
+   "cost": 3,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "fish",
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "high-protein",
+    "omega-3"
+   ],
+   "ingredientTags": [
+    "rice",
+    "seafood",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 579,
+    "protein": 37.6,
+    "carbs": 59.9,
+    "fat": 20.8,
+    "fiber": 4.7,
+    "sugar": 9.2,
+    "sodium": 1019
+   },
+   "ingredients": [
+    {
+     "name": "Salmon fillet",
+     "grams": 280.0,
+     "display": "2 salmon fillets (10 oz total)",
+     "fdcId": 175167
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 32.0,
+     "display": "2 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Honey",
+     "grams": 14.0,
+     "display": "2 tsp honey",
+     "fdcId": 169640
+    },
+    {
+     "name": "Rice vinegar",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172237
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 6.0,
+     "display": "1 tsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Broccoli",
+     "grams": 200.0,
+     "display": "2 cups broccoli florets",
+     "fdcId": 170379
+    },
+    {
+     "name": "Carrot",
+     "grams": 60.0,
+     "display": "1 small carrot, ribboned",
+     "fdcId": 170393
+    },
+    {
+     "name": "Scallions",
+     "grams": 15.0,
+     "display": "1 scallion",
+     "fdcId": 170005
+    },
+    {
+     "name": "Sesame seeds",
+     "grams": 4.0,
+     "display": "1 tsp sesame seeds",
+     "fdcId": 170150
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 300.0,
+     "display": "1⅔ cups cooked short-grain rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Stir the soy sauce, honey, vinegar and ginger into a glaze.",
+    "Sear the salmon skin-side down in a dry nonstick pan over medium-high heat for 4 minutes, flip, and cook 2 minutes.",
+    "Pour in the glaze and spoon it over the fish as it bubbles and thickens, about 1 minute.",
+    "Steam the broccoli. Build bowls of rice, salmon, broccoli and carrot, then top with scallion and sesame seeds."
+   ]
+  },
+  {
+   "id": "edamame-sea-salt",
+   "name": "Edamame with Sea Salt",
+   "cuisine": "japanese",
+   "meals": [
+    "snack"
+   ],
+   "servings": 2,
+   "timeMin": 5,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "soy"
+   ],
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 121,
+    "protein": 11.9,
+    "carbs": 8.9,
+    "fat": 5.2,
+    "fiber": 5.2,
+    "sugar": 2.2,
+    "sodium": 200
+   },
+   "ingredients": [
+    {
+     "name": "Edamame, shelled",
+     "grams": 200.0,
+     "display": "1½ cups shelled edamame (or 2 cups in pods)",
+     "fdcId": 168411
+    },
+    {
+     "name": "Salt",
+     "grams": 1.0,
+     "display": "pinch of flaky salt",
+     "fdcId": 173468
+    }
+   ],
+   "steps": [
+    "Boil or microwave the edamame for 4 minutes.",
+    "Drain, sprinkle with flaky salt, and eat warm or cold."
+   ]
+  },
+  {
+   "id": "oyakodon",
+   "name": "Oyakodon (Chicken and Egg Rice Bowl)",
+   "cuisine": "japanese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "medium",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "egg",
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "comfort",
+    "one-pan"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "egg",
+    "rice",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 568,
+    "protein": 42.9,
+    "carbs": 65.7,
+    "fat": 13.5,
+    "fiber": 2.1,
+    "sugar": 8.3,
+    "sodium": 1137
+   },
+   "ingredients": [
+    {
+     "name": "Chicken thigh, skinless",
+     "grams": 250.0,
+     "display": "9 oz chicken thigh, bite-size",
+     "fdcId": 173627
+    },
+    {
+     "name": "Egg",
+     "grams": 150.0,
+     "display": "3 large eggs, lightly beaten",
+     "fdcId": 171287
+    },
+    {
+     "name": "Onion",
+     "grams": 120.0,
+     "display": "1 onion, thinly sliced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Chicken broth, low-sodium",
+     "grams": 180.0,
+     "display": "¾ cup broth",
+     "fdcId": 171609
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 32.0,
+     "display": "2 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 10.0,
+     "display": "2½ tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Scallions",
+     "grams": 15.0,
+     "display": "1 scallion",
+     "fdcId": 170005
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked short-grain rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Simmer the broth, soy sauce, sugar and onion in a small skillet for 4 minutes until the onion softens.",
+    "Add the chicken and simmer 6 minutes, turning once.",
+    "Drizzle in two-thirds of the egg, cover for 1 minute, then add the rest and turn off the heat while it is still soft.",
+    "Slide over bowls of rice and top with scallion."
+   ]
+  },
+  {
+   "id": "tofu-bibimbap",
+   "name": "Tofu Bibimbap",
+   "cuisine": "korean",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 35,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "colorful",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "egg",
+    "mushroom",
+    "rice",
+    "soy",
+    "spicy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 695,
+    "protein": 40.5,
+    "carbs": 76.6,
+    "fat": 28.2,
+    "fiber": 9.7,
+    "sugar": 11.0,
+    "sodium": 1062
+   },
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "grams": 250.0,
+     "display": "9 oz firm tofu, sliced",
+     "fdcId": 172475
+    },
+    {
+     "name": "Spinach",
+     "grams": 150.0,
+     "display": "5 oz spinach",
+     "fdcId": 168462
+    },
+    {
+     "name": "Bean sprouts",
+     "grams": 120.0,
+     "display": "1 cup bean sprouts",
+     "fdcId": 169957
+    },
+    {
+     "name": "Carrot",
+     "grams": 80.0,
+     "display": "1 carrot, julienned",
+     "fdcId": 170393
+    },
+    {
+     "name": "Zucchini",
+     "grams": 120.0,
+     "display": "½ zucchini, julienned",
+     "fdcId": 169291
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "grams": 80.0,
+     "display": "4 shiitake, sliced",
+     "fdcId": 169242
+    },
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 eggs, fried",
+     "fdcId": 171287
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 24.0,
+     "display": "1½ tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Canola oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Garlic",
+     "grams": 6.0,
+     "display": "2 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Sriracha",
+     "grams": 20.0,
+     "display": "4 tsp sriracha (or gochujang)",
+     "fdcId": 171186
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Sesame seeds",
+     "grams": 4.0,
+     "display": "1 tsp sesame seeds",
+     "fdcId": 170150
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked short-grain rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Brown the tofu in the canola oil, then splash with 1 tbsp soy sauce.",
+    "Blanch the spinach and sprouts separately for 30 seconds each, squeeze dry, and season each with a little garlic, sesame oil and salt.",
+    "Quickly stir-fry the carrot, zucchini and mushrooms one at a time in the same pan.",
+    "Mix the sriracha, sugar, remaining soy sauce and a few drops of sesame oil into a sauce.",
+    "Arrange everything over rice in wedges, top with a fried egg and sesame seeds, and mix with the sauce at the table."
+   ]
+  },
+  {
+   "id": "gyeran-bap",
+   "name": "Gyeran-Bap (Egg Rice with Sesame and Soy)",
+   "cuisine": "korean",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 1,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "quick",
+    "comfort"
+   ],
+   "ingredientTags": [
+    "egg",
+    "rice",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 483,
+    "protein": 18.9,
+    "carbs": 54.5,
+    "fat": 20.1,
+    "fiber": 1.3,
+    "sugar": 0.7,
+    "sodium": 695
+   },
+   "ingredients": [
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 185.0,
+     "display": "1 cup hot cooked rice",
+     "fdcId": 168878
+    },
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Canola oil",
+     "grams": 5.0,
+     "display": "1 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Scallions",
+     "grams": 10.0,
+     "display": "1 scallion, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Sesame seeds",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170150
+    }
+   ],
+   "steps": [
+    "Fry the eggs sunny-side up in the oil until the whites are crisp at the edges and the yolks runny.",
+    "Slide them over the hot rice.",
+    "Drizzle with soy sauce and sesame oil, scatter scallion and sesame seeds, and break the yolks into the rice as you eat."
+   ]
+  },
+  {
+   "id": "pho-ga",
+   "name": "Pho-Style Chicken Noodle Soup",
+   "cuisine": "vietnamese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 45,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "fish"
+   ],
+   "tags": [
+    "comfort",
+    "low-fat"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "cilantro",
+    "noodles",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 403,
+    "protein": 37.6,
+    "carbs": 51.0,
+    "fat": 5.7,
+    "fiber": 3.7,
+    "sugar": 5.9,
+    "sodium": 783
+   },
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 450.0,
+     "display": "1 lb chicken breast",
+     "fdcId": 171077
+    },
+    {
+     "name": "Chicken broth, low-sodium",
+     "grams": 1440.0,
+     "display": "6 cups low-sodium broth",
+     "fdcId": 171609
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 onion, halved and charred",
+     "fdcId": 170000
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 30.0,
+     "display": "2-inch piece, halved and charred",
+     "fdcId": 169231
+    },
+    {
+     "name": "Cinnamon",
+     "grams": 2.0,
+     "display": "1 cinnamon stick + 2 star anise",
+     "fdcId": 171320
+    },
+    {
+     "name": "Ground coriander",
+     "grams": 2.0,
+     "display": "1 tsp coriander seeds",
+     "fdcId": 170922
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Sugar",
+     "grams": 6.0,
+     "display": "1½ tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Rice noodles, cooked",
+     "grams": 600.0,
+     "display": "8 oz dry rice noodles, cooked",
+     "fdcId": 168914
+    },
+    {
+     "name": "Bean sprouts",
+     "grams": 150.0,
+     "display": "1½ cups bean sprouts",
+     "fdcId": 169957
+    },
+    {
+     "name": "Basil (Thai or sweet)",
+     "grams": 15.0,
+     "display": "Thai basil sprigs",
+     "fdcId": 172232
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "lime wedges",
+     "fdcId": 168156
+    },
+    {
+     "name": "Jalapeño",
+     "grams": 20.0,
+     "display": "1 jalapeño, sliced",
+     "fdcId": 168576
+    }
+   ],
+   "steps": [
+    "Char the onion and ginger directly over a flame or under the broiler until blackened in spots.",
+    "Toast the cinnamon, star anise and coriander in a dry pot, then add the broth, onion, ginger and chicken. Simmer gently 20 minutes.",
+    "Lift out the chicken and shred it. Strain the broth and season with fish sauce and sugar.",
+    "Divide the noodles and chicken among bowls and ladle the hot broth over. Serve with sprouts, herbs, lime and jalapeño."
+   ]
+  },
+  {
+   "id": "lemongrass-tofu-vermicelli",
+   "name": "Lemongrass Tofu Vermicelli Bowl",
+   "cuisine": "vietnamese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "peanut",
+    "soy"
+   ],
+   "tags": [
+    "fresh",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "noodles",
+    "peanut",
+    "soy",
+    "spicy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 581,
+    "protein": 33.9,
+    "carbs": 61.6,
+    "fat": 25.8,
+    "fiber": 8.5,
+    "sugar": 10.2,
+    "sodium": 744
+   },
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "grams": 300.0,
+     "display": "10 oz firm tofu, sliced",
+     "fdcId": 172475
+    },
+    {
+     "name": "Lemongrass",
+     "grams": 20.0,
+     "display": "1 stalk, minced",
+     "fdcId": 168573
+    },
+    {
+     "name": "Garlic",
+     "grams": 8.0,
+     "display": "2 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 24.0,
+     "display": "1½ tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 12.0,
+     "display": "1 tbsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Rice noodles, cooked",
+     "grams": 300.0,
+     "display": "4 oz dry rice vermicelli, cooked",
+     "fdcId": 168914
+    },
+    {
+     "name": "Romaine lettuce",
+     "grams": 80.0,
+     "display": "shredded lettuce",
+     "fdcId": 169247
+    },
+    {
+     "name": "Cucumber",
+     "grams": 100.0,
+     "display": "½ cucumber, julienned",
+     "fdcId": 168409
+    },
+    {
+     "name": "Carrot",
+     "grams": 80.0,
+     "display": "1 carrot, julienned",
+     "fdcId": 170393
+    },
+    {
+     "name": "Mint",
+     "grams": 8.0,
+     "display": "mint leaves",
+     "fdcId": 173475
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 chili, sliced",
+     "fdcId": 170497
+    },
+    {
+     "name": "Roasted peanuts",
+     "grams": 20.0,
+     "display": "2 tbsp crushed peanuts",
+     "fdcId": 173806
+    }
+   ],
+   "steps": [
+    "Mash the lemongrass, garlic, 1 tbsp soy sauce and 1 tsp sugar together and rub over the tofu. Rest 10 minutes.",
+    "Pan-fry the tofu in the oil until caramelized on both sides.",
+    "Whisk the lime juice, remaining soy sauce and sugar, chili and 3 tbsp water into a dressing.",
+    "Fill bowls with noodles, lettuce, cucumber, carrot and mint, top with tofu and peanuts, and pour over the dressing."
+   ]
+  },
+  {
    "id": "kanda-poha",
    "name": "Kanda Poha",
    "cuisine": "indian",

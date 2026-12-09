@@ -1,0 +1,188 @@
+# Japanese, Korean and Vietnamese recipes: original WATCH versions.
+
+- id: salmon-teriyaki-bowl
+  name: Salmon Teriyaki Bowl
+  cuisine: japanese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 25
+  difficulty: easy
+  cost: 3
+  spice: 0
+  tags: [high-protein, omega-3]
+  ingredients:
+    - { item: salmon, grams: 280, display: "2 salmon fillets (10 oz total)" }
+    - { item: soy_sauce, grams: 32, display: "2 tbsp" }
+    - { item: honey, grams: 14, display: "2 tsp honey" }
+    - { item: rice_vinegar, grams: 10, display: "2 tsp" }
+    - { item: ginger, grams: 6, display: "1 tsp grated" }
+    - { item: broccoli, grams: 200, display: "2 cups broccoli florets" }
+    - { item: carrot, grams: 60, display: "1 small carrot, ribboned" }
+    - { item: scallion, grams: 15, display: "1 scallion" }
+    - { item: sesame_seeds, grams: 4, display: "1 tsp sesame seeds" }
+    - { item: jasmine_rice_cooked, grams: 300, display: "1⅔ cups cooked short-grain rice" }
+  steps:
+    - "Stir the soy sauce, honey, vinegar and ginger into a glaze."
+    - "Sear the salmon skin-side down in a dry nonstick pan over medium-high heat for 4 minutes, flip, and cook 2 minutes."
+    - "Pour in the glaze and spoon it over the fish as it bubbles and thickens, about 1 minute."
+    - "Steam the broccoli. Build bowls of rice, salmon, broccoli and carrot, then top with scallion and sesame seeds."
+
+- id: edamame-sea-salt
+  name: Edamame with Sea Salt
+  cuisine: japanese
+  meals: [snack]
+  servings: 2
+  time_min: 5
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick, high-protein]
+  ingredients:
+    - { item: edamame, grams: 200, display: "1½ cups shelled edamame (or 2 cups in pods)" }
+    - { item: salt, grams: 1, display: "pinch of flaky salt" }
+  steps:
+    - "Boil or microwave the edamame for 4 minutes."
+    - "Drain, sprinkle with flaky salt, and eat warm or cold."
+
+- id: oyakodon
+  name: Oyakodon (Chicken and Egg Rice Bowl)
+  cuisine: japanese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 25
+  difficulty: medium
+  cost: 1
+  spice: 0
+  tags: [comfort, one-pan]
+  ingredients:
+    - { item: chicken_thigh, grams: 250, display: "9 oz chicken thigh, bite-size" }
+    - { item: egg, grams: 150, display: "3 large eggs, lightly beaten" }
+    - { item: onion, grams: 120, display: "1 onion, thinly sliced" }
+    - { item: chicken_broth, grams: 180, display: "¾ cup broth" }
+    - { item: soy_sauce, grams: 32, display: "2 tbsp" }
+    - { item: sugar, grams: 10, display: "2½ tsp" }
+    - { item: scallion, grams: 15, display: "1 scallion" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked short-grain rice" }
+  steps:
+    - "Simmer the broth, soy sauce, sugar and onion in a small skillet for 4 minutes until the onion softens."
+    - "Add the chicken and simmer 6 minutes, turning once."
+    - "Drizzle in two-thirds of the egg, cover for 1 minute, then add the rest and turn off the heat while it is still soft."
+    - "Slide over bowls of rice and top with scallion."
+
+- id: tofu-bibimbap
+  name: Tofu Bibimbap
+  cuisine: korean
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 35
+  difficulty: medium
+  cost: 2
+  spice: 2
+  tags: [colorful, meal-prep]
+  ingredients:
+    - { item: firm_tofu, grams: 250, display: "9 oz firm tofu, sliced" }
+    - { item: spinach, grams: 150, display: "5 oz spinach" }
+    - { item: bean_sprouts, grams: 120, display: "1 cup bean sprouts" }
+    - { item: carrot, grams: 80, display: "1 carrot, julienned" }
+    - { item: zucchini, grams: 120, display: "½ zucchini, julienned" }
+    - { item: shiitake, grams: 80, display: "4 shiitake, sliced" }
+    - { item: egg, grams: 100, display: "2 eggs, fried" }
+    - { item: soy_sauce, grams: 24, display: "1½ tbsp" }
+    - { item: sesame_oil, grams: 10, display: "2 tsp" }
+    - { item: canola_oil, grams: 10, display: "2 tsp" }
+    - { item: garlic, grams: 6, display: "2 cloves, minced" }
+    - { item: sriracha, grams: 20, display: "4 tsp sriracha (or gochujang)" }
+    - { item: sugar, grams: 4, display: "1 tsp" }
+    - { item: sesame_seeds, grams: 4, display: "1 tsp sesame seeds" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked short-grain rice" }
+  steps:
+    - "Brown the tofu in the canola oil, then splash with 1 tbsp soy sauce."
+    - "Blanch the spinach and sprouts separately for 30 seconds each, squeeze dry, and season each with a little garlic, sesame oil and salt."
+    - "Quickly stir-fry the carrot, zucchini and mushrooms one at a time in the same pan."
+    - "Mix the sriracha, sugar, remaining soy sauce and a few drops of sesame oil into a sauce."
+    - "Arrange everything over rice in wedges, top with a fried egg and sesame seeds, and mix with the sauce at the table."
+
+- id: gyeran-bap
+  name: Gyeran-Bap (Egg Rice with Sesame and Soy)
+  cuisine: korean
+  meals: [breakfast]
+  servings: 1
+  time_min: 10
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick, comfort]
+  ingredients:
+    - { item: jasmine_rice_cooked, grams: 185, display: "1 cup hot cooked rice" }
+    - { item: egg, grams: 100, display: "2 eggs" }
+    - { item: canola_oil, grams: 5, display: "1 tsp" }
+    - { item: soy_sauce, grams: 10, display: "2 tsp" }
+    - { item: sesame_oil, grams: 4, display: "1 tsp" }
+    - { item: scallion, grams: 10, display: "1 scallion, sliced" }
+    - { item: sesame_seeds, grams: 2, display: "½ tsp" }
+  steps:
+    - "Fry the eggs sunny-side up in the oil until the whites are crisp at the edges and the yolks runny."
+    - "Slide them over the hot rice."
+    - "Drizzle with soy sauce and sesame oil, scatter scallion and sesame seeds, and break the yolks into the rice as you eat."
+
+- id: pho-ga
+  name: Pho-Style Chicken Noodle Soup
+  cuisine: vietnamese
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 45
+  difficulty: medium
+  cost: 2
+  spice: 1
+  tags: [comfort, low-fat]
+  ingredients:
+    - { item: chicken_breast, grams: 450, display: "1 lb chicken breast" }
+    - { item: chicken_broth, grams: 1440, display: "6 cups low-sodium broth" }
+    - { item: onion, grams: 150, display: "1 onion, halved and charred" }
+    - { item: ginger, grams: 30, display: "2-inch piece, halved and charred" }
+    - { item: cinnamon, grams: 2, display: "1 cinnamon stick + 2 star anise" }
+    - { item: coriander_ground, grams: 2, display: "1 tsp coriander seeds" }
+    - { item: fish_sauce, grams: 30, display: "2 tbsp" }
+    - { item: sugar, grams: 6, display: "1½ tsp" }
+    - { item: rice_noodles_cooked, grams: 600, display: "8 oz dry rice noodles, cooked" }
+    - { item: bean_sprouts, grams: 150, display: "1½ cups bean sprouts" }
+    - { item: basil, grams: 15, display: "Thai basil sprigs" }
+    - { item: cilantro, grams: 10, display: "cilantro" }
+    - { item: lime_juice, grams: 30, display: "lime wedges" }
+    - { item: jalapeno, grams: 20, display: "1 jalapeño, sliced" }
+  steps:
+    - "Char the onion and ginger directly over a flame or under the broiler until blackened in spots."
+    - "Toast the cinnamon, star anise and coriander in a dry pot, then add the broth, onion, ginger and chicken. Simmer gently 20 minutes."
+    - "Lift out the chicken and shred it. Strain the broth and season with fish sauce and sugar."
+    - "Divide the noodles and chicken among bowls and ladle the hot broth over. Serve with sprouts, herbs, lime and jalapeño."
+
+- id: lemongrass-tofu-vermicelli
+  name: Lemongrass Tofu Vermicelli Bowl
+  cuisine: vietnamese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 30
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [fresh, meal-prep]
+  ingredients:
+    - { item: firm_tofu, grams: 300, display: "10 oz firm tofu, sliced" }
+    - { item: lemongrass, grams: 20, display: "1 stalk, minced" }
+    - { item: garlic, grams: 8, display: "2 cloves, minced" }
+    - { item: soy_sauce, grams: 24, display: "1½ tbsp" }
+    - { item: sugar, grams: 12, display: "1 tbsp" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: rice_noodles_cooked, grams: 300, display: "4 oz dry rice vermicelli, cooked" }
+    - { item: lettuce, grams: 80, display: "shredded lettuce" }
+    - { item: cucumber, grams: 100, display: "½ cucumber, julienned" }
+    - { item: carrot, grams: 80, display: "1 carrot, julienned" }
+    - { item: mint, grams: 8, display: "mint leaves" }
+    - { item: lime_juice, grams: 30, display: "2 tbsp" }
+    - { item: green_chili, grams: 5, display: "1 chili, sliced" }
+    - { item: peanuts, grams: 20, display: "2 tbsp crushed peanuts" }
+  steps:
+    - "Mash the lemongrass, garlic, 1 tbsp soy sauce and 1 tsp sugar together and rub over the tofu. Rest 10 minutes."
+    - "Pan-fry the tofu in the oil until caramelized on both sides."
+    - "Whisk the lime juice, remaining soy sauce and sugar, chili and 3 tbsp water into a dressing."
+    - "Fill bowls with noodles, lettuce, cucumber, carrot and mint, top with tofu and peanuts, and pour over the dressing."
