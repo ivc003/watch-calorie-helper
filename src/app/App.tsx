@@ -1,41 +1,42 @@
-import { HashRouter, Navigate, NavLink, Route, Routes } from 'react-router';
+import { HashRouter, Navigate, Route, Routes } from 'react-router';
+import { Card } from '../components/Card';
+import { PageHeader } from '../components/PageHeader';
+import { Onboarding } from '../features/onboarding/Onboarding';
+import { Shell } from './Shell';
+import { useStore } from './store';
+import { useApplyTheme } from './useTheme';
 
-const TABS = ['today', 'plan', 'progress', 'profile'] as const;
-
-function Placeholder({ name }: { name: string }) {
+function Placeholder({ title }: { title: string }) {
   return (
-    <section className="rounded-card bg-card p-6 shadow-card">
-      <h2 className="title-2 capitalize">{name}</h2>
-      <p className="mt-2 text-text-2">Coming soon.</p>
-    </section>
+    <>
+      <PageHeader title={title} />
+      <Card>
+        <p className="text-text-2">This tab is being built.</p>
+      </Card>
+    </>
   );
 }
 
 export default function App() {
+  const onboarded = useStore((s) => s.onboarded);
+  const theme = useStore((s) => s.theme);
+  useApplyTheme(theme);
+
   return (
     <HashRouter>
-      <main className="mx-auto max-w-[1100px] space-y-6 p-6">
-        <h1 className="title-1">WATCH</h1>
-        <nav className="flex gap-2" aria-label="Main">
-          {TABS.map((t) => (
-            <NavLink
-              key={t}
-              to={`/${t}`}
-              className={({ isActive }) =>
-                `press rounded-full px-4 py-2 capitalize ${isActive ? 'bg-blue text-white' : 'bg-fill'}`
-              }
-            >
-              {t}
-            </NavLink>
-          ))}
-        </nav>
-        <Routes>
-          {TABS.map((t) => (
-            <Route key={t} path={`/${t}`} element={<Placeholder name={t} />} />
-          ))}
-          <Route path="*" element={<Navigate to="/today" replace />} />
-        </Routes>
-      </main>
+      <Routes>
+        <Route
+          path="/welcome/*"
+          element={onboarded ? <Navigate to="/today" replace /> : <Onboarding />}
+        />
+        <Route element={onboarded ? <Shell /> : <Navigate to="/welcome" replace />}>
+          <Route path="/today" element={<Placeholder title="Today" />} />
+          <Route path="/plan" element={<Placeholder title="Plan" />} />
+          <Route path="/progress" element={<Placeholder title="Progress" />} />
+          <Route path="/profile" element={<Placeholder title="Profile" />} />
+        </Route>
+        <Route path="*" element={<Navigate to={onboarded ? '/today' : '/welcome'} replace />} />
+      </Routes>
     </HashRouter>
   );
 }
