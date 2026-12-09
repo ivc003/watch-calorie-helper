@@ -5,7 +5,7 @@
  */
 import { spawn } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
-import { chromium, type Page } from 'playwright';
+import { chromium, type Locator, type Page } from 'playwright';
 
 const PORT = 4173;
 const BASE = `http://localhost:${PORT}/watch-calorie-helper`;
@@ -21,6 +21,17 @@ interface Shot {
   /** Navigate and arrange the page. */
   run: (page: Page) => Promise<void>;
   fullPage?: boolean;
+  /** Capture just this element instead of the viewport. */
+  target?: (page: Page) => Locator;
+}
+
+const card = (page: Page, heading: string) =>
+  page.locator('div.rounded-card', { has: page.getByRole('heading', { name: heading }) }).first();
+
+async function sampleAt(page: Page, route: string) {
+  await loadSample(page);
+  await page.goto(`${APP}#/${route}`);
+  await page.waitForTimeout(1500);
 }
 
 const click = (page: Page, name: string | RegExp) =>
@@ -90,7 +101,27 @@ const SHOTS: Shot[] = [
       await click(p, 'Shellfish');
     },
   },
-  { name: 'today', viewport: DESKTOP, run: loadSample },
+  { name: 'today', viewport: DESKTOP, run: (p) => sampleAt(p, 'today') },
+  { name: 'plan', viewport: DESKTOP, run: (p) => sampleAt(p, 'plan') },
+  {
+    name: 'recipe-sheet',
+    viewport: DESKTOP,
+    run: async (p) => {
+      await sampleAt(p, 'plan');
+      await p.locator('[aria-roledescription^="meal card"]').nth(14).click();
+      await p.getByRole('dialog').waitFor();
+      await p.waitForTimeout(500);
+    },
+  },
+  { name: 'progress-timeline', viewport: DESKTOP, run: (p) => sampleAt(p, 'progress') },
+  {
+    name: 'progress-actual',
+    viewport: DESKTOP,
+    run: (p) => sampleAt(p, 'progress'),
+    target: (p) => card(p, 'Actual vs projected'),
+  },
+  { name: 'mobile-today', viewport: MOBILE, run: (p) => sampleAt(p, 'today') },
+  { name: 'mobile-plan', viewport: MOBILE, run: (p) => sampleAt(p, 'plan') },
 ];
 
 function waitForServer(url: string, ms = 20_000): Promise<void> {
@@ -130,7 +161,8 @@ async function main() {
       const page = await ctx.newPage();
       await shot.run(page);
       const file = `${OUT}/${shot.name}.png`;
-      await page.screenshot({ path: file, fullPage: shot.fullPage ?? false });
+      if (shot.target) await shot.target(page).screenshot({ path: file });
+      else await page.screenshot({ path: file, fullPage: shot.fullPage ?? false });
       console.log(`✓ ${file}`);
       await ctx.close();
     }
