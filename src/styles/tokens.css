@@ -1,0 +1,67 @@
+/* WATCH design tokens (SPEC §9). Light is the default; `.dark` on <html> switches. */
+:root {
+  color-scheme: light;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif;
+
+  /* Surfaces & text */
+  --c-bg: #f5f5f7;
+  --c-card: #ffffff;
+  --c-card-elevated: #ffffff;
+  --c-fill: rgba(118, 118, 128, 0.12);
+  --c-text: #1d1d1f;
+  --c-text-2: #6e6e73;
+  --c-separator: rgba(0, 0, 0, 0.08);
+  --c-glass: rgba(245, 245, 247, 0.72);
+
+  /* Accents */
+  --c-blue: #0a84ff;
+  --c-blue-text: #0066cc; /* AA on light backgrounds */
+  --c-green: #34c759;
+  --c-green-text: #1f8a3b;
+  --c-orange: #ff9500;
+  --c-orange-text: #b36200;
+  --c-red: #ff3b30;
+  --c-red-text: #d70015;
+
+  /* Rings */
+  --c-ring-kcal: #ff2d55;
+  --c-ring-protein: #30d158;
+  --c-ring-carbs: #0a84ff;
+  --c-ring-fat: #ffd60a;
+
+  /* Shape & elevation */
+  --r-card: 20px;
+  --r-control: 12px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-lift: 0 4px 8px rgba(0, 0, 0, 0.08), 0 20px 40px rgba(0, 0, 0, 0.16);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 240ms;
+
+  --content-max: 1100px;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --c-bg: #000000;
+  --c-card: #1c1c1e;
+  --c-card-elevated: #2c2c2e;
+  --c-fill: rgba(118, 118, 128, 0.24);
+  --c-text: #f5f5f7;
+  --c-text-2: #a1a1a6;
+  --c-separator: rgba(255, 255, 255, 0.12);
+  --c-glass: rgba(22, 22, 24, 0.72);
+  --c-blue-text: #409cff;
+  --c-green-text: #30d158;
+  --c-orange-text: #ffb340;
+  --c-red-text: #ff6961;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}

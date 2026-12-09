@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Expose tokens as Tailwind utilities: bg-card, text-text-2, rounded-card, ... */
+@theme inline {
+  --font-sans: var(--font-sans);
+  --color-bg: var(--c-bg);
+  --color-card: var(--c-card);
+  --color-card-elevated: var(--c-card-elevated);
+  --color-fill: var(--c-fill);
+  --color-text: var(--c-text);
+  --color-text-2: var(--c-text-2);
+  --color-separator: var(--c-separator);
+  --color-glass: var(--c-glass);
+  --color-blue: var(--c-blue);
+  --color-blue-text: var(--c-blue-text);
+  --color-green: var(--c-green);
+  --color-green-text: var(--c-green-text);
+  --color-orange: var(--c-orange);
+  --color-orange-text: var(--c-orange-text);
+  --color-red: var(--c-red);
+  --color-red-text: var(--c-red-text);
+  --color-kcal: var(--c-ring-kcal);
+  --color-protein: var(--c-ring-protein);
+  --color-carbs: var(--c-ring-carbs);
+  --color-fat: var(--c-ring-fat);
+  --radius-card: var(--r-card);
+  --radius-control: var(--r-control);
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    background: var(--c-bg);
+    color: var(--c-text);
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    outline: 3px solid var(--c-blue);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .glass {
+    background: var(--c-glass);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(20px) saturate(180%);
+  }
+  .press {
+    transition: transform var(--dur) var(--ease-out), opacity var(--dur) var(--ease-out),
+      background-color var(--dur) var(--ease-out);
+  }
+  .press:active {
+    transform: scale(0.97);
+  }
+  .title-1 {
+    font-size: 34px;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .title-2 {
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+  .title-3 {
+    font-size: 22px;
+    line-height: 1.2;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
