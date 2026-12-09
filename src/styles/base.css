@@ -64,7 +64,9 @@
     backdrop-filter: blur(20px) saturate(180%);
   }
   .press {
-    transition: transform var(--dur) var(--ease-out), opacity var(--dur) var(--ease-out),
+    transition:
+      transform var(--dur) var(--ease-out),
+      opacity var(--dur) var(--ease-out),
       background-color var(--dur) var(--ease-out);
   }
   .press:active {
