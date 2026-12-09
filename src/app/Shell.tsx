@@ -11,6 +11,7 @@ import { cx } from '../components/cx';
 import { Banner } from '../components/Banner';
 import { storageFailed } from '../lib/storage/safeStorage';
 import { useStore } from './store';
+import { usePlanBootstrap } from './usePlanBootstrap';
 
 export const TABS: { to: string; label: string; icon: LucideIcon }[] = [
   { to: '/today', label: 'Today', icon: CalendarDays },
@@ -21,6 +22,7 @@ export const TABS: { to: string; label: string; icon: LucideIcon }[] = [
 
 export function Shell() {
   const isSample = useStore((s) => s.isSample);
+  usePlanBootstrap();
   return (
     <div className="min-h-dvh pb-[calc(env(safe-area-inset-bottom)+5rem)] md:pb-10">
       <a
