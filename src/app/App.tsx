@@ -2,6 +2,7 @@ import { HashRouter, Navigate, Route, Routes } from 'react-router';
 import { Card } from '../components/Card';
 import { PageHeader } from '../components/PageHeader';
 import { Onboarding } from '../features/onboarding/Onboarding';
+import { PlanPage } from '../features/plan/PlanPage';
 import { Shell } from './Shell';
 import { useStore } from './store';
 import { useApplyTheme } from './useTheme';
@@ -31,7 +32,7 @@ export default function App() {
         />
         <Route element={onboarded ? <Shell /> : <Navigate to="/welcome" replace />}>
           <Route path="/today" element={<Placeholder title="Today" />} />
-          <Route path="/plan" element={<Placeholder title="Plan" />} />
+          <Route path="/plan" element={<PlanPage />} />
           <Route path="/progress" element={<Placeholder title="Progress" />} />
           <Route path="/profile" element={<Placeholder title="Profile" />} />
         </Route>
