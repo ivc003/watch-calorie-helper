@@ -10,19 +10,20 @@
   --c-card-elevated: #ffffff;
   --c-fill: rgba(118, 118, 128, 0.12);
   --c-text: #1d1d1f;
-  --c-text-2: #6e6e73;
+  --c-text-2: #616166; /* spec #6E6E73, darkened for AA on control fills */
   --c-separator: rgba(0, 0, 0, 0.08);
   --c-glass: rgba(245, 245, 247, 0.72);
 
   /* Accents */
-  --c-blue: #0a84ff;
+  --c-blue: #0071e3; /* filled actions: white text passes AA (spec accent #0A84FF stays on rings) */
   --c-blue-text: #0066cc; /* AA on light backgrounds */
   --c-green: #34c759;
-  --c-green-text: #1f8a3b;
+  --c-green-text: #1a7f35;
   --c-orange: #ff9500;
-  --c-orange-text: #b36200;
+  --c-orange-text: #985200;
   --c-red: #ff3b30;
   --c-red-text: #d70015;
+  --c-red-strong: #d70015; /* destructive fills with white text */
 
   /* Rings */
   --c-ring-kcal: #ff2d55;
@@ -45,6 +46,7 @@
 
 :root.dark {
   color-scheme: dark;
+  --c-blue: #0071e3;
   --c-bg: #000000;
   --c-card: #1c1c1e;
   --c-card-elevated: #2c2c2e;

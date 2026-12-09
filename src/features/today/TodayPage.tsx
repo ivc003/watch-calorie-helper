@@ -83,7 +83,7 @@ export function TodayPage() {
               )}
             >
               <span
-                className={cx('text-[12px] font-medium', sel ? 'text-white/85' : 'text-text-2')}
+                className={cx('text-[12px] font-medium', sel ? 'text-white' : 'text-text-2')}
               >
                 {weekdayShort(dd)}
               </span>

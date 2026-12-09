@@ -142,7 +142,7 @@ export function RecipeDetails({ recipe, servings }: { recipe: Recipe; servings: 
           href="https://fdc.nal.usda.gov/"
           target="_blank"
           rel="noreferrer"
-          className="text-blue-text hover:underline"
+          className="text-blue-text underline underline-offset-2"
         >
           USDA FoodData Central
         </a>{' '}

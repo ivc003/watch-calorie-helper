@@ -8,7 +8,7 @@ const VARIANT: Record<Variant, string> = {
   primary: 'bg-blue text-white hover:brightness-110 disabled:bg-fill disabled:text-text-2',
   secondary: 'bg-fill text-text hover:bg-separator disabled:text-text-2',
   ghost: 'bg-transparent text-blue-text hover:bg-fill disabled:text-text-2',
-  destructive: 'bg-red text-white hover:brightness-110 disabled:bg-fill disabled:text-text-2',
+  destructive: 'bg-red-strong text-white hover:brightness-110 disabled:bg-fill disabled:text-text-2',
 };
 
 const SIZE: Record<Size, string> = {

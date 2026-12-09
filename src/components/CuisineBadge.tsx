@@ -8,10 +8,10 @@ export function CuisineBadge({ cuisine, className }: { cuisine: Cuisine; classNa
   return (
     <span
       className={cx(
-        'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide',
+        'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-text',
         className,
       )}
-      style={{ background: `${color}1f`, color }}
+      style={{ background: `${color}24` }}
     >
       <span className="size-1.5 rounded-full" style={{ background: color }} aria-hidden />
       {CUISINE_LABEL[cuisine]}

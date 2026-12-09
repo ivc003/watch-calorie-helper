@@ -158,7 +158,7 @@ export function PlanGrid({ plan, index, targetKcal, meals, shake, onOpen }: Grid
               )}
             >
               <span className="text-[13px] font-semibold">{weekdayShort(date)}</span>
-              <span className={cx('text-[12px]', isToday ? 'text-white/85' : 'text-text-2')}>
+              <span className={cx('text-[12px]', isToday ? 'text-white' : 'text-text-2')}>
                 {isToday ? 'Today' : formatShortDate(date)}
               </span>
             </header>

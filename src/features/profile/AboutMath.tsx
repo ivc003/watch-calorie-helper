@@ -62,7 +62,7 @@ export function AboutMath() {
                     href={i.source.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-blue-text hover:underline"
+                    className="text-blue-text underline underline-offset-2"
                   >
                     {i.source.label}
                   </a>
