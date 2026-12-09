@@ -1,0 +1,1144 @@
+{
+ "generatedAt": "2026-12-08",
+ "source": {
+  "name": "USDA FoodData Central",
+  "url": "https://fdc.nal.usda.gov/",
+  "license": "CC0 1.0"
+ },
+ "recipes": [
+  {
+   "id": "ginger-chicken-congee",
+   "name": "Ginger Chicken Congee",
+   "cuisine": "chinese",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "servings": 4,
+   "timeMin": 50,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "comfort",
+    "one-pot",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "rice",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 327,
+    "protein": 27.8,
+    "carbs": 41.1,
+    "fat": 5.3,
+    "fiber": 1.0,
+    "sugar": 0.7,
+    "sodium": 625
+   },
+   "ingredients": [
+    {
+     "name": "White rice, uncooked",
+     "grams": 180.0,
+     "display": "1 cup uncooked rice, rinsed",
+     "fdcId": 168877
+    },
+    {
+     "name": "Chicken broth, low-sodium",
+     "grams": 960.0,
+     "display": "4 cups low-sodium broth (+ 2 cups water)",
+     "fdcId": 171609
+    },
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 340.0,
+     "display": "12 oz chicken breast",
+     "fdcId": 171077
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 30.0,
+     "display": "2-inch piece, cut into thin matchsticks",
+     "fdcId": 169231
+    },
+    {
+     "name": "Scallions",
+     "grams": 30.0,
+     "display": "3 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 16.0,
+     "display": "1 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 5.0,
+     "display": "1 tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pinch of white or black pepper",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Bring the rice, broth, 2 cups of water and half the ginger to a boil in a heavy pot, then drop to a bare simmer with the lid ajar.",
+    "Lay the whole chicken breast on top and poach for 15 minutes. Lift it out, shred it with two forks, and set aside.",
+    "Keep simmering the rice, stirring the bottom every 10 minutes, until it breaks down into a silky porridge (about 35 minutes total). Add water if it gets too thick.",
+    "Stir the chicken back in, season with salt and pepper, and ladle into bowls.",
+    "Top each bowl with the remaining ginger, scallions, a splash of soy sauce and a few drops of sesame oil."
+   ]
+  },
+  {
+   "id": "scallion-egg-pancake",
+   "name": "Scallion Egg Pancake",
+   "cuisine": "chinese",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "dairy",
+    "egg",
+    "gluten",
+    "sesame"
+   ],
+   "tags": [
+    "quick",
+    "street-food"
+   ],
+   "ingredientTags": [
+    "egg"
+   ],
+   "perServing": {
+    "kcal": 347,
+    "protein": 13.3,
+    "carbs": 39.0,
+    "fat": 14.9,
+    "fiber": 1.7,
+    "sugar": 3.8,
+    "sodium": 491
+   },
+   "ingredients": [
+    {
+     "name": "All-purpose flour",
+     "grams": 90.0,
+     "display": "¾ cup flour",
+     "fdcId": 168894
+    },
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Milk, 2%",
+     "grams": 120.0,
+     "display": "½ cup milk",
+     "fdcId": 171267
+    },
+    {
+     "name": "Scallions",
+     "grams": 40.0,
+     "display": "4 scallions, finely sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Salt",
+     "grams": 2.0,
+     "display": "⅓ tsp",
+     "fdcId": 173468
+    }
+   ],
+   "steps": [
+    "Whisk the flour, milk, eggs, salt and sesame oil into a smooth, pourable batter. Fold in the scallions.",
+    "Heat half the canola oil in a nonstick pan over medium heat and pour in half the batter, tilting to spread it thin.",
+    "Cook until the edges lift and the bottom is spotted gold, about 2 minutes, then flip and cook 1 minute more.",
+    "Repeat with the remaining oil and batter. Roll up or cut into wedges and eat warm."
+   ]
+  },
+  {
+   "id": "ginger-vegetable-congee",
+   "name": "Ginger Vegetable Congee with Peanuts",
+   "cuisine": "chinese",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 4,
+   "timeMin": 45,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "peanut",
+    "sesame"
+   ],
+   "tags": [
+    "comfort",
+    "one-pot",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "mushroom",
+    "peanut",
+    "rice"
+   ],
+   "perServing": {
+    "kcal": 273,
+    "protein": 8.1,
+    "carbs": 45.8,
+    "fat": 7.0,
+    "fiber": 3.2,
+    "sugar": 3.6,
+    "sodium": 1139
+   },
+   "ingredients": [
+    {
+     "name": "White rice, uncooked",
+     "grams": 180.0,
+     "display": "1 cup uncooked rice, rinsed",
+     "fdcId": 168877
+    },
+    {
+     "name": "Vegetable broth",
+     "grams": 960.0,
+     "display": "4 cups broth (+ 2 cups water)",
+     "fdcId": 171583
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "grams": 150.0,
+     "display": "6 shiitake mushrooms, sliced",
+     "fdcId": 169242
+    },
+    {
+     "name": "Bok choy",
+     "grams": 200.0,
+     "display": "2 heads baby bok choy, chopped",
+     "fdcId": 170390
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 25.0,
+     "display": "1½-inch piece, julienned",
+     "fdcId": 169231
+    },
+    {
+     "name": "Scallions",
+     "grams": 30.0,
+     "display": "3 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Roasted peanuts",
+     "grams": 40.0,
+     "display": "¼ cup roasted peanuts, chopped",
+     "fdcId": 173806
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 5.0,
+     "display": "1 tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Salt",
+     "grams": 4.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pinch of white pepper",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Simmer the rice with the broth, 2 cups of water and half the ginger, partly covered, stirring now and then, for 30 minutes.",
+    "Add the mushrooms and keep simmering until the rice is creamy, about 10 minutes more.",
+    "Stir in the bok choy for the last 2 minutes so it stays bright green. Season with salt and pepper.",
+    "Serve topped with peanuts, scallions, the remaining ginger and a few drops of sesame oil."
+   ]
+  },
+  {
+   "id": "tomato-egg-stir-fry",
+   "name": "Tomato and Egg Stir-Fry",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 15,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg"
+   ],
+   "tags": [
+    "quick",
+    "home-style"
+   ],
+   "ingredientTags": [
+    "egg",
+    "rice"
+   ],
+   "perServing": {
+    "kcal": 527,
+    "protein": 19.5,
+    "carbs": 64.3,
+    "fat": 20.9,
+    "fiber": 3.4,
+    "sugar": 8.9,
+    "sodium": 737
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 200.0,
+     "display": "4 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Tomato",
+     "grams": 400.0,
+     "display": "3 medium tomatoes, cut into wedges",
+     "fdcId": 170457
+    },
+    {
+     "name": "Scallions",
+     "grams": 20.0,
+     "display": "2 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Canola oil",
+     "grams": 21.0,
+     "display": "1½ tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Sugar",
+     "grams": 6.0,
+     "display": "1½ tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked jasmine rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Beat the eggs with a pinch of salt. Scramble them in 1 tbsp hot oil until just set in large soft curds, then slide onto a plate.",
+    "Add the remaining oil and the tomatoes to the pan. Cook over high heat, pressing a few wedges, until they collapse into a glossy sauce (3–4 minutes).",
+    "Stir in the sugar and salt, return the eggs, and fold gently for 30 seconds.",
+    "Scatter scallions on top and serve over rice."
+   ]
+  },
+  {
+   "id": "steamed-ginger-scallion-fish",
+   "name": "Steamed Fish with Ginger and Scallion",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "fish",
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "high-protein",
+    "low-fat"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "rice",
+    "seafood",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 518,
+    "protein": 44.8,
+    "carbs": 61.6,
+    "fat": 9.4,
+    "fiber": 3.2,
+    "sugar": 4.6,
+    "sodium": 1093
+   },
+   "ingredients": [
+    {
+     "name": "Cod fillet",
+     "grams": 400.0,
+     "display": "2 cod fillets (14 oz total)",
+     "fdcId": 171955
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 20.0,
+     "display": "1-inch piece, julienned",
+     "fdcId": 169231
+    },
+    {
+     "name": "Scallions",
+     "grams": 40.0,
+     "display": "4 scallions, cut into thin strips",
+     "fdcId": 170005
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 32.0,
+     "display": "2 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp, heated until smoking",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "small handful cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Bok choy",
+     "grams": 300.0,
+     "display": "3 heads baby bok choy, halved",
+     "fdcId": 170390
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Set the fish on a heatproof plate, scatter half the ginger over it, and steam over boiling water for 8–10 minutes, until it flakes.",
+    "Steam the bok choy alongside (or after) for 3 minutes.",
+    "Pour off the fish liquid. Mix the soy sauce, sugar and 1 tbsp hot water and spoon it over the fish.",
+    "Pile the remaining ginger, scallions and cilantro on top, then carefully pour the smoking oil over them so they sizzle.",
+    "Serve with rice and the bok choy."
+   ]
+  },
+  {
+   "id": "lighter-mapo-tofu",
+   "name": "Lighter Mapo Tofu with Mushrooms",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 3,
+   "timeMin": 30,
+   "difficulty": "medium",
+   "cost": 1,
+   "spice": 2,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "spicy",
+    "sichuan-style"
+   ],
+   "ingredientTags": [
+    "mushroom",
+    "rice",
+    "soy",
+    "spicy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 558,
+    "protein": 33.9,
+    "carbs": 68.5,
+    "fat": 19.1,
+    "fiber": 6.8,
+    "sugar": 3.6,
+    "sodium": 910
+   },
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "grams": 450.0,
+     "display": "1 block (16 oz) firm tofu, cubed",
+     "fdcId": 172475
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "grams": 150.0,
+     "display": "6 shiitake, finely chopped",
+     "fdcId": 169242
+    },
+    {
+     "name": "Garlic",
+     "grams": 10.0,
+     "display": "3 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 10.0,
+     "display": "1 tbsp minced",
+     "fdcId": 169231
+    },
+    {
+     "name": "Scallions",
+     "grams": 30.0,
+     "display": "3 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 32.0,
+     "display": "2 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Chili powder",
+     "grams": 6.0,
+     "display": "2 tsp chili powder (in place of chili bean paste)",
+     "fdcId": 171319
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 2.0,
+     "display": "½ tsp chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Cornstarch",
+     "grams": 8.0,
+     "display": "1 tbsp, mixed with 2 tbsp water",
+     "fdcId": 169698
+    },
+    {
+     "name": "Vegetable broth",
+     "grams": 240.0,
+     "display": "1 cup broth",
+     "fdcId": 171583
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Soak the tofu cubes in hot salted water for 5 minutes so they hold together, then drain.",
+    "Fry the mushrooms in the oil until browned and dry. Add the garlic, ginger, chili powder and chili flakes and stir for 30 seconds until fragrant and red.",
+    "Pour in the broth, soy sauce and sugar, bring to a simmer, and slide in the tofu. Simmer 5 minutes without stirring too hard.",
+    "Stir in the cornstarch slurry until the sauce turns glossy and clings to the tofu.",
+    "Finish with scallions and serve over rice."
+   ]
+  },
+  {
+   "id": "beef-and-broccoli",
+   "name": "Beef and Broccoli",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 25,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "high-protein",
+    "takeout-style"
+   ],
+   "ingredientTags": [
+    "beef",
+    "rice",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 529,
+    "protein": 33.8,
+    "carbs": 67.3,
+    "fat": 13.4,
+    "fiber": 3.9,
+    "sugar": 5.1,
+    "sodium": 763
+   },
+   "ingredients": [
+    {
+     "name": "Beef flank steak",
+     "grams": 450.0,
+     "display": "1 lb flank steak, sliced thin across the grain",
+     "fdcId": 168609
+    },
+    {
+     "name": "Broccoli",
+     "grams": 450.0,
+     "display": "1 large head, cut into florets",
+     "fdcId": 170379
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 10.0,
+     "display": "1 tbsp minced",
+     "fdcId": 169231
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 48.0,
+     "display": "3 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 12.0,
+     "display": "1 tbsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Cornstarch",
+     "grams": 12.0,
+     "display": "1½ tbsp",
+     "fdcId": 169698
+    },
+    {
+     "name": "Canola oil",
+     "grams": 21.0,
+     "display": "1½ tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 740.0,
+     "display": "4 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Toss the beef with 1 tbsp soy sauce and 1 tbsp cornstarch and let it sit while you prep.",
+    "Steam or blanch the broccoli for 2 minutes so it is bright and just tender.",
+    "Sear the beef in a very hot pan with 1 tbsp oil in two batches, 1 minute per side. Set aside.",
+    "Add the remaining oil, garlic and ginger, then the broccoli, remaining soy sauce, sugar, ½ cup water and the rest of the cornstarch. Stir until thick.",
+    "Return the beef, toss to coat, and serve over rice."
+   ]
+  },
+  {
+   "id": "garlic-bok-choy-tofu",
+   "name": "Garlic Bok Choy with Crispy Tofu",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "quick"
+   ],
+   "ingredientTags": [
+    "rice",
+    "soy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 552,
+    "protein": 34.9,
+    "carbs": 53.3,
+    "fat": 25.6,
+    "fiber": 8.4,
+    "sugar": 3.1,
+    "sodium": 834
+   },
+   "ingredients": [
+    {
+     "name": "Bok choy",
+     "grams": 450.0,
+     "display": "1 lb bok choy, halved lengthwise",
+     "fdcId": 170390
+    },
+    {
+     "name": "Firm tofu",
+     "grams": 300.0,
+     "display": "10 oz firm tofu, pressed and cubed",
+     "fdcId": 172475
+    },
+    {
+     "name": "Garlic",
+     "grams": 15.0,
+     "display": "5 cloves, sliced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 24.0,
+     "display": "1½ tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Cornstarch",
+     "grams": 6.0,
+     "display": "2 tsp",
+     "fdcId": 169698
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Brown rice, cooked",
+     "grams": 300.0,
+     "display": "1⅔ cups cooked brown rice",
+     "fdcId": 169704
+    }
+   ],
+   "steps": [
+    "Toss the tofu with the cornstarch. Pan-fry in the canola oil over medium-high heat, turning, until golden on most sides (8 minutes). Set aside.",
+    "In the same pan, sizzle the garlic for 20 seconds, then add the bok choy cut-side down with 2 tbsp water. Cover for 2 minutes.",
+    "Uncover, add the soy sauce and tofu, and toss until the leaves wilt and the stems are crisp-tender.",
+    "Drizzle with sesame oil and serve with brown rice."
+   ]
+  },
+  {
+   "id": "dan-dan-noodles",
+   "name": "Dan Dan–Style Noodles",
+   "cuisine": "chinese",
+   "meals": [
+    "lunch"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "medium",
+   "cost": 1,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "gluten",
+    "peanut",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "spicy",
+    "noodles"
+   ],
+   "ingredientTags": [
+    "noodles",
+    "peanut",
+    "pork",
+    "soy",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 764,
+    "protein": 34.2,
+    "carbs": 75.4,
+    "fat": 37.2,
+    "fiber": 8.2,
+    "sugar": 5.4,
+    "sodium": 852
+   },
+   "ingredients": [
+    {
+     "name": "Wheat noodles, cooked",
+     "grams": 400.0,
+     "display": "6 oz dry wheat noodles, cooked",
+     "fdcId": 169737
+    },
+    {
+     "name": "Ground pork",
+     "grams": 170.0,
+     "display": "6 oz ground pork",
+     "fdcId": 167902
+    },
+    {
+     "name": "Tahini",
+     "grams": 30.0,
+     "display": "2 tbsp sesame paste or tahini",
+     "fdcId": 170189
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 24.0,
+     "display": "1½ tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Rice vinegar",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172237
+    },
+    {
+     "name": "Chili powder",
+     "grams": 4.0,
+     "display": "1¼ tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 2.0,
+     "display": "½ tsp chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Garlic",
+     "grams": 8.0,
+     "display": "2 cloves, grated",
+     "fdcId": 169230
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Canola oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Bok choy",
+     "grams": 200.0,
+     "display": "2 heads baby bok choy",
+     "fdcId": 170390
+    },
+    {
+     "name": "Scallions",
+     "grams": 20.0,
+     "display": "2 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Roasted peanuts",
+     "grams": 20.0,
+     "display": "2 tbsp crushed peanuts",
+     "fdcId": 173806
+    }
+   ],
+   "steps": [
+    "Whisk the sesame paste, soy sauce, vinegar, sugar, garlic, chili powder and 3 tbsp hot water into a smooth sauce. Divide between two bowls.",
+    "Brown the pork in the oil with the chili flakes, breaking it into small crumbles, until crisp at the edges (6 minutes).",
+    "Cook the noodles, adding the bok choy for the last minute. Drain, keeping a splash of the water.",
+    "Pile noodles and greens on the sauce, top with the pork, scallions and peanuts, and toss at the table, loosening with noodle water."
+   ]
+  },
+  {
+   "id": "sesame-cucumber-salad",
+   "name": "Smashed Sesame Cucumber",
+   "cuisine": "chinese",
+   "meals": [
+    "snack"
+   ],
+   "servings": 2,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+   ],
+   "tags": [
+    "no-cook",
+    "quick"
+   ],
+   "ingredientTags": [
+    "soy",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 89,
+    "protein": 2.2,
+    "carbs": 9.7,
+    "fat": 5.3,
+    "fiber": 1.4,
+    "sugar": 4.6,
+    "sodium": 334
+   },
+   "ingredients": [
+    {
+     "name": "Cucumber",
+     "grams": 300.0,
+     "display": "2 small cucumbers",
+     "fdcId": 168409
+    },
+    {
+     "name": "Garlic",
+     "grams": 6.0,
+     "display": "2 cloves, grated",
+     "fdcId": 169230
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 12.0,
+     "display": "2 tsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Rice vinegar",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 172237
+    },
+    {
+     "name": "Toasted sesame oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 171016
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 1.0,
+     "display": "pinch of chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Sesame seeds",
+     "grams": 6.0,
+     "display": "2 tsp toasted sesame seeds",
+     "fdcId": 170150
+    }
+   ],
+   "steps": [
+    "Lay the cucumbers on a board and whack them with the flat of a knife until they crack. Tear into bite-size chunks.",
+    "Toss with a pinch of salt and let drain for 5 minutes.",
+    "Mix the garlic, soy sauce, vinegar, sugar, sesame oil and chili flakes, pour over the drained cucumbers, and top with sesame seeds."
+   ]
+  },
+  {
+   "id": "tea-eggs",
+   "name": "Marbled Tea Eggs",
+   "cuisine": "chinese",
+   "meals": [
+    "snack"
+   ],
+   "servings": 6,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "meal-prep",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "egg",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 79,
+    "protein": 6.5,
+    "carbs": 2.2,
+    "fat": 4.8,
+    "fiber": 0.2,
+    "sugar": 1.5,
+    "sodium": 218
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 300.0,
+     "display": "6 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 16.0,
+     "display": "¼ cup soy sauce in the brine (about 1 tbsp is absorbed)",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 8.0,
+     "display": "2 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Cinnamon",
+     "grams": 2.0,
+     "display": "1 cinnamon stick or star anise",
+     "fdcId": 171320
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "½ tsp peppercorns",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Simmer the eggs for 8 minutes, then cool them in cold water. Gently tap each shell all over so it is cracked but still on.",
+    "Simmer 3 cups water with 2 black tea bags, the soy sauce, sugar, cinnamon and peppercorns for 10 minutes.",
+    "Return the eggs to the brine, simmer 10 minutes, then cool and refrigerate in the liquid for at least 4 hours (overnight for deep marbling).",
+    "Peel and eat cold or warm. They keep 4 days in the brine."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+# Chinese recipes: original WATCH versions. Grams are edible-portion weights in the state listed
+# in data/ingredients.yaml (rice cooked unless "uncooked", meat raw). All cooking oil is counted.
+
+- id: ginger-chicken-congee
+  name: Ginger Chicken Congee
+  cuisine: chinese
+  meals: [breakfast, lunch]
+  servings: 4
+  time_min: 50
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [comfort, one-pot, meal-prep]
+  ingredients:
+    - { item: white_rice_raw, grams: 180, display: "1 cup uncooked rice, rinsed" }
+    - { item: chicken_broth, grams: 960, display: "4 cups low-sodium broth (+ 2 cups water)" }
+    - { item: chicken_breast, grams: 340, display: "12 oz chicken breast" }
+    - { item: ginger, grams: 30, display: "2-inch piece, cut into thin matchsticks" }
+    - { item: scallion, grams: 30, display: "3 scallions, sliced" }
+    - { item: soy_sauce, grams: 16, display: "1 tbsp" }
+    - { item: sesame_oil, grams: 5, display: "1 tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: black_pepper, grams: 1, display: "pinch of white or black pepper" }
+  steps:
+    - "Bring the rice, broth, 2 cups of water and half the ginger to a boil in a heavy pot, then drop to a bare simmer with the lid ajar."
+    - "Lay the whole chicken breast on top and poach for 15 minutes. Lift it out, shred it with two forks, and set aside."
+    - "Keep simmering the rice, stirring the bottom every 10 minutes, until it breaks down into a silky porridge (about 35 minutes total). Add water if it gets too thick."
+    - "Stir the chicken back in, season with salt and pepper, and ladle into bowls."
+    - "Top each bowl with the remaining ginger, scallions, a splash of soy sauce and a few drops of sesame oil."
+
+- id: scallion-egg-pancake
+  name: Scallion Egg Pancake
+  cuisine: chinese
+  meals: [breakfast]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick, street-food]
+  ingredients:
+    - { item: all_purpose_flour, grams: 90, display: "¾ cup flour" }
+    - { item: egg, grams: 100, display: "2 large eggs" }
+    - { item: milk, grams: 120, display: "½ cup milk" }
+    - { item: scallion, grams: 40, display: "4 scallions, finely sliced" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: sesame_oil, grams: 3, display: "½ tsp" }
+    - { item: salt, grams: 2, display: "⅓ tsp" }
+  steps:
+    - "Whisk the flour, milk, eggs, salt and sesame oil into a smooth, pourable batter. Fold in the scallions."
+    - "Heat half the canola oil in a nonstick pan over medium heat and pour in half the batter, tilting to spread it thin."
+    - "Cook until the edges lift and the bottom is spotted gold, about 2 minutes, then flip and cook 1 minute more."
+    - "Repeat with the remaining oil and batter. Roll up or cut into wedges and eat warm."
+
+- id: ginger-vegetable-congee
+  name: Ginger Vegetable Congee with Peanuts
+  cuisine: chinese
+  meals: [breakfast]
+  servings: 4
+  time_min: 45
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [comfort, one-pot, meal-prep]
+  ingredients:
+    - { item: white_rice_raw, grams: 180, display: "1 cup uncooked rice, rinsed" }
+    - { item: vegetable_broth, grams: 960, display: "4 cups broth (+ 2 cups water)" }
+    - { item: shiitake, grams: 150, display: "6 shiitake mushrooms, sliced" }
+    - { item: bok_choy, grams: 200, display: "2 heads baby bok choy, chopped" }
+    - { item: ginger, grams: 25, display: "1½-inch piece, julienned" }
+    - { item: scallion, grams: 30, display: "3 scallions, sliced" }
+    - { item: peanuts, grams: 40, display: "¼ cup roasted peanuts, chopped" }
+    - { item: sesame_oil, grams: 5, display: "1 tsp" }
+    - { item: salt, grams: 4, display: "¾ tsp" }
+    - { item: black_pepper, grams: 1, display: "pinch of white pepper" }
+  steps:
+    - "Simmer the rice with the broth, 2 cups of water and half the ginger, partly covered, stirring now and then, for 30 minutes."
+    - "Add the mushrooms and keep simmering until the rice is creamy, about 10 minutes more."
+    - "Stir in the bok choy for the last 2 minutes so it stays bright green. Season with salt and pepper."
+    - "Serve topped with peanuts, scallions, the remaining ginger and a few drops of sesame oil."
+
+- id: tomato-egg-stir-fry
+  name: Tomato and Egg Stir-Fry
+  cuisine: chinese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 15
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick, home-style]
+  ingredients:
+    - { item: egg, grams: 200, display: "4 large eggs" }
+    - { item: tomato, grams: 400, display: "3 medium tomatoes, cut into wedges" }
+    - { item: scallion, grams: 20, display: "2 scallions, sliced" }
+    - { item: canola_oil, grams: 21, display: "1½ tbsp" }
+    - { item: sugar, grams: 6, display: "1½ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked jasmine rice" }
+  steps:
+    - "Beat the eggs with a pinch of salt. Scramble them in 1 tbsp hot oil until just set in large soft curds, then slide onto a plate."
+    - "Add the remaining oil and the tomatoes to the pan. Cook over high heat, pressing a few wedges, until they collapse into a glossy sauce (3–4 minutes)."
+    - "Stir in the sugar and salt, return the eggs, and fold gently for 30 seconds."
+    - "Scatter scallions on top and serve over rice."
+
+- id: steamed-ginger-scallion-fish
+  name: Steamed Fish with Ginger and Scallion
+  cuisine: chinese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 25
+  difficulty: medium
+  cost: 2
+  spice: 0
+  tags: [high-protein, low-fat]
+  ingredients:
+    - { item: cod, grams: 400, display: "2 cod fillets (14 oz total)" }
+    - { item: ginger, grams: 20, display: "1-inch piece, julienned" }
+    - { item: scallion, grams: 40, display: "4 scallions, cut into thin strips" }
+    - { item: soy_sauce, grams: 32, display: "2 tbsp" }
+    - { item: sugar, grams: 4, display: "1 tsp" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp, heated until smoking" }
+    - { item: cilantro, grams: 10, display: "small handful cilantro" }
+    - { item: bok_choy, grams: 300, display: "3 heads baby bok choy, halved" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked rice" }
+  steps:
+    - "Set the fish on a heatproof plate, scatter half the ginger over it, and steam over boiling water for 8–10 minutes, until it flakes."
+    - "Steam the bok choy alongside (or after) for 3 minutes."
+    - "Pour off the fish liquid. Mix the soy sauce, sugar and 1 tbsp hot water and spoon it over the fish."
+    - "Pile the remaining ginger, scallions and cilantro on top, then carefully pour the smoking oil over them so they sizzle."
+    - "Serve with rice and the bok choy."
+
+- id: lighter-mapo-tofu
+  name: Lighter Mapo Tofu with Mushrooms
+  cuisine: chinese
+  meals: [lunch, dinner]
+  servings: 3
+  time_min: 30
+  difficulty: medium
+  cost: 1
+  spice: 2
+  tags: [spicy, sichuan-style]
+  ingredients:
+    - { item: firm_tofu, grams: 450, display: "1 block (16 oz) firm tofu, cubed" }
+    - { item: shiitake, grams: 150, display: "6 shiitake, finely chopped" }
+    - { item: garlic, grams: 10, display: "3 cloves, minced" }
+    - { item: ginger, grams: 10, display: "1 tbsp minced" }
+    - { item: scallion, grams: 30, display: "3 scallions, sliced" }
+    - { item: soy_sauce, grams: 32, display: "2 tbsp" }
+    - { item: chili_powder, grams: 6, display: "2 tsp chili powder (in place of chili bean paste)" }
+    - { item: cayenne, grams: 2, display: "½ tsp chili flakes" }
+    - { item: cornstarch, grams: 8, display: "1 tbsp, mixed with 2 tbsp water" }
+    - { item: vegetable_broth, grams: 240, display: "1 cup broth" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: sugar, grams: 4, display: "1 tsp" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked rice" }
+  steps:
+    - "Soak the tofu cubes in hot salted water for 5 minutes so they hold together, then drain."
+    - "Fry the mushrooms in the oil until browned and dry. Add the garlic, ginger, chili powder and chili flakes and stir for 30 seconds until fragrant and red."
+    - "Pour in the broth, soy sauce and sugar, bring to a simmer, and slide in the tofu. Simmer 5 minutes without stirring too hard."
+    - "Stir in the cornstarch slurry until the sauce turns glossy and clings to the tofu."
+    - "Finish with scallions and serve over rice."
+
+- id: beef-and-broccoli
+  name: Beef and Broccoli
+  cuisine: chinese
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 25
+  difficulty: easy
+  cost: 2
+  spice: 0
+  tags: [high-protein, takeout-style]
+  ingredients:
+    - { item: beef_flank, grams: 450, display: "1 lb flank steak, sliced thin across the grain" }
+    - { item: broccoli, grams: 450, display: "1 large head, cut into florets" }
+    - { item: garlic, grams: 12, display: "4 cloves, minced" }
+    - { item: ginger, grams: 10, display: "1 tbsp minced" }
+    - { item: soy_sauce, grams: 48, display: "3 tbsp" }
+    - { item: sugar, grams: 12, display: "1 tbsp" }
+    - { item: cornstarch, grams: 12, display: "1½ tbsp" }
+    - { item: canola_oil, grams: 21, display: "1½ tbsp" }
+    - { item: jasmine_rice_cooked, grams: 740, display: "4 cups cooked rice" }
+  steps:
+    - "Toss the beef with 1 tbsp soy sauce and 1 tbsp cornstarch and let it sit while you prep."
+    - "Steam or blanch the broccoli for 2 minutes so it is bright and just tender."
+    - "Sear the beef in a very hot pan with 1 tbsp oil in two batches, 1 minute per side. Set aside."
+    - "Add the remaining oil, garlic and ginger, then the broccoli, remaining soy sauce, sugar, ½ cup water and the rest of the cornstarch. Stir until thick."
+    - "Return the beef, toss to coat, and serve over rice."
+
+- id: garlic-bok-choy-tofu
+  name: Garlic Bok Choy with Crispy Tofu
+  cuisine: chinese
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick]
+  ingredients:
+    - { item: bok_choy, grams: 450, display: "1 lb bok choy, halved lengthwise" }
+    - { item: firm_tofu, grams: 300, display: "10 oz firm tofu, pressed and cubed" }
+    - { item: garlic, grams: 15, display: "5 cloves, sliced" }
+    - { item: soy_sauce, grams: 24, display: "1½ tbsp" }
+    - { item: cornstarch, grams: 6, display: "2 tsp" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: sesame_oil, grams: 7, display: "1½ tsp" }
+    - { item: brown_rice_cooked, grams: 300, display: "1⅔ cups cooked brown rice" }
+  steps:
+    - "Toss the tofu with the cornstarch. Pan-fry in the canola oil over medium-high heat, turning, until golden on most sides (8 minutes). Set aside."
+    - "In the same pan, sizzle the garlic for 20 seconds, then add the bok choy cut-side down with 2 tbsp water. Cover for 2 minutes."
+    - "Uncover, add the soy sauce and tofu, and toss until the leaves wilt and the stems are crisp-tender."
+    - "Drizzle with sesame oil and serve with brown rice."
+
+- id: dan-dan-noodles
+  name: Dan Dan–Style Noodles
+  cuisine: chinese
+  meals: [lunch]
+  servings: 2
+  time_min: 25
+  difficulty: medium
+  cost: 1
+  spice: 2
+  tags: [spicy, noodles]
+  ingredients:
+    - { item: wheat_noodles_cooked, grams: 400, display: "6 oz dry wheat noodles, cooked" }
+    - { item: ground_pork, grams: 170, display: "6 oz ground pork" }
+    - { item: tahini, grams: 30, display: "2 tbsp sesame paste or tahini" }
+    - { item: soy_sauce, grams: 24, display: "1½ tbsp" }
+    - { item: rice_vinegar, grams: 10, display: "2 tsp" }
+    - { item: chili_powder, grams: 4, display: "1¼ tsp" }
+    - { item: cayenne, grams: 2, display: "½ tsp chili flakes" }
+    - { item: garlic, grams: 8, display: "2 cloves, grated" }
+    - { item: sugar, grams: 4, display: "1 tsp" }
+    - { item: canola_oil, grams: 7, display: "1½ tsp" }
+    - { item: bok_choy, grams: 200, display: "2 heads baby bok choy" }
+    - { item: scallion, grams: 20, display: "2 scallions, sliced" }
+    - { item: peanuts, grams: 20, display: "2 tbsp crushed peanuts" }
+  steps:
+    - "Whisk the sesame paste, soy sauce, vinegar, sugar, garlic, chili powder and 3 tbsp hot water into a smooth sauce. Divide between two bowls."
+    - "Brown the pork in the oil with the chili flakes, breaking it into small crumbles, until crisp at the edges (6 minutes)."
+    - "Cook the noodles, adding the bok choy for the last minute. Drain, keeping a splash of the water."
+    - "Pile noodles and greens on the sauce, top with the pork, scallions and peanuts, and toss at the table, loosening with noodle water."
+
+- id: sesame-cucumber-salad
+  name: Smashed Sesame Cucumber
+  cuisine: chinese
+  meals: [snack]
+  servings: 2
+  time_min: 10
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [no-cook, quick]
+  ingredients:
+    - { item: cucumber, grams: 300, display: "2 small cucumbers" }
+    - { item: garlic, grams: 6, display: "2 cloves, grated" }
+    - { item: soy_sauce, grams: 12, display: "2 tsp" }
+    - { item: rice_vinegar, grams: 15, display: "1 tbsp" }
+    - { item: sesame_oil, grams: 7, display: "1½ tsp" }
+    - { item: sugar, grams: 4, display: "1 tsp" }
+    - { item: cayenne, grams: 1, display: "pinch of chili flakes" }
+    - { item: sesame_seeds, grams: 6, display: "2 tsp toasted sesame seeds" }
+  steps:
+    - "Lay the cucumbers on a board and whack them with the flat of a knife until they crack. Tear into bite-size chunks."
+    - "Toss with a pinch of salt and let drain for 5 minutes."
+    - "Mix the garlic, soy sauce, vinegar, sugar, sesame oil and chili flakes, pour over the drained cucumbers, and top with sesame seeds."
+
+- id: tea-eggs
+  name: Marbled Tea Eggs
+  cuisine: chinese
+  meals: [snack]
+  servings: 6
+  time_min: 30
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [meal-prep, high-protein]
+  ingredients:
+    - { item: egg, grams: 300, display: "6 large eggs" }
+    - { item: soy_sauce, grams: 16, display: "¼ cup soy sauce in the brine (about 1 tbsp is absorbed)" }
+    - { item: sugar, grams: 8, display: "2 tsp" }
+    - { item: cinnamon, grams: 2, display: "1 cinnamon stick or star anise" }
+    - { item: black_pepper, grams: 1, display: "½ tsp peppercorns" }
+  steps:
+    - "Simmer the eggs for 8 minutes, then cool them in cold water. Gently tap each shell all over so it is cracked but still on."
+    - "Simmer 3 cups water with 2 black tea bags, the soy sauce, sugar, cinnamon and peppercorns for 10 minutes."
+    - "Return the eggs to the brine, simmer 10 minutes, then cool and refrigerate in the liquid for at least 4 hours (overnight for deep marbling)."
+    - "Peel and eat cold or warm. They keep 4 days in the brine."
