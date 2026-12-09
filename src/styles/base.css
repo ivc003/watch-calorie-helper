@@ -101,3 +101,48 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Motion primitives */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+.animate-fade {
+  animation: fade-in var(--dur) var(--ease-out);
+}
+.animate-sheet {
+  animation: sheet-in 300ms var(--ease-out);
+}
+.animate-shake {
+  animation: shake 360ms ease-in-out;
+}
+.animate-rise {
+  animation: rise 320ms var(--ease-out) both;
+}
