@@ -1141,6 +1141,1400 @@
    ]
   },
   {
+   "id": "kanda-poha",
+   "name": "Kanda Poha",
+   "cuisine": "indian",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "peanut"
+   ],
+   "tags": [
+    "quick"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "peanut",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 431,
+    "protein": 10.8,
+    "carbs": 63.3,
+    "fat": 15.4,
+    "fiber": 5.3,
+    "sugar": 6.3,
+    "sodium": 591
+   },
+   "ingredients": [
+    {
+     "name": "Flattened rice (poha)",
+     "grams": 120.0,
+     "display": "1½ cups thick poha (flattened rice)",
+     "fdcId": 168877
+    },
+    {
+     "name": "Onion",
+     "grams": 100.0,
+     "display": "1 medium onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Green peas, frozen",
+     "grams": 70.0,
+     "display": "½ cup frozen peas",
+     "fdcId": 170419
+    },
+    {
+     "name": "Roasted peanuts",
+     "grams": 30.0,
+     "display": "3 tbsp peanuts",
+     "fdcId": 173806
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili, chopped",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Mustard seeds",
+     "grams": 2.0,
+     "display": "½ tsp mustard seeds",
+     "fdcId": 170929
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "¼ tsp turmeric",
+     "fdcId": 172231
+    },
+    {
+     "name": "Sugar",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "chopped cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "Rinse the poha in a strainer for 20 seconds until just soft, then let it drain while you cook.",
+    "Fry the peanuts in the oil until crunchy, then add the mustard seeds and let them pop.",
+    "Add the onion and chili and cook until soft, then the peas and turmeric for 2 minutes.",
+    "Fold in the poha with the salt and sugar, cover, and steam on low for 2 minutes. Finish with lemon juice and cilantro."
+   ]
+  },
+  {
+   "id": "vegetable-upma",
+   "name": "Vegetable Upma",
+   "cuisine": "indian",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten"
+   ],
+   "tags": [
+    "quick",
+    "one-pot"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 312,
+    "protein": 9.6,
+    "carbs": 50.5,
+    "fat": 8.2,
+    "fiber": 6.1,
+    "sugar": 6.0,
+    "sodium": 609
+   },
+   "ingredients": [
+    {
+     "name": "Semolina (sooji)",
+     "grams": 100.0,
+     "display": "½ cup + 2 tbsp semolina (sooji)",
+     "fdcId": 169715
+    },
+    {
+     "name": "Onion",
+     "grams": 80.0,
+     "display": "1 small onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Carrot",
+     "grams": 60.0,
+     "display": "1 small carrot, diced",
+     "fdcId": 170393
+    },
+    {
+     "name": "Green peas, frozen",
+     "grams": 60.0,
+     "display": "⅓ cup peas",
+     "fdcId": 170419
+    },
+    {
+     "name": "Green beans",
+     "grams": 50.0,
+     "display": "a handful green beans, chopped",
+     "fdcId": 169961
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 5.0,
+     "display": "1 tsp grated ginger",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Mustard seeds",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170929
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "chopped cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "Dry-roast the semolina in a pan over medium heat, stirring, until it smells nutty (4 minutes). Tip it out.",
+    "Heat the oil, pop the mustard seeds, then cook the onion, ginger and chili until soft.",
+    "Add the vegetables, salt and 1¾ cups water and bring to a boil.",
+    "Rain in the semolina while stirring so no lumps form. Cover and cook on low for 3 minutes until fluffy. Finish with lemon and cilantro."
+   ]
+  },
+  {
+   "id": "moong-dal-chilla",
+   "name": "Moong Dal Chilla",
+   "cuisine": "indian",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "high-protein",
+    "high-fiber"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "legume",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 277,
+    "protein": 15.2,
+    "carbs": 42.6,
+    "fat": 6.1,
+    "fiber": 10.9,
+    "sugar": 6.0,
+    "sodium": 596
+   },
+   "ingredients": [
+    {
+     "name": "Moong dal (split mung beans), dry",
+     "grams": 120.0,
+     "display": "⅔ cup split moong dal, soaked 3 hours",
+     "fdcId": 174256
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 5.0,
+     "display": "1 tsp grated ginger",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili",
+     "fdcId": 170497
+    },
+    {
+     "name": "Onion",
+     "grams": 50.0,
+     "display": "½ small onion, minced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Tomato",
+     "grams": 60.0,
+     "display": "½ tomato, minced",
+     "fdcId": 170457
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp cumin seeds",
+     "fdcId": 170923
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "pinch of turmeric",
+     "fdcId": 172231
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Canola oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "chopped cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "Drain the soaked dal and blend with the ginger, chili and about ½ cup water into a thick, pourable batter.",
+    "Stir in the onion, tomato, cumin, turmeric, salt and cilantro.",
+    "Lightly oil a hot nonstick pan, pour in a ladle of batter and spread it into a thin round.",
+    "Cook until the underside is golden (2 minutes), flip, and cook 1 minute more. Repeat to make 6 chillas."
+   ]
+  },
+  {
+   "id": "masala-omelette",
+   "name": "Masala Omelette with Toast",
+   "cuisine": "indian",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 1,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "gluten"
+   ],
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "egg",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 440,
+    "protein": 26.7,
+    "carbs": 30.1,
+    "fat": 23.4,
+    "fiber": 4.6,
+    "sugar": 5.5,
+    "sodium": 860
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 150.0,
+     "display": "3 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Onion",
+     "grams": 30.0,
+     "display": "2 tbsp minced onion",
+     "fdcId": 170000
+    },
+    {
+     "name": "Tomato",
+     "grams": 40.0,
+     "display": "2 tbsp minced tomato",
+     "fdcId": 170457
+    },
+    {
+     "name": "Green chili",
+     "grams": 3.0,
+     "display": "½ green chili, minced",
+     "fdcId": 170497
+    },
+    {
+     "name": "Cilantro",
+     "grams": 3.0,
+     "display": "1 tbsp cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Turmeric",
+     "grams": 0.5,
+     "display": "pinch of turmeric",
+     "fdcId": 172231
+    },
+    {
+     "name": "Salt",
+     "grams": 1.0,
+     "display": "pinch of salt",
+     "fdcId": 173468
+    },
+    {
+     "name": "Canola oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Whole-wheat bread",
+     "grams": 56.0,
+     "display": "2 slices whole-wheat toast",
+     "fdcId": 172688
+    }
+   ],
+   "steps": [
+    "Beat the eggs with the onion, tomato, chili, cilantro, turmeric and salt.",
+    "Heat the oil in a pan over medium heat and pour in the eggs, swirling to an even layer.",
+    "Cook until the bottom is set and golden, fold in half, and cook 30 seconds more.",
+    "Serve with hot toast."
+   ]
+  },
+  {
+   "id": "idli-sambar",
+   "name": "Idli with Sambar",
+   "cuisine": "indian",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "servings": 4,
+   "timeMin": 50,
+   "difficulty": "involved",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "fermented",
+    "high-fiber",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "eggplant",
+    "legume",
+    "rice"
+   ],
+   "perServing": {
+    "kcal": 422,
+    "protein": 17.2,
+    "carbs": 79.8,
+    "fat": 4.4,
+    "fiber": 10.9,
+    "sugar": 4.7,
+    "sodium": 614
+   },
+   "ingredients": [
+    {
+     "name": "White rice, uncooked",
+     "grams": 200.0,
+     "display": "1 cup idli or parboiled rice, soaked",
+     "fdcId": 168877
+    },
+    {
+     "name": "Urad dal (split black gram), dry",
+     "grams": 100.0,
+     "display": "½ cup urad dal, soaked",
+     "fdcId": 174259
+    },
+    {
+     "name": "Red lentils (masoor dal), dry",
+     "grams": 100.0,
+     "display": "½ cup red lentils (for sambar)",
+     "fdcId": 174284
+    },
+    {
+     "name": "Tamarind pulp",
+     "grams": 15.0,
+     "display": "1 tbsp tamarind pulp",
+     "fdcId": 167763
+    },
+    {
+     "name": "Carrot",
+     "grams": 80.0,
+     "display": "1 carrot, chunked",
+     "fdcId": 170393
+    },
+    {
+     "name": "Eggplant",
+     "grams": 100.0,
+     "display": "1 small eggplant, cubed",
+     "fdcId": 169228
+    },
+    {
+     "name": "Tomato",
+     "grams": 100.0,
+     "display": "1 tomato, chopped",
+     "fdcId": 170457
+    },
+    {
+     "name": "Onion",
+     "grams": 60.0,
+     "display": "½ onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Curry powder / garam masala",
+     "grams": 6.0,
+     "display": "2 tsp sambar powder or curry powder",
+     "fdcId": 170924
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 172231
+    },
+    {
+     "name": "Mustard seeds",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170929
+    },
+    {
+     "name": "Canola oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Salt",
+     "grams": 6.0,
+     "display": "1 tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "The night before: grind the soaked rice and urad dal separately into smooth pastes, mix with salt, cover, and leave in a warm place 8–12 hours until bubbly and risen.",
+    "For the sambar, simmer the lentils with 3 cups water and the turmeric until soft (20 minutes). Add the vegetables, tamarind and sambar powder and simmer until tender.",
+    "Pop the mustard seeds in the oil and pour over the sambar. Finish with cilantro.",
+    "Spoon the batter into greased idli moulds and steam for 10–12 minutes. Serve the idlis with bowls of sambar."
+   ]
+  },
+  {
+   "id": "chana-masala",
+   "name": "Chana Masala",
+   "cuisine": "indian",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 35,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 2,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "one-pot",
+    "meal-prep",
+    "high-fiber"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "legume",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 423,
+    "protein": 14.0,
+    "carbs": 76.3,
+    "fat": 7.5,
+    "fiber": 10.8,
+    "sugar": 8.7,
+    "sodium": 749
+   },
+   "ingredients": [
+    {
+     "name": "Chickpeas, canned, drained",
+     "grams": 480.0,
+     "display": "2 cans (15 oz), drained",
+     "fdcId": 173801
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 large onion, finely chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Tomato",
+     "grams": 300.0,
+     "display": "2 large tomatoes, chopped",
+     "fdcId": 170457
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 12.0,
+     "display": "1 tbsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cumin",
+     "grams": 3.0,
+     "display": "1 tsp cumin seeds",
+     "fdcId": 170923
+    },
+    {
+     "name": "Ground coriander",
+     "grams": 3.0,
+     "display": "1 tsp ground coriander",
+     "fdcId": 170922
+    },
+    {
+     "name": "Curry powder / garam masala",
+     "grams": 4.0,
+     "display": "1½ tsp garam masala or curry powder",
+     "fdcId": 170924
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 172231
+    },
+    {
+     "name": "Salt",
+     "grams": 5.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked basmati or jasmine rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Toast the cumin seeds in the oil for 20 seconds, then cook the onion until deep golden (10 minutes).",
+    "Add the garlic, ginger and chili for a minute, then the ground spices and the tomatoes. Cook until the oil separates from the masala.",
+    "Add the chickpeas, salt and 1 cup water. Simmer 15 minutes, mashing a few chickpeas to thicken the gravy.",
+    "Finish with lemon juice and cilantro and serve with rice."
+   ]
+  },
+  {
+   "id": "dal-tadka",
+   "name": "Dal Tadka",
+   "cuisine": "indian",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 35,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "one-pot",
+    "meal-prep",
+    "high-fiber",
+    "comfort"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "legume",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 419,
+    "protein": 16.8,
+    "carbs": 76.8,
+    "fat": 5.4,
+    "fiber": 7.3,
+    "sugar": 2.3,
+    "sodium": 509
+   },
+   "ingredients": [
+    {
+     "name": "Red lentils (masoor dal), dry",
+     "grams": 200.0,
+     "display": "1 cup red lentils (masoor dal), rinsed",
+     "fdcId": 174284
+    },
+    {
+     "name": "Onion",
+     "grams": 100.0,
+     "display": "1 onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Tomato",
+     "grams": 150.0,
+     "display": "1 large tomato, chopped",
+     "fdcId": 170457
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves, sliced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 10.0,
+     "display": "2 tsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili, slit",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cumin",
+     "grams": 3.0,
+     "display": "1 tsp cumin seeds",
+     "fdcId": 170923
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 172231
+    },
+    {
+     "name": "Chili powder",
+     "grams": 2.0,
+     "display": "½ tsp Kashmiri chili powder",
+     "fdcId": 171319
+    },
+    {
+     "name": "Salt",
+     "grams": 5.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Simmer the lentils with 3½ cups water, the turmeric and ginger until completely soft (20 minutes). Whisk until creamy and season with salt.",
+    "In a small pan, heat the oil and add the cumin seeds, then the garlic and chili, until the garlic turns golden.",
+    "Add the onion and tomato and cook until soft and jammy, then stir in the chili powder.",
+    "Pour this tadka over the dal, stir once, and serve with rice and cilantro."
+   ]
+  },
+  {
+   "id": "palak-tofu",
+   "name": "Palak Tofu (Spinach Curry)",
+   "cuisine": "indian",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 3,
+   "timeMin": 30,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "soy"
+   ],
+   "tags": [
+    "high-protein",
+    "dairy-free"
+   ],
+   "ingredientTags": [
+    "coconut",
+    "rice",
+    "soy",
+    "spicy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 502,
+    "protein": 32.3,
+    "carbs": 51.8,
+    "fat": 22.0,
+    "fiber": 8.8,
+    "sugar": 3.2,
+    "sodium": 664
+   },
+   "ingredients": [
+    {
+     "name": "Spinach",
+     "grams": 450.0,
+     "display": "1 lb spinach",
+     "fdcId": 168462
+    },
+    {
+     "name": "Firm tofu",
+     "grams": 400.0,
+     "display": "14 oz firm tofu, cubed",
+     "fdcId": 172475
+    },
+    {
+     "name": "Onion",
+     "grams": 100.0,
+     "display": "1 onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Tomato",
+     "grams": 100.0,
+     "display": "1 tomato, chopped",
+     "fdcId": 170457
+    },
+    {
+     "name": "Garlic",
+     "grams": 10.0,
+     "display": "3 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 10.0,
+     "display": "2 tsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp cumin seeds",
+     "fdcId": 170923
+    },
+    {
+     "name": "Curry powder / garam masala",
+     "grams": 4.0,
+     "display": "1½ tsp garam masala",
+     "fdcId": 170924
+    },
+    {
+     "name": "Coconut milk, canned",
+     "grams": 60.0,
+     "display": "¼ cup coconut milk (for creaminess)",
+     "fdcId": 170173
+    },
+    {
+     "name": "Salt",
+     "grams": 4.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Blanch the spinach for 1 minute, plunge into cold water, then blend with the chili into a smooth purée.",
+    "Brown the tofu in half the oil and set aside.",
+    "Add the rest of the oil and the cumin, then cook the onion, garlic and ginger until golden. Add the tomato and garam masala and cook down.",
+    "Stir in the spinach purée, coconut milk and salt and simmer 5 minutes. Fold in the tofu and serve with rice."
+   ]
+  },
+  {
+   "id": "oven-chicken-tikka",
+   "name": "Oven Chicken Tikka",
+   "cuisine": "indian",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 40,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "dairy"
+   ],
+   "tags": [
+    "high-protein",
+    "meal-prep",
+    "sheet-pan"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 489,
+    "protein": 45.9,
+    "carbs": 52.0,
+    "fat": 9.9,
+    "fiber": 3.9,
+    "sugar": 6.6,
+    "sodium": 724
+   },
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 680.0,
+     "display": "1½ lb chicken breast, in chunks",
+     "fdcId": 171077
+    },
+    {
+     "name": "Plain yogurt, low-fat",
+     "grams": 170.0,
+     "display": "¾ cup plain yogurt",
+     "fdcId": 170886
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves, grated",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 12.0,
+     "display": "1 tbsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Curry powder / garam masala",
+     "grams": 8.0,
+     "display": "1 tbsp garam masala or curry powder",
+     "fdcId": 170924
+    },
+    {
+     "name": "Chili powder",
+     "grams": 4.0,
+     "display": "1 tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Paprika",
+     "grams": 4.0,
+     "display": "1½ tsp smoked or sweet paprika",
+     "fdcId": 171329
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp ground cumin",
+     "fdcId": 170923
+    },
+    {
+     "name": "Salt",
+     "grams": 6.0,
+     "display": "1 tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 red onion, in wedges",
+     "fdcId": 170000
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 150.0,
+     "display": "1 bell pepper, in squares",
+     "fdcId": 170108
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Mix the yogurt, lemon, garlic, ginger, spices and salt. Coat the chicken and marinate at least 30 minutes (or overnight).",
+    "Heat the oven to 450°F (230°C). Toss the onion and pepper with the oil.",
+    "Spread the chicken and vegetables on a lined sheet pan and roast 18–20 minutes, then broil 2 minutes for charred edges.",
+    "Serve with rice and a squeeze of lemon."
+   ]
+  },
+  {
+   "id": "rajma",
+   "name": "Rajma (Kidney Bean Curry)",
+   "cuisine": "indian",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 40,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "one-pot",
+    "meal-prep",
+    "high-fiber",
+    "comfort"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "legume",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 421,
+    "protein": 16.3,
+    "carbs": 78.1,
+    "fat": 5.9,
+    "fiber": 11.6,
+    "sugar": 6.3,
+    "sodium": 941
+   },
+   "ingredients": [
+    {
+     "name": "Kidney beans, canned, drained",
+     "grams": 480.0,
+     "display": "2 cans (15 oz), drained",
+     "fdcId": 175243
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 large onion, chopped",
+     "fdcId": 170000
+    },
+    {
+     "name": "Crushed tomatoes, canned",
+     "grams": 400.0,
+     "display": "1 can (14 oz) crushed tomatoes",
+     "fdcId": 170501
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 12.0,
+     "display": "1 tbsp grated",
+     "fdcId": 169231
+    },
+    {
+     "name": "Green chili",
+     "grams": 5.0,
+     "display": "1 green chili",
+     "fdcId": 170497
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cumin",
+     "grams": 3.0,
+     "display": "1 tsp cumin seeds",
+     "fdcId": 170923
+    },
+    {
+     "name": "Ground coriander",
+     "grams": 3.0,
+     "display": "1 tsp",
+     "fdcId": 170922
+    },
+    {
+     "name": "Curry powder / garam masala",
+     "grams": 4.0,
+     "display": "1½ tsp garam masala",
+     "fdcId": 170924
+    },
+    {
+     "name": "Chili powder",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Salt",
+     "grams": 5.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Toast the cumin in the oil, then cook the onion until golden. Add the garlic, ginger and chili for a minute.",
+    "Stir in the ground spices, then the tomatoes, and cook until thick and the oil glistens on top (8 minutes).",
+    "Add the beans, salt and 1½ cups water. Simmer 20 minutes, mashing some beans for a creamy gravy.",
+    "Top with cilantro and serve with rice."
+   ]
+  },
+  {
+   "id": "cucumber-raita",
+   "name": "Cucumber Mint Raita",
+   "cuisine": "indian",
+   "meals": [
+    "snack"
+   ],
+   "servings": 2,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "dairy"
+   ],
+   "tags": [
+    "no-cook",
+    "quick",
+    "cooling"
+   ],
+   "ingredientTags": [],
+   "perServing": {
+    "kcal": 91,
+    "protein": 7.1,
+    "carbs": 11.8,
+    "fat": 2.1,
+    "fiber": 0.6,
+    "sugar": 9.9,
+    "sodium": 476
+   },
+   "ingredients": [
+    {
+     "name": "Plain yogurt, low-fat",
+     "grams": 245.0,
+     "display": "1 cup plain yogurt",
+     "fdcId": 170886
+    },
+    {
+     "name": "Cucumber",
+     "grams": 150.0,
+     "display": "1 small cucumber, grated and squeezed",
+     "fdcId": 168409
+    },
+    {
+     "name": "Cumin",
+     "grams": 1.0,
+     "display": "¼ tsp toasted ground cumin",
+     "fdcId": 170923
+    },
+    {
+     "name": "Mint",
+     "grams": 5.0,
+     "display": "1 tbsp chopped mint",
+     "fdcId": 173475
+    },
+    {
+     "name": "Salt",
+     "grams": 2.0,
+     "display": "pinch of salt",
+     "fdcId": 173468
+    }
+   ],
+   "steps": [
+    "Grate the cucumber and squeeze out the excess water.",
+    "Whisk the yogurt until smooth, then stir in the cucumber, mint and salt.",
+    "Dust with toasted cumin and chill until serving. Eat with crunchy vegetables or as a cool side."
+   ]
+  },
+  {
+   "id": "roasted-spiced-chana",
+   "name": "Roasted Spiced Chickpeas",
+   "cuisine": "indian",
+   "meals": [
+    "snack"
+   ],
+   "servings": 4,
+   "timeMin": 40,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "meal-prep",
+    "high-fiber",
+    "crunchy"
+   ],
+   "ingredientTags": [
+    "legume",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 202,
+    "protein": 8.7,
+    "carbs": 28.3,
+    "fat": 6.7,
+    "fiber": 7.9,
+    "sugar": 4.9,
+    "sodium": 568
+   },
+   "ingredients": [
+    {
+     "name": "Chickpeas, canned, drained",
+     "grams": 480.0,
+     "display": "2 cans (15 oz), drained and dried",
+     "fdcId": 173801
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Chili powder",
+     "grams": 3.0,
+     "display": "1 tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp ground cumin",
+     "fdcId": 170923
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 172231
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 5.0,
+     "display": "1 tsp (or chaat masala)",
+     "fdcId": 167747
+    }
+   ],
+   "steps": [
+    "Heat the oven to 400°F (200°C). Pat the chickpeas very dry with a towel and pop off any loose skins.",
+    "Toss with the oil and roast on a sheet pan for 25–30 minutes, shaking halfway, until crisp.",
+    "While hot, toss with the spices, salt and lemon. Let cool completely so they stay crunchy."
+   ]
+  },
+  {
    "id": "thai-omelette-rice",
    "name": "Thai Omelette over Jasmine Rice",
    "cuisine": "thai",

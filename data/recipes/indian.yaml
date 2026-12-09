@@ -1,0 +1,342 @@
+# Indian recipes: original WATCH versions. Grams are edible-portion weights (dals and poha dry,
+# rice cooked, meat raw). All cooking oil is counted.
+
+- id: kanda-poha
+  name: Kanda Poha
+  cuisine: indian
+  meals: [breakfast]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [quick]
+  ingredients:
+    - { item: poha, grams: 120, display: "1½ cups thick poha (flattened rice)" }
+    - { item: onion, grams: 100, display: "1 medium onion, chopped" }
+    - { item: peas, grams: 70, display: "½ cup frozen peas" }
+    - { item: peanuts, grams: 30, display: "3 tbsp peanuts" }
+    - { item: green_chili, grams: 5, display: "1 green chili, chopped" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: mustard_seed, grams: 2, display: "½ tsp mustard seeds" }
+    - { item: turmeric, grams: 1, display: "¼ tsp turmeric" }
+    - { item: sugar, grams: 2, display: "½ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: lemon_juice, grams: 15, display: "1 tbsp" }
+    - { item: cilantro, grams: 5, display: "chopped cilantro" }
+  steps:
+    - "Rinse the poha in a strainer for 20 seconds until just soft, then let it drain while you cook."
+    - "Fry the peanuts in the oil until crunchy, then add the mustard seeds and let them pop."
+    - "Add the onion and chili and cook until soft, then the peas and turmeric for 2 minutes."
+    - "Fold in the poha with the salt and sugar, cover, and steam on low for 2 minutes. Finish with lemon juice and cilantro."
+
+- id: vegetable-upma
+  name: Vegetable Upma
+  cuisine: indian
+  meals: [breakfast]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [quick, one-pot]
+  ingredients:
+    - { item: semolina, grams: 100, display: "½ cup + 2 tbsp semolina (sooji)" }
+    - { item: onion, grams: 80, display: "1 small onion, chopped" }
+    - { item: carrot, grams: 60, display: "1 small carrot, diced" }
+    - { item: peas, grams: 60, display: "⅓ cup peas" }
+    - { item: green_beans, grams: 50, display: "a handful green beans, chopped" }
+    - { item: ginger, grams: 5, display: "1 tsp grated ginger" }
+    - { item: green_chili, grams: 5, display: "1 green chili" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: mustard_seed, grams: 2, display: "½ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: lemon_juice, grams: 10, display: "2 tsp" }
+    - { item: cilantro, grams: 5, display: "chopped cilantro" }
+  steps:
+    - "Dry-roast the semolina in a pan over medium heat, stirring, until it smells nutty (4 minutes). Tip it out."
+    - "Heat the oil, pop the mustard seeds, then cook the onion, ginger and chili until soft."
+    - "Add the vegetables, salt and 1¾ cups water and bring to a boil."
+    - "Rain in the semolina while stirring so no lumps form. Cover and cook on low for 3 minutes until fluffy. Finish with lemon and cilantro."
+
+- id: moong-dal-chilla
+  name: Moong Dal Chilla
+  cuisine: indian
+  meals: [breakfast]
+  servings: 2
+  time_min: 30
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [high-protein, high-fiber]
+  ingredients:
+    - { item: moong_dal, grams: 120, display: "⅔ cup split moong dal, soaked 3 hours" }
+    - { item: ginger, grams: 5, display: "1 tsp grated ginger" }
+    - { item: green_chili, grams: 5, display: "1 green chili" }
+    - { item: onion, grams: 50, display: "½ small onion, minced" }
+    - { item: tomato, grams: 60, display: "½ tomato, minced" }
+    - { item: cumin, grams: 2, display: "½ tsp cumin seeds" }
+    - { item: turmeric, grams: 1, display: "pinch of turmeric" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: canola_oil, grams: 10, display: "2 tsp" }
+    - { item: cilantro, grams: 5, display: "chopped cilantro" }
+  steps:
+    - "Drain the soaked dal and blend with the ginger, chili and about ½ cup water into a thick, pourable batter."
+    - "Stir in the onion, tomato, cumin, turmeric, salt and cilantro."
+    - "Lightly oil a hot nonstick pan, pour in a ladle of batter and spread it into a thin round."
+    - "Cook until the underside is golden (2 minutes), flip, and cook 1 minute more. Repeat to make 6 chillas."
+
+- id: masala-omelette
+  name: Masala Omelette with Toast
+  cuisine: indian
+  meals: [breakfast]
+  servings: 1
+  time_min: 10
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [quick, high-protein]
+  ingredients:
+    - { item: egg, grams: 150, display: "3 large eggs" }
+    - { item: onion, grams: 30, display: "2 tbsp minced onion" }
+    - { item: tomato, grams: 40, display: "2 tbsp minced tomato" }
+    - { item: green_chili, grams: 3, display: "½ green chili, minced" }
+    - { item: cilantro, grams: 3, display: "1 tbsp cilantro" }
+    - { item: turmeric, grams: 0.5, display: "pinch of turmeric" }
+    - { item: salt, grams: 1, display: "pinch of salt" }
+    - { item: canola_oil, grams: 7, display: "1½ tsp" }
+    - { item: whole_wheat_bread, grams: 56, display: "2 slices whole-wheat toast" }
+  steps:
+    - "Beat the eggs with the onion, tomato, chili, cilantro, turmeric and salt."
+    - "Heat the oil in a pan over medium heat and pour in the eggs, swirling to an even layer."
+    - "Cook until the bottom is set and golden, fold in half, and cook 30 seconds more."
+    - "Serve with hot toast."
+
+- id: idli-sambar
+  name: Idli with Sambar
+  cuisine: indian
+  meals: [breakfast, lunch]
+  servings: 4
+  time_min: 50
+  difficulty: involved
+  cost: 1
+  spice: 1
+  tags: [fermented, high-fiber, meal-prep]
+  ingredients:
+    - { item: white_rice_raw, grams: 200, display: "1 cup idli or parboiled rice, soaked" }
+    - { item: urad_dal, grams: 100, display: "½ cup urad dal, soaked" }
+    - { item: red_lentils, grams: 100, display: "½ cup red lentils (for sambar)" }
+    - { item: tamarind, grams: 15, display: "1 tbsp tamarind pulp" }
+    - { item: carrot, grams: 80, display: "1 carrot, chunked" }
+    - { item: eggplant, grams: 100, display: "1 small eggplant, cubed" }
+    - { item: tomato, grams: 100, display: "1 tomato, chopped" }
+    - { item: onion, grams: 60, display: "½ onion, chopped" }
+    - { item: curry_powder, grams: 6, display: "2 tsp sambar powder or curry powder" }
+    - { item: turmeric, grams: 1, display: "¼ tsp" }
+    - { item: mustard_seed, grams: 2, display: "½ tsp" }
+    - { item: canola_oil, grams: 10, display: "2 tsp" }
+    - { item: salt, grams: 6, display: "1 tsp" }
+    - { item: cilantro, grams: 5, display: "cilantro" }
+  steps:
+    - "The night before: grind the soaked rice and urad dal separately into smooth pastes, mix with salt, cover, and leave in a warm place 8–12 hours until bubbly and risen."
+    - "For the sambar, simmer the lentils with 3 cups water and the turmeric until soft (20 minutes). Add the vegetables, tamarind and sambar powder and simmer until tender."
+    - "Pop the mustard seeds in the oil and pour over the sambar. Finish with cilantro."
+    - "Spoon the batter into greased idli moulds and steam for 10–12 minutes. Serve the idlis with bowls of sambar."
+
+- id: chana-masala
+  name: Chana Masala
+  cuisine: indian
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 35
+  difficulty: easy
+  cost: 1
+  spice: 2
+  tags: [one-pot, meal-prep, high-fiber]
+  ingredients:
+    - { item: chickpeas_canned_drained, grams: 480, display: "2 cans (15 oz), drained" }
+    - { item: onion, grams: 150, display: "1 large onion, finely chopped" }
+    - { item: tomato, grams: 300, display: "2 large tomatoes, chopped" }
+    - { item: garlic, grams: 12, display: "4 cloves" }
+    - { item: ginger, grams: 12, display: "1 tbsp grated" }
+    - { item: green_chili, grams: 5, display: "1 green chili" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: cumin, grams: 3, display: "1 tsp cumin seeds" }
+    - { item: coriander_ground, grams: 3, display: "1 tsp ground coriander" }
+    - { item: curry_powder, grams: 4, display: "1½ tsp garam masala or curry powder" }
+    - { item: turmeric, grams: 1, display: "¼ tsp" }
+    - { item: salt, grams: 5, display: "¾ tsp" }
+    - { item: lemon_juice, grams: 10, display: "2 tsp" }
+    - { item: cilantro, grams: 5, display: "cilantro" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked basmati or jasmine rice" }
+  steps:
+    - "Toast the cumin seeds in the oil for 20 seconds, then cook the onion until deep golden (10 minutes)."
+    - "Add the garlic, ginger and chili for a minute, then the ground spices and the tomatoes. Cook until the oil separates from the masala."
+    - "Add the chickpeas, salt and 1 cup water. Simmer 15 minutes, mashing a few chickpeas to thicken the gravy."
+    - "Finish with lemon juice and cilantro and serve with rice."
+
+- id: dal-tadka
+  name: Dal Tadka
+  cuisine: indian
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 35
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [one-pot, meal-prep, high-fiber, comfort]
+  ingredients:
+    - { item: red_lentils, grams: 200, display: "1 cup red lentils (masoor dal), rinsed" }
+    - { item: onion, grams: 100, display: "1 onion, chopped" }
+    - { item: tomato, grams: 150, display: "1 large tomato, chopped" }
+    - { item: garlic, grams: 12, display: "4 cloves, sliced" }
+    - { item: ginger, grams: 10, display: "2 tsp grated" }
+    - { item: green_chili, grams: 5, display: "1 green chili, slit" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: cumin, grams: 3, display: "1 tsp cumin seeds" }
+    - { item: turmeric, grams: 1, display: "¼ tsp" }
+    - { item: chili_powder, grams: 2, display: "½ tsp Kashmiri chili powder" }
+    - { item: salt, grams: 5, display: "¾ tsp" }
+    - { item: cilantro, grams: 5, display: "cilantro" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked rice" }
+  steps:
+    - "Simmer the lentils with 3½ cups water, the turmeric and ginger until completely soft (20 minutes). Whisk until creamy and season with salt."
+    - "In a small pan, heat the oil and add the cumin seeds, then the garlic and chili, until the garlic turns golden."
+    - "Add the onion and tomato and cook until soft and jammy, then stir in the chili powder."
+    - "Pour this tadka over the dal, stir once, and serve with rice and cilantro."
+
+- id: palak-tofu
+  name: Palak Tofu (Spinach Curry)
+  cuisine: indian
+  meals: [lunch, dinner]
+  servings: 3
+  time_min: 30
+  difficulty: medium
+  cost: 2
+  spice: 1
+  tags: [high-protein, dairy-free]
+  ingredients:
+    - { item: spinach, grams: 450, display: "1 lb spinach" }
+    - { item: firm_tofu, grams: 400, display: "14 oz firm tofu, cubed" }
+    - { item: onion, grams: 100, display: "1 onion, chopped" }
+    - { item: tomato, grams: 100, display: "1 tomato, chopped" }
+    - { item: garlic, grams: 10, display: "3 cloves" }
+    - { item: ginger, grams: 10, display: "2 tsp grated" }
+    - { item: green_chili, grams: 5, display: "1 green chili" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: cumin, grams: 2, display: "½ tsp cumin seeds" }
+    - { item: curry_powder, grams: 4, display: "1½ tsp garam masala" }
+    - { item: coconut_milk, grams: 60, display: "¼ cup coconut milk (for creaminess)" }
+    - { item: salt, grams: 4, display: "¾ tsp" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked rice" }
+  steps:
+    - "Blanch the spinach for 1 minute, plunge into cold water, then blend with the chili into a smooth purée."
+    - "Brown the tofu in half the oil and set aside."
+    - "Add the rest of the oil and the cumin, then cook the onion, garlic and ginger until golden. Add the tomato and garam masala and cook down."
+    - "Stir in the spinach purée, coconut milk and salt and simmer 5 minutes. Fold in the tofu and serve with rice."
+
+- id: oven-chicken-tikka
+  name: Oven Chicken Tikka
+  cuisine: indian
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 40
+  difficulty: easy
+  cost: 2
+  spice: 2
+  tags: [high-protein, meal-prep, sheet-pan]
+  ingredients:
+    - { item: chicken_breast, grams: 680, display: "1½ lb chicken breast, in chunks" }
+    - { item: plain_yogurt, grams: 170, display: "¾ cup plain yogurt" }
+    - { item: lemon_juice, grams: 15, display: "1 tbsp" }
+    - { item: garlic, grams: 12, display: "4 cloves, grated" }
+    - { item: ginger, grams: 12, display: "1 tbsp grated" }
+    - { item: curry_powder, grams: 8, display: "1 tbsp garam masala or curry powder" }
+    - { item: chili_powder, grams: 4, display: "1 tsp" }
+    - { item: paprika, grams: 4, display: "1½ tsp smoked or sweet paprika" }
+    - { item: cumin, grams: 2, display: "½ tsp ground cumin" }
+    - { item: salt, grams: 6, display: "1 tsp" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: onion, grams: 150, display: "1 red onion, in wedges" }
+    - { item: bell_pepper, grams: 150, display: "1 bell pepper, in squares" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked rice" }
+  steps:
+    - "Mix the yogurt, lemon, garlic, ginger, spices and salt. Coat the chicken and marinate at least 30 minutes (or overnight)."
+    - "Heat the oven to 450°F (230°C). Toss the onion and pepper with the oil."
+    - "Spread the chicken and vegetables on a lined sheet pan and roast 18–20 minutes, then broil 2 minutes for charred edges."
+    - "Serve with rice and a squeeze of lemon."
+
+- id: rajma
+  name: Rajma (Kidney Bean Curry)
+  cuisine: indian
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 40
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [one-pot, meal-prep, high-fiber, comfort]
+  ingredients:
+    - { item: kidney_beans_canned_drained, grams: 480, display: "2 cans (15 oz), drained" }
+    - { item: onion, grams: 150, display: "1 large onion, chopped" }
+    - { item: crushed_tomatoes, grams: 400, display: "1 can (14 oz) crushed tomatoes" }
+    - { item: garlic, grams: 12, display: "4 cloves" }
+    - { item: ginger, grams: 12, display: "1 tbsp grated" }
+    - { item: green_chili, grams: 5, display: "1 green chili" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: cumin, grams: 3, display: "1 tsp cumin seeds" }
+    - { item: coriander_ground, grams: 3, display: "1 tsp" }
+    - { item: curry_powder, grams: 4, display: "1½ tsp garam masala" }
+    - { item: chili_powder, grams: 2, display: "½ tsp" }
+    - { item: salt, grams: 5, display: "¾ tsp" }
+    - { item: cilantro, grams: 5, display: "cilantro" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked rice" }
+  steps:
+    - "Toast the cumin in the oil, then cook the onion until golden. Add the garlic, ginger and chili for a minute."
+    - "Stir in the ground spices, then the tomatoes, and cook until thick and the oil glistens on top (8 minutes)."
+    - "Add the beans, salt and 1½ cups water. Simmer 20 minutes, mashing some beans for a creamy gravy."
+    - "Top with cilantro and serve with rice."
+
+- id: cucumber-raita
+  name: Cucumber Mint Raita
+  cuisine: indian
+  meals: [snack]
+  servings: 2
+  time_min: 10
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [no-cook, quick, cooling]
+  ingredients:
+    - { item: plain_yogurt, grams: 245, display: "1 cup plain yogurt" }
+    - { item: cucumber, grams: 150, display: "1 small cucumber, grated and squeezed" }
+    - { item: cumin, grams: 1, display: "¼ tsp toasted ground cumin" }
+    - { item: mint, grams: 5, display: "1 tbsp chopped mint" }
+    - { item: salt, grams: 2, display: "pinch of salt" }
+  steps:
+    - "Grate the cucumber and squeeze out the excess water."
+    - "Whisk the yogurt until smooth, then stir in the cucumber, mint and salt."
+    - "Dust with toasted cumin and chill until serving. Eat with crunchy vegetables or as a cool side."
+
+- id: roasted-spiced-chana
+  name: Roasted Spiced Chickpeas
+  cuisine: indian
+  meals: [snack]
+  servings: 4
+  time_min: 40
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [meal-prep, high-fiber, crunchy]
+  ingredients:
+    - { item: chickpeas_canned_drained, grams: 480, display: "2 cans (15 oz), drained and dried" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: chili_powder, grams: 3, display: "1 tsp" }
+    - { item: cumin, grams: 2, display: "½ tsp ground cumin" }
+    - { item: turmeric, grams: 1, display: "¼ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: lemon_juice, grams: 5, display: "1 tsp (or chaat masala)" }
+  steps:
+    - "Heat the oven to 400°F (200°C). Pat the chickpeas very dry with a towel and pop off any loose skins."
+    - "Toss with the oil and roast on a sheet pan for 25–30 minutes, shaking halfway, until crisp."
+    - "While hot, toss with the spices, salt and lemon. Let cool completely so they stay crunchy."
