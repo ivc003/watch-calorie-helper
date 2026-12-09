@@ -1,0 +1,379 @@
+# Mediterranean, Mexican and American recipes: original WATCH versions.
+
+- id: mediterranean-lentil-salad
+  name: Mediterranean Lentil Salad
+  cuisine: mediterranean
+  meals: [lunch, dinner]
+  servings: 3
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [meal-prep, high-fiber, no-cook]
+  ingredients:
+    - { item: lentils_cooked, grams: 500, display: "3 cups cooked brown or green lentils" }
+    - { item: cucumber, grams: 150, display: "1 cucumber, diced" }
+    - { item: tomato, grams: 200, display: "1½ cups cherry tomatoes, halved" }
+    - { item: bell_pepper, grams: 120, display: "1 red pepper, diced" }
+    - { item: onion, grams: 60, display: "½ red onion, minced" }
+    - { item: mint, grams: 8, display: "small handful mint or parsley" }
+    - { item: olive_oil, grams: 27, display: "2 tbsp extra-virgin olive oil" }
+    - { item: lemon_juice, grams: 45, display: "3 tbsp" }
+    - { item: cumin, grams: 1, display: "¼ tsp ground cumin" }
+    - { item: salt, grams: 4, display: "¾ tsp" }
+    - { item: black_pepper, grams: 1, display: "pepper" }
+  steps:
+    - "Whisk the olive oil, lemon juice, cumin, salt and pepper in a large bowl."
+    - "Add the lentils and onion and toss so the lentils soak up the dressing (ten minutes makes it better)."
+    - "Fold in the cucumber, tomatoes, pepper and herbs. Keeps 3 days in the fridge."
+
+- id: hummus-with-veggies
+  name: Hummus with Crunchy Vegetables
+  cuisine: mediterranean
+  meals: [snack]
+  servings: 4
+  time_min: 10
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [no-cook, meal-prep]
+  ingredients:
+    - { item: chickpeas_canned_drained, grams: 240, display: "1 can (15 oz), drained" }
+    - { item: tahini, grams: 30, display: "2 tbsp tahini" }
+    - { item: lemon_juice, grams: 30, display: "2 tbsp" }
+    - { item: garlic, grams: 4, display: "1 clove" }
+    - { item: olive_oil, grams: 9, display: "2 tsp" }
+    - { item: cumin, grams: 1, display: "¼ tsp" }
+    - { item: salt, grams: 2, display: "⅓ tsp" }
+    - { item: carrot, grams: 160, display: "2 carrots, in sticks" }
+    - { item: cucumber, grams: 150, display: "1 cucumber, in sticks" }
+    - { item: bell_pepper, grams: 120, display: "1 bell pepper, in strips" }
+  steps:
+    - "Blend the chickpeas, tahini, lemon juice, garlic, cumin and salt with 3–4 tbsp ice water until very smooth."
+    - "Spread in a bowl, swirl, and drizzle with the olive oil."
+    - "Serve with the vegetable sticks for dipping."
+
+- id: shakshuka
+  name: Shakshuka with Feta
+  cuisine: mediterranean
+  meals: [breakfast, lunch]
+  servings: 2
+  time_min: 25
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [one-pan, vegetarian-friendly]
+  ingredients:
+    - { item: egg, grams: 200, display: "4 large eggs" }
+    - { item: crushed_tomatoes, grams: 400, display: "1 can (14 oz) crushed tomatoes" }
+    - { item: onion, grams: 100, display: "1 onion, sliced" }
+    - { item: bell_pepper, grams: 120, display: "1 red pepper, sliced" }
+    - { item: garlic, grams: 9, display: "3 cloves" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: paprika, grams: 3, display: "1 tsp" }
+    - { item: cumin, grams: 2, display: "½ tsp" }
+    - { item: cayenne, grams: 1, display: "pinch of chili flakes" }
+    - { item: feta, grams: 30, display: "2 tbsp crumbled feta" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: whole_wheat_bread, grams: 56, display: "2 slices bread, for dipping" }
+  steps:
+    - "Soften the onion and pepper in the oil for 8 minutes. Add the garlic and spices for 1 minute."
+    - "Pour in the tomatoes with the salt and simmer until thick, about 8 minutes."
+    - "Make four wells, crack in the eggs, cover, and cook on low until the whites set but the yolks stay soft (5–7 minutes)."
+    - "Scatter feta on top and serve with bread."
+
+- id: greek-chicken-sheet-pan
+  name: Greek Lemon Chicken Sheet Pan
+  cuisine: mediterranean
+  meals: [dinner]
+  servings: 4
+  time_min: 45
+  difficulty: easy
+  cost: 2
+  spice: 0
+  tags: [sheet-pan, high-protein, meal-prep]
+  ingredients:
+    - { item: chicken_breast, grams: 680, display: "1½ lb chicken breast, in chunks" }
+    - { item: potato, grams: 600, display: "1⅓ lb small potatoes, quartered" }
+    - { item: zucchini, grams: 300, display: "2 zucchini, in half-moons" }
+    - { item: onion, grams: 150, display: "1 red onion, in wedges" }
+    - { item: olive_oil, grams: 27, display: "2 tbsp" }
+    - { item: lemon_juice, grams: 45, display: "3 tbsp" }
+    - { item: garlic, grams: 12, display: "4 cloves, minced" }
+    - { item: salt, grams: 6, display: "1 tsp" }
+    - { item: black_pepper, grams: 1, display: "pepper" }
+    - { item: feta, grams: 60, display: "¼ cup crumbled feta" }
+    - { item: greek_yogurt, grams: 120, display: "½ cup Greek yogurt (lemony sauce)" }
+  steps:
+    - "Heat the oven to 425°F (220°C). Toss the potatoes with half the oil and roast for 15 minutes."
+    - "Toss the chicken, zucchini and onion with the rest of the oil, the lemon juice, garlic, salt and pepper."
+    - "Add them to the pan with the potatoes and roast 20 minutes more, until the chicken is cooked through and the potatoes are crisp."
+    - "Scatter with feta and serve with Greek yogurt mixed with a squeeze of lemon."
+
+- id: chicken-burrito-bowl
+  name: Chicken Burrito Bowl
+  cuisine: mexican
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 30
+  difficulty: easy
+  cost: 2
+  spice: 1
+  tags: [meal-prep, high-protein]
+  ingredients:
+    - { item: chicken_breast, grams: 560, display: "1¼ lb chicken breast" }
+    - { item: black_beans_canned_drained, grams: 240, display: "1 can (15 oz), drained" }
+    - { item: brown_rice_cooked, grams: 600, display: "3¼ cups cooked brown rice" }
+    - { item: corn, grams: 150, display: "1 cup corn" }
+    - { item: salsa, grams: 240, display: "1 cup salsa" }
+    - { item: avocado, grams: 150, display: "1 avocado, sliced" }
+    - { item: lettuce, grams: 100, display: "shredded romaine" }
+    - { item: lime_juice, grams: 30, display: "2 tbsp" }
+    - { item: chili_powder, grams: 4, display: "1½ tsp" }
+    - { item: cumin, grams: 2, display: "½ tsp" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: salt, grams: 4, display: "¾ tsp" }
+    - { item: cilantro, grams: 8, display: "cilantro" }
+  steps:
+    - "Rub the chicken with the oil, chili powder, cumin and salt. Grill or pan-sear 6 minutes per side, rest, then slice."
+    - "Warm the beans and corn together with a squeeze of lime."
+    - "Toss the rice with the remaining lime juice and the cilantro."
+    - "Build bowls with rice, lettuce, beans and corn, chicken, salsa and avocado."
+
+- id: black-bean-tacos
+  name: Black Bean and Sweet Potato Tacos
+  cuisine: mexican
+  meals: [lunch, dinner]
+  servings: 3
+  time_min: 30
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [high-fiber]
+  ingredients:
+    - { item: black_beans_canned_drained, grams: 240, display: "1 can (15 oz), drained" }
+    - { item: sweet_potato, grams: 300, display: "1 large sweet potato, diced" }
+    - { item: corn_tortilla, grams: 180, display: "9 corn tortillas" }
+    - { item: cabbage, grams: 120, display: "1½ cups shredded cabbage" }
+    - { item: avocado, grams: 100, display: "½ avocado" }
+    - { item: salsa, grams: 120, display: "½ cup salsa" }
+    - { item: lime_juice, grams: 30, display: "2 tbsp" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: chili_powder, grams: 3, display: "1 tsp" }
+    - { item: cumin, grams: 2, display: "½ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: cilantro, grams: 8, display: "cilantro" }
+  steps:
+    - "Toss the sweet potato with the oil, chili powder, cumin and salt and roast at 425°F (220°C) for 20 minutes."
+    - "Warm the beans with a splash of water and mash a few for texture."
+    - "Toss the cabbage with half the lime juice and a pinch of salt."
+    - "Char the tortillas over a flame or in a dry pan. Fill with beans, sweet potato, slaw, avocado, salsa and cilantro, and finish with lime."
+
+- id: mango-chili-lime-cup
+  name: Mango with Chili and Lime
+  cuisine: mexican
+  meals: [snack]
+  servings: 2
+  time_min: 5
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [no-cook, quick, fruit]
+  ingredients:
+    - { item: mango, grams: 330, display: "1 large mango, cubed" }
+    - { item: lime_juice, grams: 15, display: "1 tbsp" }
+    - { item: chili_powder, grams: 2, display: "½ tsp chili powder (or Tajín)" }
+    - { item: salt, grams: 0.5, display: "pinch of salt" }
+  steps:
+    - "Cube the mango into two cups."
+    - "Squeeze over the lime and dust with chili powder and a pinch of salt."
+
+- id: huevos-rancheros
+  name: Huevos Rancheros
+  cuisine: mexican
+  meals: [breakfast]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [high-fiber]
+  ingredients:
+    - { item: egg, grams: 200, display: "4 large eggs" }
+    - { item: corn_tortilla, grams: 80, display: "4 corn tortillas" }
+    - { item: black_beans_canned_drained, grams: 160, display: "1 cup black beans" }
+    - { item: salsa, grams: 120, display: "½ cup salsa" }
+    - { item: avocado, grams: 70, display: "½ small avocado" }
+    - { item: canola_oil, grams: 10, display: "2 tsp" }
+    - { item: cumin, grams: 1, display: "¼ tsp" }
+    - { item: cilantro, grams: 5, display: "cilantro" }
+    - { item: salt, grams: 1, display: "pinch of salt" }
+  steps:
+    - "Warm the beans with the cumin and a splash of water, mashing lightly."
+    - "Crisp the tortillas in a dry skillet and set two on each plate."
+    - "Fry the eggs in the oil to your liking."
+    - "Spread the beans on the tortillas, top with eggs, warm salsa, avocado and cilantro."
+
+- id: overnight-oats
+  name: Blueberry Overnight Oats
+  cuisine: american
+  meals: [breakfast]
+  servings: 2
+  time_min: 5
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [no-cook, meal-prep]
+  ingredients:
+    - { item: rolled_oats, grams: 90, display: "1 cup rolled oats" }
+    - { item: soymilk, grams: 360, display: "1½ cups unsweetened soy milk" }
+    - { item: chia_seeds, grams: 20, display: "2 tbsp chia seeds" }
+    - { item: banana, grams: 120, display: "1 banana, mashed" }
+    - { item: blueberries, grams: 150, display: "1 cup blueberries" }
+    - { item: maple_syrup, grams: 20, display: "1 tbsp maple syrup" }
+    - { item: cinnamon, grams: 1, display: "½ tsp" }
+  steps:
+    - "Stir the oats, soy milk, chia, mashed banana, maple syrup and cinnamon in a jar or two."
+    - "Cover and refrigerate overnight (or at least 4 hours)."
+    - "In the morning, stir, loosen with a splash of milk if thick, and top with blueberries."
+
+- id: greek-yogurt-bowl
+  name: Greek Yogurt Berry Bowl
+  cuisine: american
+  meals: [breakfast, snack]
+  servings: 1
+  time_min: 5
+  difficulty: easy
+  cost: 2
+  spice: 0
+  tags: [no-cook, high-protein, quick]
+  ingredients:
+    - { item: greek_yogurt, grams: 200, display: "¾ cup plain Greek yogurt" }
+    - { item: blueberries, grams: 75, display: "½ cup blueberries" }
+    - { item: rolled_oats, grams: 20, display: "2 tbsp oats, toasted" }
+    - { item: chia_seeds, grams: 5, display: "1 tsp chia" }
+    - { item: honey, grams: 10, display: "1½ tsp honey" }
+  steps:
+    - "Toast the oats in a dry pan for 2 minutes until golden."
+    - "Spoon the yogurt into a bowl and top with berries, oats, chia and a drizzle of honey."
+
+- id: avocado-egg-toast
+  name: Avocado Egg Toast
+  cuisine: american
+  meals: [breakfast]
+  servings: 1
+  time_min: 10
+  difficulty: easy
+  cost: 2
+  spice: 0
+  tags: [quick]
+  ingredients:
+    - { item: whole_wheat_bread, grams: 56, display: "2 slices whole-wheat bread" }
+    - { item: avocado, grams: 70, display: "½ avocado" }
+    - { item: egg, grams: 100, display: "2 eggs" }
+    - { item: lemon_juice, grams: 5, display: "1 tsp" }
+    - { item: cayenne, grams: 0.5, display: "pinch of chili flakes" }
+    - { item: salt, grams: 1, display: "pinch of flaky salt" }
+    - { item: tomato, grams: 60, display: "a few tomato slices" }
+  steps:
+    - "Toast the bread. Mash the avocado with the lemon juice and salt."
+    - "Poach or soft-boil the eggs (6½ minutes for jammy yolks)."
+    - "Spread the avocado on the toast, add tomato and the eggs, and finish with chili flakes."
+
+- id: tofu-scramble
+  name: Turmeric Tofu Scramble
+  cuisine: american
+  meals: [breakfast]
+  servings: 2
+  time_min: 15
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [quick, high-protein]
+  ingredients:
+    - { item: firm_tofu, grams: 300, display: "10 oz firm tofu, crumbled" }
+    - { item: spinach, grams: 60, display: "2 handfuls spinach" }
+    - { item: bell_pepper, grams: 100, display: "½ red pepper, diced" }
+    - { item: onion, grams: 50, display: "¼ onion, diced" }
+    - { item: olive_oil, grams: 9, display: "2 tsp" }
+    - { item: turmeric, grams: 1, display: "½ tsp" }
+    - { item: cumin, grams: 1, display: "¼ tsp" }
+    - { item: salt, grams: 2, display: "⅓ tsp" }
+    - { item: black_pepper, grams: 1, display: "pepper" }
+    - { item: corn_tortilla, grams: 80, display: "4 warm corn tortillas" }
+  steps:
+    - "Soften the onion and pepper in the oil for 4 minutes."
+    - "Add the crumbled tofu, turmeric, cumin, salt and pepper and cook, stirring, until heated through and a little golden (5 minutes)."
+    - "Stir in the spinach until wilted. Serve with warm tortillas."
+
+- id: turkey-chili
+  name: Turkey and Bean Chili
+  cuisine: american
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 45
+  difficulty: easy
+  cost: 2
+  spice: 2
+  tags: [one-pot, meal-prep, high-protein]
+  ingredients:
+    - { item: ground_turkey, grams: 450, display: "1 lb 93% lean ground turkey" }
+    - { item: kidney_beans_canned_drained, grams: 240, display: "1 can (15 oz), drained" }
+    - { item: black_beans_canned_drained, grams: 240, display: "1 can (15 oz), drained" }
+    - { item: crushed_tomatoes, grams: 800, display: "1 large can (28 oz) crushed tomatoes" }
+    - { item: onion, grams: 150, display: "1 onion, diced" }
+    - { item: bell_pepper, grams: 120, display: "1 pepper, diced" }
+    - { item: garlic, grams: 12, display: "4 cloves" }
+    - { item: chili_powder, grams: 8, display: "1 tbsp" }
+    - { item: cumin, grams: 3, display: "1 tsp" }
+    - { item: paprika, grams: 2, display: "1 tsp smoked paprika" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: salt, grams: 5, display: "¾ tsp" }
+    - { item: cheddar, grams: 40, display: "⅓ cup shredded cheddar (optional topping)" }
+  steps:
+    - "Brown the turkey in the oil, breaking it up. Add the onion, pepper and garlic and cook until soft."
+    - "Stir in the spices for 1 minute, then the tomatoes, beans, salt and 1 cup water."
+    - "Simmer, partly covered, for 25 minutes until thick. Taste and adjust the salt and heat."
+    - "Ladle into bowls and top with a little cheddar."
+
+- id: apple-peanut-butter
+  name: Apple Slices with Peanut Butter
+  cuisine: american
+  meals: [snack]
+  servings: 1
+  time_min: 3
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [no-cook, quick]
+  ingredients:
+    - { item: apple, grams: 180, display: "1 medium apple, sliced" }
+    - { item: peanut_butter, grams: 16, display: "1 tbsp peanut butter" }
+    - { item: cinnamon, grams: 0.5, display: "dusting of cinnamon" }
+  steps:
+    - "Slice the apple and serve with peanut butter for dipping, dusted with cinnamon."
+
+- id: baked-salmon-sweet-potato
+  name: Baked Salmon with Sweet Potato and Green Beans
+  cuisine: american
+  meals: [dinner]
+  servings: 2
+  time_min: 35
+  difficulty: easy
+  cost: 3
+  spice: 0
+  tags: [sheet-pan, omega-3, high-protein]
+  ingredients:
+    - { item: salmon, grams: 280, display: "2 salmon fillets (10 oz total)" }
+    - { item: sweet_potato, grams: 400, display: "2 medium sweet potatoes, in wedges" }
+    - { item: green_beans, grams: 200, display: "2 cups green beans" }
+    - { item: olive_oil, grams: 14, display: "1 tbsp" }
+    - { item: lemon_juice, grams: 15, display: "1 tbsp" }
+    - { item: garlic, grams: 6, display: "2 cloves, minced" }
+    - { item: paprika, grams: 2, display: "½ tsp" }
+    - { item: salt, grams: 3, display: "½ tsp" }
+    - { item: black_pepper, grams: 1, display: "pepper" }
+  steps:
+    - "Heat the oven to 425°F (220°C). Toss the sweet potato wedges with half the oil, paprika and salt and roast 15 minutes."
+    - "Add the green beans tossed in the rest of the oil, and set the salmon fillets on the pan."
+    - "Rub the salmon with garlic, lemon and pepper and roast 12 minutes until it flakes."

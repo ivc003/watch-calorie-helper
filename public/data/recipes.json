@@ -4354,6 +4354,1502 @@
     "Line up shrimp halves, then lettuce, noodles, vegetables and herbs on the lower third. Fold the sides in and roll up tightly.",
     "Repeat with the rest. Serve two rolls per person with the dip."
    ]
+  },
+  {
+   "id": "mediterranean-lentil-salad",
+   "name": "Mediterranean Lentil Salad",
+   "cuisine": "mediterranean",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 3,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "meal-prep",
+    "high-fiber",
+    "no-cook"
+   ],
+   "ingredientTags": [
+    "legume"
+   ],
+   "perServing": {
+    "kcal": 317,
+    "protein": 16.8,
+    "carbs": 43.9,
+    "fat": 10.1,
+    "fiber": 15.7,
+    "sugar": 8.5,
+    "sodium": 529
+   },
+   "ingredients": [
+    {
+     "name": "Brown lentils, cooked",
+     "grams": 500.0,
+     "display": "3 cups cooked brown or green lentils",
+     "fdcId": 172421
+    },
+    {
+     "name": "Cucumber",
+     "grams": 150.0,
+     "display": "1 cucumber, diced",
+     "fdcId": 168409
+    },
+    {
+     "name": "Tomato",
+     "grams": 200.0,
+     "display": "1½ cups cherry tomatoes, halved",
+     "fdcId": 170457
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 120.0,
+     "display": "1 red pepper, diced",
+     "fdcId": 170108
+    },
+    {
+     "name": "Onion",
+     "grams": 60.0,
+     "display": "½ red onion, minced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Mint",
+     "grams": 8.0,
+     "display": "small handful mint or parsley",
+     "fdcId": 173475
+    },
+    {
+     "name": "Olive oil",
+     "grams": 27.0,
+     "display": "2 tbsp extra-virgin olive oil",
+     "fdcId": 171413
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 45.0,
+     "display": "3 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Cumin",
+     "grams": 1.0,
+     "display": "¼ tsp ground cumin",
+     "fdcId": 170923
+    },
+    {
+     "name": "Salt",
+     "grams": 4.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pepper",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Whisk the olive oil, lemon juice, cumin, salt and pepper in a large bowl.",
+    "Add the lentils and onion and toss so the lentils soak up the dressing (ten minutes makes it better).",
+    "Fold in the cucumber, tomatoes, pepper and herbs. Keeps 3 days in the fridge."
+   ]
+  },
+  {
+   "id": "hummus-with-veggies",
+   "name": "Hummus with Crunchy Vegetables",
+   "cuisine": "mediterranean",
+   "meals": [
+    "snack"
+   ],
+   "servings": 4,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "sesame"
+   ],
+   "tags": [
+    "no-cook",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "legume"
+   ],
+   "perServing": {
+    "kcal": 181,
+    "protein": 6.5,
+    "carbs": 23.3,
+    "fat": 8.1,
+    "fiber": 6.5,
+    "sugar": 6.4,
+    "sodium": 360
+   },
+   "ingredients": [
+    {
+     "name": "Chickpeas, canned, drained",
+     "grams": 240.0,
+     "display": "1 can (15 oz), drained",
+     "fdcId": 173801
+    },
+    {
+     "name": "Tahini",
+     "grams": 30.0,
+     "display": "2 tbsp tahini",
+     "fdcId": 170189
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Garlic",
+     "grams": 4.0,
+     "display": "1 clove",
+     "fdcId": 169230
+    },
+    {
+     "name": "Olive oil",
+     "grams": 9.0,
+     "display": "2 tsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Cumin",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Salt",
+     "grams": 2.0,
+     "display": "⅓ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Carrot",
+     "grams": 160.0,
+     "display": "2 carrots, in sticks",
+     "fdcId": 170393
+    },
+    {
+     "name": "Cucumber",
+     "grams": 150.0,
+     "display": "1 cucumber, in sticks",
+     "fdcId": 168409
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 120.0,
+     "display": "1 bell pepper, in strips",
+     "fdcId": 170108
+    }
+   ],
+   "steps": [
+    "Blend the chickpeas, tahini, lemon juice, garlic, cumin and salt with 3–4 tbsp ice water until very smooth.",
+    "Spread in a bowl, swirl, and drizzle with the olive oil.",
+    "Serve with the vegetable sticks for dipping."
+   ]
+  },
+  {
+   "id": "shakshuka",
+   "name": "Shakshuka with Feta",
+   "cuisine": "mediterranean",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "dairy",
+    "egg",
+    "gluten"
+   ],
+   "tags": [
+    "one-pan",
+    "vegetarian-friendly"
+   ],
+   "ingredientTags": [
+    "egg",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 431,
+    "protein": 23.3,
+    "carbs": 39.2,
+    "fat": 22.0,
+    "fiber": 8.4,
+    "sugar": 15.3,
+    "sodium": 1402
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 200.0,
+     "display": "4 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Crushed tomatoes, canned",
+     "grams": 400.0,
+     "display": "1 can (14 oz) crushed tomatoes",
+     "fdcId": 170501
+    },
+    {
+     "name": "Onion",
+     "grams": 100.0,
+     "display": "1 onion, sliced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 120.0,
+     "display": "1 red pepper, sliced",
+     "fdcId": 170108
+    },
+    {
+     "name": "Garlic",
+     "grams": 9.0,
+     "display": "3 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Paprika",
+     "grams": 3.0,
+     "display": "1 tsp",
+     "fdcId": 171329
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 1.0,
+     "display": "pinch of chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Feta cheese",
+     "grams": 30.0,
+     "display": "2 tbsp crumbled feta",
+     "fdcId": 173420
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Whole-wheat bread",
+     "grams": 56.0,
+     "display": "2 slices bread, for dipping",
+     "fdcId": 172688
+    }
+   ],
+   "steps": [
+    "Soften the onion and pepper in the oil for 8 minutes. Add the garlic and spices for 1 minute.",
+    "Pour in the tomatoes with the salt and simmer until thick, about 8 minutes.",
+    "Make four wells, crack in the eggs, cover, and cook on low until the whites set but the yolks stay soft (5–7 minutes).",
+    "Scatter feta on top and serve with bread."
+   ]
+  },
+  {
+   "id": "greek-chicken-sheet-pan",
+   "name": "Greek Lemon Chicken Sheet Pan",
+   "cuisine": "mediterranean",
+   "meals": [
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 45,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "dairy"
+   ],
+   "tags": [
+    "sheet-pan",
+    "high-protein",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "chicken"
+   ],
+   "perServing": {
+    "kcal": 476,
+    "protein": 48.0,
+    "carbs": 35.8,
+    "fat": 15.5,
+    "fiber": 4.7,
+    "sugar": 6.1,
+    "sodium": 856
+   },
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 680.0,
+     "display": "1½ lb chicken breast, in chunks",
+     "fdcId": 171077
+    },
+    {
+     "name": "Potato",
+     "grams": 600.0,
+     "display": "1⅓ lb small potatoes, quartered",
+     "fdcId": 170026
+    },
+    {
+     "name": "Zucchini",
+     "grams": 300.0,
+     "display": "2 zucchini, in half-moons",
+     "fdcId": 169291
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 red onion, in wedges",
+     "fdcId": 170000
+    },
+    {
+     "name": "Olive oil",
+     "grams": 27.0,
+     "display": "2 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 45.0,
+     "display": "3 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Salt",
+     "grams": 6.0,
+     "display": "1 tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pepper",
+     "fdcId": 170931
+    },
+    {
+     "name": "Feta cheese",
+     "grams": 60.0,
+     "display": "¼ cup crumbled feta",
+     "fdcId": 173420
+    },
+    {
+     "name": "Greek yogurt, plain, low-fat",
+     "grams": 120.0,
+     "display": "½ cup Greek yogurt (lemony sauce)",
+     "fdcId": 170903
+    }
+   ],
+   "steps": [
+    "Heat the oven to 425°F (220°C). Toss the potatoes with half the oil and roast for 15 minutes.",
+    "Toss the chicken, zucchini and onion with the rest of the oil, the lemon juice, garlic, salt and pepper.",
+    "Add them to the pan with the potatoes and roast 20 minutes more, until the chicken is cooked through and the potatoes are crisp.",
+    "Scatter with feta and serve with Greek yogurt mixed with a squeeze of lemon."
+   ]
+  },
+  {
+   "id": "chicken-burrito-bowl",
+   "name": "Chicken Burrito Bowl",
+   "cuisine": "mexican",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [],
+   "tags": [
+    "meal-prep",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "cilantro",
+    "legume",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 574,
+    "protein": 43.2,
+    "carbs": 67.5,
+    "fat": 15.6,
+    "fiber": 11.9,
+    "sugar": 4.5,
+    "sodium": 1050
+   },
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 560.0,
+     "display": "1¼ lb chicken breast",
+     "fdcId": 171077
+    },
+    {
+     "name": "Black beans, canned, drained",
+     "grams": 240.0,
+     "display": "1 can (15 oz), drained",
+     "fdcId": 2644285
+    },
+    {
+     "name": "Brown rice, cooked",
+     "grams": 600.0,
+     "display": "3¼ cups cooked brown rice",
+     "fdcId": 169704
+    },
+    {
+     "name": "Corn kernels, frozen",
+     "grams": 150.0,
+     "display": "1 cup corn",
+     "fdcId": 168398
+    },
+    {
+     "name": "Salsa",
+     "grams": 240.0,
+     "display": "1 cup salsa",
+     "fdcId": 174524
+    },
+    {
+     "name": "Avocado",
+     "grams": 150.0,
+     "display": "1 avocado, sliced",
+     "fdcId": 171705
+    },
+    {
+     "name": "Romaine lettuce",
+     "grams": 100.0,
+     "display": "shredded romaine",
+     "fdcId": 169247
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Chili powder",
+     "grams": 4.0,
+     "display": "1½ tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Salt",
+     "grams": 4.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cilantro",
+     "grams": 8.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "Rub the chicken with the oil, chili powder, cumin and salt. Grill or pan-sear 6 minutes per side, rest, then slice.",
+    "Warm the beans and corn together with a squeeze of lime.",
+    "Toss the rice with the remaining lime juice and the cilantro.",
+    "Build bowls with rice, lettuce, beans and corn, chicken, salsa and avocado."
+   ]
+  },
+  {
+   "id": "black-bean-tacos",
+   "name": "Black Bean and Sweet Potato Tacos",
+   "cuisine": "mexican",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 3,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "high-fiber"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "legume",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 434,
+    "protein": 12.7,
+    "carbs": 72.3,
+    "fat": 12.8,
+    "fiber": 16.7,
+    "sugar": 8.1,
+    "sodium": 969
+   },
+   "ingredients": [
+    {
+     "name": "Black beans, canned, drained",
+     "grams": 240.0,
+     "display": "1 can (15 oz), drained",
+     "fdcId": 2644285
+    },
+    {
+     "name": "Sweet potato",
+     "grams": 300.0,
+     "display": "1 large sweet potato, diced",
+     "fdcId": 168482
+    },
+    {
+     "name": "Corn tortilla",
+     "grams": 180.0,
+     "display": "9 corn tortillas",
+     "fdcId": 175036
+    },
+    {
+     "name": "Cabbage",
+     "grams": 120.0,
+     "display": "1½ cups shredded cabbage",
+     "fdcId": 169975
+    },
+    {
+     "name": "Avocado",
+     "grams": 100.0,
+     "display": "½ avocado",
+     "fdcId": 171705
+    },
+    {
+     "name": "Salsa",
+     "grams": 120.0,
+     "display": "½ cup salsa",
+     "fdcId": 174524
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Chili powder",
+     "grams": 3.0,
+     "display": "1 tsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Cumin",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cilantro",
+     "grams": 8.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    }
+   ],
+   "steps": [
+    "Toss the sweet potato with the oil, chili powder, cumin and salt and roast at 425°F (220°C) for 20 minutes.",
+    "Warm the beans with a splash of water and mash a few for texture.",
+    "Toss the cabbage with half the lime juice and a pinch of salt.",
+    "Char the tortillas over a flame or in a dry pan. Fill with beans, sweet potato, slaw, avocado, salsa and cilantro, and finish with lime."
+   ]
+  },
+  {
+   "id": "mango-chili-lime-cup",
+   "name": "Mango with Chili and Lime",
+   "cuisine": "mexican",
+   "meals": [
+    "snack"
+   ],
+   "servings": 2,
+   "timeMin": 5,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [],
+   "tags": [
+    "no-cook",
+    "quick",
+    "fruit"
+   ],
+   "ingredientTags": [
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 104,
+    "protein": 1.5,
+    "carbs": 25.8,
+    "fat": 0.8,
+    "fiber": 3.0,
+    "sugar": 22.7,
+    "sodium": 127
+   },
+   "ingredients": [
+    {
+     "name": "Mango",
+     "grams": 330.0,
+     "display": "1 large mango, cubed",
+     "fdcId": 169910
+    },
+    {
+     "name": "Lime juice",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Chili powder",
+     "grams": 2.0,
+     "display": "½ tsp chili powder (or Tajín)",
+     "fdcId": 171319
+    },
+    {
+     "name": "Salt",
+     "grams": 0.5,
+     "display": "pinch of salt",
+     "fdcId": 173468
+    }
+   ],
+   "steps": [
+    "Cube the mango into two cups.",
+    "Squeeze over the lime and dust with chili powder and a pinch of salt."
+   ]
+  },
+  {
+   "id": "huevos-rancheros",
+   "name": "Huevos Rancheros",
+   "cuisine": "mexican",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg"
+   ],
+   "tags": [
+    "high-fiber"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "egg",
+    "legume"
+   ],
+   "perServing": {
+    "kcal": 442,
+    "protein": 22.1,
+    "carbs": 41.7,
+    "fat": 22.0,
+    "fiber": 11.5,
+    "sugar": 3.4,
+    "sodium": 959
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 200.0,
+     "display": "4 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Corn tortilla",
+     "grams": 80.0,
+     "display": "4 corn tortillas",
+     "fdcId": 175036
+    },
+    {
+     "name": "Black beans, canned, drained",
+     "grams": 160.0,
+     "display": "1 cup black beans",
+     "fdcId": 2644285
+    },
+    {
+     "name": "Salsa",
+     "grams": 120.0,
+     "display": "½ cup salsa",
+     "fdcId": 174524
+    },
+    {
+     "name": "Avocado",
+     "grams": 70.0,
+     "display": "½ small avocado",
+     "fdcId": 171705
+    },
+    {
+     "name": "Canola oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Cumin",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Cilantro",
+     "grams": 5.0,
+     "display": "cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Salt",
+     "grams": 1.0,
+     "display": "pinch of salt",
+     "fdcId": 173468
+    }
+   ],
+   "steps": [
+    "Warm the beans with the cumin and a splash of water, mashing lightly.",
+    "Crisp the tortillas in a dry skillet and set two on each plate.",
+    "Fry the eggs in the oil to your liking.",
+    "Spread the beans on the tortillas, top with eggs, warm salsa, avocado and cilantro."
+   ]
+  },
+  {
+   "id": "overnight-oats",
+   "name": "Blueberry Overnight Oats",
+   "cuisine": "american",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 5,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "soy"
+   ],
+   "tags": [
+    "no-cook",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "oats",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 402,
+    "protein": 14.0,
+    "carbs": 69.5,
+    "fat": 9.4,
+    "fiber": 12.5,
+    "sugar": 22.0,
+    "sodium": 73
+   },
+   "ingredients": [
+    {
+     "name": "Rolled oats",
+     "grams": 90.0,
+     "display": "1 cup rolled oats",
+     "fdcId": 173904
+    },
+    {
+     "name": "Soy milk, unsweetened",
+     "grams": 360.0,
+     "display": "1½ cups unsweetened soy milk",
+     "fdcId": 175215
+    },
+    {
+     "name": "Chia seeds",
+     "grams": 20.0,
+     "display": "2 tbsp chia seeds",
+     "fdcId": 170554
+    },
+    {
+     "name": "Banana",
+     "grams": 120.0,
+     "display": "1 banana, mashed",
+     "fdcId": 173944
+    },
+    {
+     "name": "Blueberries",
+     "grams": 150.0,
+     "display": "1 cup blueberries",
+     "fdcId": 171711
+    },
+    {
+     "name": "Maple syrup",
+     "grams": 20.0,
+     "display": "1 tbsp maple syrup",
+     "fdcId": 169661
+    },
+    {
+     "name": "Cinnamon",
+     "grams": 1.0,
+     "display": "½ tsp",
+     "fdcId": 171320
+    }
+   ],
+   "steps": [
+    "Stir the oats, soy milk, chia, mashed banana, maple syrup and cinnamon in a jar or two.",
+    "Cover and refrigerate overnight (or at least 4 hours).",
+    "In the morning, stir, loosen with a splash of milk if thick, and top with blueberries."
+   ]
+  },
+  {
+   "id": "greek-yogurt-bowl",
+   "name": "Greek Yogurt Berry Bowl",
+   "cuisine": "american",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "servings": 1,
+   "timeMin": 5,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "dairy"
+   ],
+   "tags": [
+    "no-cook",
+    "high-protein",
+    "quick"
+   ],
+   "ingredientTags": [
+    "oats"
+   ],
+   "perServing": {
+    "kcal": 319,
+    "protein": 23.9,
+    "carbs": 42.6,
+    "fat": 6.9,
+    "fiber": 5.6,
+    "sugar": 23.0,
+    "sodium": 71
+   },
+   "ingredients": [
+    {
+     "name": "Greek yogurt, plain, low-fat",
+     "grams": 200.0,
+     "display": "¾ cup plain Greek yogurt",
+     "fdcId": 170903
+    },
+    {
+     "name": "Blueberries",
+     "grams": 75.0,
+     "display": "½ cup blueberries",
+     "fdcId": 171711
+    },
+    {
+     "name": "Rolled oats",
+     "grams": 20.0,
+     "display": "2 tbsp oats, toasted",
+     "fdcId": 173904
+    },
+    {
+     "name": "Chia seeds",
+     "grams": 5.0,
+     "display": "1 tsp chia",
+     "fdcId": 170554
+    },
+    {
+     "name": "Honey",
+     "grams": 10.0,
+     "display": "1½ tsp honey",
+     "fdcId": 169640
+    }
+   ],
+   "steps": [
+    "Toast the oats in a dry pan for 2 minutes until golden.",
+    "Spoon the yogurt into a bowl and top with berries, oats, chia and a drizzle of honey."
+   ]
+  },
+  {
+   "id": "avocado-egg-toast",
+   "name": "Avocado Egg Toast",
+   "cuisine": "american",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 1,
+   "timeMin": 10,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "gluten"
+   ],
+   "tags": [
+    "quick"
+   ],
+   "ingredientTags": [
+    "egg",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 410,
+    "protein": 21.5,
+    "carbs": 33.6,
+    "fat": 22.0,
+    "fiber": 8.9,
+    "sugar": 5.0,
+    "sodium": 792
+   },
+   "ingredients": [
+    {
+     "name": "Whole-wheat bread",
+     "grams": 56.0,
+     "display": "2 slices whole-wheat bread",
+     "fdcId": 172688
+    },
+    {
+     "name": "Avocado",
+     "grams": 70.0,
+     "display": "½ avocado",
+     "fdcId": 171705
+    },
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 5.0,
+     "display": "1 tsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 0.5,
+     "display": "pinch of chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Salt",
+     "grams": 1.0,
+     "display": "pinch of flaky salt",
+     "fdcId": 173468
+    },
+    {
+     "name": "Tomato",
+     "grams": 60.0,
+     "display": "a few tomato slices",
+     "fdcId": 170457
+    }
+   ],
+   "steps": [
+    "Toast the bread. Mash the avocado with the lemon juice and salt.",
+    "Poach or soft-boil the eggs (6½ minutes for jammy yolks).",
+    "Spread the avocado on the toast, add tomato and the eggs, and finish with chili flakes."
+   ]
+  },
+  {
+   "id": "tofu-scramble",
+   "name": "Turmeric Tofu Scramble",
+   "cuisine": "american",
+   "meals": [
+    "breakfast"
+   ],
+   "servings": 2,
+   "timeMin": 15,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "soy"
+   ],
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "soy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 378,
+    "protein": 30.0,
+    "carbs": 29.3,
+    "fat": 19.2,
+    "fiber": 8.4,
+    "sugar": 3.7,
+    "sodium": 454
+   },
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "grams": 300.0,
+     "display": "10 oz firm tofu, crumbled",
+     "fdcId": 172475
+    },
+    {
+     "name": "Spinach",
+     "grams": 60.0,
+     "display": "2 handfuls spinach",
+     "fdcId": 168462
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 100.0,
+     "display": "½ red pepper, diced",
+     "fdcId": 170108
+    },
+    {
+     "name": "Onion",
+     "grams": 50.0,
+     "display": "¼ onion, diced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Olive oil",
+     "grams": 9.0,
+     "display": "2 tsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Turmeric",
+     "grams": 1.0,
+     "display": "½ tsp",
+     "fdcId": 172231
+    },
+    {
+     "name": "Cumin",
+     "grams": 1.0,
+     "display": "¼ tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Salt",
+     "grams": 2.0,
+     "display": "⅓ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pepper",
+     "fdcId": 170931
+    },
+    {
+     "name": "Corn tortilla",
+     "grams": 80.0,
+     "display": "4 warm corn tortillas",
+     "fdcId": 175036
+    }
+   ],
+   "steps": [
+    "Soften the onion and pepper in the oil for 4 minutes.",
+    "Add the crumbled tofu, turmeric, cumin, salt and pepper and cook, stirring, until heated through and a little golden (5 minutes).",
+    "Stir in the spinach until wilted. Serve with warm tortillas."
+   ]
+  },
+  {
+   "id": "turkey-chili",
+   "name": "Turkey and Bean Chili",
+   "cuisine": "american",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 45,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "dairy"
+   ],
+   "tags": [
+    "one-pot",
+    "meal-prep",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "legume",
+    "spicy",
+    "turkey"
+   ],
+   "perServing": {
+    "kcal": 483,
+    "protein": 37.1,
+    "carbs": 47.1,
+    "fat": 18.8,
+    "fiber": 13.7,
+    "sugar": 11.9,
+    "sodium": 1317
+   },
+   "ingredients": [
+    {
+     "name": "Ground turkey (93% lean)",
+     "grams": 450.0,
+     "display": "1 lb 93% lean ground turkey",
+     "fdcId": 172850
+    },
+    {
+     "name": "Kidney beans, canned, drained",
+     "grams": 240.0,
+     "display": "1 can (15 oz), drained",
+     "fdcId": 175243
+    },
+    {
+     "name": "Black beans, canned, drained",
+     "grams": 240.0,
+     "display": "1 can (15 oz), drained",
+     "fdcId": 2644285
+    },
+    {
+     "name": "Crushed tomatoes, canned",
+     "grams": 800.0,
+     "display": "1 large can (28 oz) crushed tomatoes",
+     "fdcId": 170501
+    },
+    {
+     "name": "Onion",
+     "grams": 150.0,
+     "display": "1 onion, diced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 120.0,
+     "display": "1 pepper, diced",
+     "fdcId": 170108
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Chili powder",
+     "grams": 8.0,
+     "display": "1 tbsp",
+     "fdcId": 171319
+    },
+    {
+     "name": "Cumin",
+     "grams": 3.0,
+     "display": "1 tsp",
+     "fdcId": 170923
+    },
+    {
+     "name": "Paprika",
+     "grams": 2.0,
+     "display": "1 tsp smoked paprika",
+     "fdcId": 171329
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Salt",
+     "grams": 5.0,
+     "display": "¾ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Cheddar cheese",
+     "grams": 40.0,
+     "display": "⅓ cup shredded cheddar (optional topping)",
+     "fdcId": 328637
+    }
+   ],
+   "steps": [
+    "Brown the turkey in the oil, breaking it up. Add the onion, pepper and garlic and cook until soft.",
+    "Stir in the spices for 1 minute, then the tomatoes, beans, salt and 1 cup water.",
+    "Simmer, partly covered, for 25 minutes until thick. Taste and adjust the salt and heat.",
+    "Ladle into bowls and top with a little cheddar."
+   ]
+  },
+  {
+   "id": "apple-peanut-butter",
+   "name": "Apple Slices with Peanut Butter",
+   "cuisine": "american",
+   "meals": [
+    "snack"
+   ],
+   "servings": 1,
+   "timeMin": 3,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "peanut"
+   ],
+   "tags": [
+    "no-cook",
+    "quick"
+   ],
+   "ingredientTags": [
+    "peanut"
+   ],
+   "perServing": {
+    "kcal": 196,
+    "protein": 3.8,
+    "carbs": 30.6,
+    "fat": 8.5,
+    "fiber": 4.9,
+    "sugar": 23.0,
+    "sodium": 3
+   },
+   "ingredients": [
+    {
+     "name": "Apple",
+     "grams": 180.0,
+     "display": "1 medium apple, sliced",
+     "fdcId": 1750341
+    },
+    {
+     "name": "Peanut butter",
+     "grams": 16.0,
+     "display": "1 tbsp peanut butter",
+     "fdcId": 172470
+    },
+    {
+     "name": "Cinnamon",
+     "grams": 0.5,
+     "display": "dusting of cinnamon",
+     "fdcId": 171320
+    }
+   ],
+   "steps": [
+    "Slice the apple and serve with peanut butter for dipping, dusted with cinnamon."
+   ]
+  },
+  {
+   "id": "baked-salmon-sweet-potato",
+   "name": "Baked Salmon with Sweet Potato and Green Beans",
+   "cuisine": "american",
+   "meals": [
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 35,
+   "difficulty": "easy",
+   "cost": 3,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "fish"
+   ],
+   "tags": [
+    "sheet-pan",
+    "omega-3",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "seafood"
+   ],
+   "perServing": {
+    "kcal": 566,
+    "protein": 34.0,
+    "carbs": 49.6,
+    "fat": 26.3,
+    "fiber": 9.3,
+    "sugar": 11.9,
+    "sodium": 781
+   },
+   "ingredients": [
+    {
+     "name": "Salmon fillet",
+     "grams": 280.0,
+     "display": "2 salmon fillets (10 oz total)",
+     "fdcId": 175167
+    },
+    {
+     "name": "Sweet potato",
+     "grams": 400.0,
+     "display": "2 medium sweet potatoes, in wedges",
+     "fdcId": 168482
+    },
+    {
+     "name": "Green beans",
+     "grams": 200.0,
+     "display": "2 cups green beans",
+     "fdcId": 169961
+    },
+    {
+     "name": "Olive oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 171413
+    },
+    {
+     "name": "Lemon juice",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 167747
+    },
+    {
+     "name": "Garlic",
+     "grams": 6.0,
+     "display": "2 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Paprika",
+     "grams": 2.0,
+     "display": "½ tsp",
+     "fdcId": 171329
+    },
+    {
+     "name": "Salt",
+     "grams": 3.0,
+     "display": "½ tsp",
+     "fdcId": 173468
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "pepper",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Heat the oven to 425°F (220°C). Toss the sweet potato wedges with half the oil, paprika and salt and roast 15 minutes.",
+    "Add the green beans tossed in the rest of the oil, and set the salmon fillets on the pan.",
+    "Rub the salmon with garlic, lemon and pepper and roast 12 minutes until it flakes."
+   ]
   }
  ]
 }
