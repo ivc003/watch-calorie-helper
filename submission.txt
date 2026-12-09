@@ -1,0 +1,4 @@
+option: web
+repo: https://github.com/ivc003/watch-calorie-helper
+page: https://ivc003.github.io/watch-calorie-helper/
+app: https://ivc003.github.io/watch-calorie-helper/app/
