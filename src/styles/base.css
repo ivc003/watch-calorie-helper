@@ -129,10 +129,10 @@
     transform: translateX(6px);
   }
 }
+/* transform only: content is visible (and counts as painted) from the first frame */
 @keyframes rise {
   from {
     transform: translateY(8px);
-    opacity: 0;
   }
 }
 .animate-fade {
