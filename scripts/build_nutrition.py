@@ -51,7 +51,7 @@ NUTRIENTS = {
     "protein": ["203"],
     "fat": ["204"],
     "carbs": ["205", "205.2"],
-    "fiber": ["291"],
+    "fiber": ["291", "293"],  # 293 = AOAC 2011.25 total fiber in newer Foundation foods
     "sugar": ["269", "269.3"],
     "sodium": ["307"],
 }
@@ -182,12 +182,13 @@ def cached(fdc_id: int) -> dict | None:
 def cmd_resolve() -> None:
     cat = load_catalog()
     todo = [k for k, e in cat.items() if not e.get("fdc_id")]
+    cands = json.loads(CANDIDATES.read_text(encoding="utf-8")) if CANDIDATES.exists() else {}
+    search = [k for k in todo if k not in cands or "--refresh" in sys.argv]
     if not todo:
         print("resolve: every ingredient is pinned.")
         return
-    cands = json.loads(CANDIDATES.read_text(encoding="utf-8")) if CANDIDATES.exists() else {}
     with client() as c:
-        for i, key in enumerate(todo, 1):
+        for i, key in enumerate(search, 1):
             q = cat[key].get("query") or key.replace("_", " ")
             found: list[dict] = []
             for types in ("Foundation,SR Legacy", "Survey (FNDDS)"):
@@ -204,8 +205,9 @@ def cmd_resolve() -> None:
                 }
                 for f in found[:5]
             ]
-            print(f"[{i}/{len(todo)}] {key}: {len(cands[key])} candidates")
-    CANDIDATES.write_text(json.dumps(cands, indent=1, ensure_ascii=False), encoding="utf-8")
+            print(f"[{i}/{len(search)}] {key}: {len(cands[key])} candidates", flush=True)
+            # save as we go so a dropped connection never loses earlier results
+            CANDIDATES.write_text(json.dumps(cands, indent=1, ensure_ascii=False), encoding="utf-8")
     lines = ["# FDC resolve review", "", "Pick the match for the state the food is weighed in.", ""]
     for key in todo:
         lines.append(f"## {key} — query: `{cat[key].get('query')}`")
