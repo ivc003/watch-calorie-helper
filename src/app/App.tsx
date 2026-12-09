@@ -3,6 +3,7 @@ import { Card } from '../components/Card';
 import { PageHeader } from '../components/PageHeader';
 import { Onboarding } from '../features/onboarding/Onboarding';
 import { PlanPage } from '../features/plan/PlanPage';
+import { ProgressPage } from '../features/progress/ProgressPage';
 import { TodayPage } from '../features/today/TodayPage';
 import { Shell } from './Shell';
 import { useStore } from './store';
@@ -34,7 +35,7 @@ export default function App() {
         <Route element={onboarded ? <Shell /> : <Navigate to="/welcome" replace />}>
           <Route path="/today" element={<TodayPage />} />
           <Route path="/plan" element={<PlanPage />} />
-          <Route path="/progress" element={<Placeholder title="Progress" />} />
+          <Route path="/progress" element={<ProgressPage />} />
           <Route path="/profile" element={<Placeholder title="Profile" />} />
         </Route>
         <Route path="*" element={<Navigate to={onboarded ? '/today' : '/welcome'} replace />} />
