@@ -125,7 +125,7 @@ function cellLabel(day: PlanDay, meal: Meal, index: RecipeIndex, date: string) {
 export function PlanGrid({ plan, index, targetKcal, meals, shake, onOpen }: GridProps) {
   const today = todayIso();
   return (
-    <div className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:grid-cols-[76px_repeat(7,minmax(0,1fr))] md:gap-2 md:overflow-visible md:px-0">
+    <div className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:grid-cols-[76px_repeat(7,minmax(0,1fr))] md:gap-2 md:overflow-visible md:px-0">
       {/* row labels (desktop) */}
       <div className="hidden md:flex md:flex-col md:gap-2" aria-hidden>
         <div className="h-12" />

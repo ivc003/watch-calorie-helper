@@ -122,7 +122,7 @@ export function ProgressPage() {
           />
         </Card>
 
-        <div className="grid gap-5 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+        <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
           <Card>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <SectionTitle className="mb-0">Actual vs projected</SectionTitle>

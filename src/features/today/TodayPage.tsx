@@ -99,8 +99,8 @@ export function TodayPage() {
         })}
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-        <div className="space-y-5">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div className="min-w-0 space-y-5">
           <Card className="flex flex-col items-center">
             <Ring
               size={240}
@@ -158,7 +158,7 @@ export function TodayPage() {
           </Card>
         </div>
 
-        <div className="space-y-5">
+        <div className="min-w-0 space-y-5">
           <Card>
             <SectionTitle>Calories by meal</SectionTitle>
             <div
