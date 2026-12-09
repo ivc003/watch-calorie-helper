@@ -113,6 +113,23 @@ const SHOTS: Shot[] = [
       await p.waitForTimeout(500);
     },
   },
+  {
+    name: 'plan-drag',
+    viewport: DESKTOP,
+    run: async (p) => {
+      await sampleAt(p, 'plan');
+      // pick up Tuesday's dinner and hold it over Thursday's dinner (mid-drag)
+      const cells = p.locator('[aria-roledescription^="meal card"]');
+      const from = await cells.nth(2).boundingBox();
+      const to = await cells.nth(10).boundingBox();
+      if (!from || !to) throw new Error('cells not found');
+      await p.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
+      await p.mouse.down();
+      await p.mouse.move(from.x + from.width / 2 + 20, from.y + from.height / 2 + 4, { steps: 4 });
+      await p.mouse.move(to.x + to.width / 2 - 10, to.y + to.height / 2 - 14, { steps: 12 });
+      await p.waitForTimeout(300);
+    },
+  },
   { name: 'progress-timeline', viewport: DESKTOP, run: (p) => sampleAt(p, 'progress') },
   {
     name: 'progress-actual',
