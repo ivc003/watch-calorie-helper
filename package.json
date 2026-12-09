@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "WATCH — Weight, Activity Tracker & Calorie Helper",
+  "description": "WATCH \u2014 Weight, Activity Tracker & Calorie Helper",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "screenshots": "npm run build && node --experimental-strip-types scripts/screenshots.ts"
   },
   "dependencies": {
     "lucide-react": "^1.89.0",
@@ -31,6 +32,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
+    "playwright": "^1.65.2",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "~5.9",
