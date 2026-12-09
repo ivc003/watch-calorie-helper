@@ -1139,6 +1139,1057 @@
     "Return the eggs to the brine, simmer 10 minutes, then cool and refrigerate in the liquid for at least 4 hours (overnight for deep marbling).",
     "Peel and eat cold or warm. They keep 4 days in the brine."
    ]
+  },
+  {
+   "id": "thai-omelette-rice",
+   "name": "Thai Omelette over Jasmine Rice",
+   "cuisine": "thai",
+   "meals": [
+    "breakfast",
+    "lunch"
+   ],
+   "servings": 1,
+   "timeMin": 15,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 1,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "egg",
+    "fish"
+   ],
+   "tags": [
+    "quick",
+    "street-food"
+   ],
+   "ingredientTags": [
+    "egg",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 496,
+    "protein": 18.6,
+    "carbs": 57.9,
+    "fat": 20.2,
+    "fiber": 1.5,
+    "sugar": 3.4,
+    "sodium": 830
+   },
+   "ingredients": [
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 large eggs",
+     "fdcId": 171287
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 6.0,
+     "display": "1 tsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Canola oil",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 185.0,
+     "display": "1 cup cooked jasmine rice",
+     "fdcId": 168878
+    },
+    {
+     "name": "Scallions",
+     "grams": 10.0,
+     "display": "1 scallion, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Cucumber",
+     "grams": 60.0,
+     "display": "a few cucumber slices",
+     "fdcId": 168409
+    },
+    {
+     "name": "Sriracha",
+     "grams": 10.0,
+     "display": "2 tsp sriracha",
+     "fdcId": 171186
+    }
+   ],
+   "steps": [
+    "Beat the eggs hard with the fish sauce and scallion until frothy.",
+    "Heat the oil in a small pan over high heat until shimmering, then pour the eggs in from a little height so they puff.",
+    "Cook 1 minute until the edges are crisp and lacy, flip, and cook 30 seconds more.",
+    "Slide over a mound of hot rice and serve with cucumber and sriracha."
+   ]
+  },
+  {
+   "id": "khao-tom-gai",
+   "name": "Khao Tom Gai (Thai Rice Soup)",
+   "cuisine": "thai",
+   "meals": [
+    "breakfast",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 35,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "fish"
+   ],
+   "tags": [
+    "comfort",
+    "one-pot"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "cilantro",
+    "rice"
+   ],
+   "perServing": {
+    "kcal": 359,
+    "protein": 29.6,
+    "carbs": 45.4,
+    "fat": 6.2,
+    "fiber": 1.0,
+    "sugar": 0.9,
+    "sodium": 604
+   },
+   "ingredients": [
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked jasmine rice",
+     "fdcId": 168878
+    },
+    {
+     "name": "Chicken broth, low-sodium",
+     "grams": 1200.0,
+     "display": "5 cups low-sodium broth",
+     "fdcId": 171609
+    },
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 340.0,
+     "display": "12 oz chicken breast, thinly sliced",
+     "fdcId": 171077
+    },
+    {
+     "name": "Garlic",
+     "grams": 15.0,
+     "display": "5 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Canola oil",
+     "grams": 7.0,
+     "display": "1½ tsp (for crispy garlic)",
+     "fdcId": 172336
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 15.0,
+     "display": "1-inch piece, julienned",
+     "fdcId": 169231
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 24.0,
+     "display": "4 tsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "small handful cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Scallions",
+     "grams": 20.0,
+     "display": "2 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "white pepper to taste",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Fry the garlic in the oil over low heat until pale gold and crisp. Scoop it out with the oil and set aside.",
+    "Bring the broth and ginger to a simmer, add the chicken, and poach for 4 minutes.",
+    "Stir in the rice and fish sauce and simmer 3 minutes so the grains swell but stay whole.",
+    "Ladle into bowls and top with crispy garlic, scallions, cilantro and white pepper."
+   ]
+  },
+  {
+   "id": "pad-krapow-gai",
+   "name": "Basil Chicken (Pad Krapow Gai)",
+   "cuisine": "thai",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 3,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "egg",
+    "fish",
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "quick",
+    "spicy",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "egg",
+    "rice",
+    "soy",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 615,
+    "protein": 46.7,
+    "carbs": 59.6,
+    "fat": 19.5,
+    "fiber": 1.3,
+    "sugar": 4.0,
+    "sodium": 1069
+   },
+   "ingredients": [
+    {
+     "name": "Chicken thigh, skinless",
+     "grams": 340.0,
+     "display": "12 oz chicken thigh, finely chopped",
+     "fdcId": 173627
+    },
+    {
+     "name": "Basil (Thai or sweet)",
+     "grams": 30.0,
+     "display": "1 packed cup Thai (holy) basil",
+     "fdcId": 172232
+    },
+    {
+     "name": "Garlic",
+     "grams": 15.0,
+     "display": "5 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Green chili",
+     "grams": 15.0,
+     "display": "3–5 bird's eye chilies",
+     "fdcId": 170497
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 16.0,
+     "display": "1 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 10.0,
+     "display": "2 tsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Sugar",
+     "grams": 6.0,
+     "display": "1½ tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Canola oil",
+     "grams": 14.0,
+     "display": "1 tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Egg",
+     "grams": 100.0,
+     "display": "2 eggs, fried",
+     "fdcId": 171287
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked jasmine rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Pound the garlic and chilies to a rough paste.",
+    "Heat the oil in a wok over high heat and fry the paste for 15 seconds, then add the chicken and stir-fry until no longer pink (3–4 minutes).",
+    "Add the soy sauce, fish sauce, sugar and 2 tbsp water and toss until glossy. Turn off the heat and fold in the basil until wilted.",
+    "Fry the eggs in the same pan until the edges are crisp. Serve the chicken over rice with an egg on top."
+   ]
+  },
+  {
+   "id": "tom-yum-shrimp",
+   "name": "Tom Yum Shrimp Soup",
+   "cuisine": "thai",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 3,
+   "timeMin": 30,
+   "difficulty": "easy",
+   "cost": 2,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
+   "tags": [
+    "spicy",
+    "low-fat",
+    "high-protein"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "mushroom",
+    "rice",
+    "seafood",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 362,
+    "protein": 35.1,
+    "carbs": 50.5,
+    "fat": 3.3,
+    "fiber": 2.7,
+    "sugar": 3.9,
+    "sodium": 1028
+   },
+   "ingredients": [
+    {
+     "name": "Shrimp, peeled",
+     "grams": 340.0,
+     "display": "12 oz shrimp, peeled",
+     "fdcId": 175179
+    },
+    {
+     "name": "Chicken broth, low-sodium",
+     "grams": 960.0,
+     "display": "4 cups low-sodium broth",
+     "fdcId": 171609
+    },
+    {
+     "name": "Lemongrass",
+     "grams": 40.0,
+     "display": "2 stalks, bruised and cut in lengths",
+     "fdcId": 168573
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 20.0,
+     "display": "1-inch ginger or galangal, sliced",
+     "fdcId": 169231
+    },
+    {
+     "name": "Shiitake mushrooms",
+     "grams": 150.0,
+     "display": "6 mushrooms, sliced",
+     "fdcId": 169242
+    },
+    {
+     "name": "Tomato",
+     "grams": 150.0,
+     "display": "1 large tomato, in wedges",
+     "fdcId": 170457
+    },
+    {
+     "name": "Lime juice",
+     "grams": 45.0,
+     "display": "3 tbsp lime juice",
+     "fdcId": 168156
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Green chili",
+     "grams": 10.0,
+     "display": "2–3 chilies, smashed",
+     "fdcId": 170497
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "cilantro to finish",
+     "fdcId": 169997
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 370.0,
+     "display": "2 cups cooked rice, to serve",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Simmer the broth with the lemongrass, ginger and chilies for 10 minutes to perfume it.",
+    "Add the mushrooms and tomato and simmer 3 minutes.",
+    "Drop in the shrimp and cook just until pink and curled, about 2 minutes.",
+    "Off the heat, stir in the fish sauce and lime juice. Taste: it should be sour, salty and hot. Top with cilantro and serve with rice on the side."
+   ]
+  },
+  {
+   "id": "green-curry-vegetables",
+   "name": "Green Curry with Vegetables and Tofu",
+   "cuisine": "thai",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 4,
+   "timeMin": 35,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 2,
+   "diet": {
+    "vegan": true,
+    "vegetarian": true,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "one-pot",
+    "meal-prep"
+   ],
+   "ingredientTags": [
+    "cilantro",
+    "coconut",
+    "eggplant",
+    "rice",
+    "soy",
+    "spicy",
+    "tofu"
+   ],
+   "perServing": {
+    "kcal": 600,
+    "protein": 25.6,
+    "carbs": 59.2,
+    "fat": 32.6,
+    "fiber": 6.9,
+    "sugar": 7.5,
+    "sodium": 256
+   },
+   "ingredients": [
+    {
+     "name": "Firm tofu",
+     "grams": 400.0,
+     "display": "14 oz firm tofu, cubed",
+     "fdcId": 172475
+    },
+    {
+     "name": "Coconut milk, canned",
+     "grams": 400.0,
+     "display": "1 can (13.5 oz) coconut milk",
+     "fdcId": 170173
+    },
+    {
+     "name": "Eggplant",
+     "grams": 250.0,
+     "display": "1 small eggplant, cubed",
+     "fdcId": 169228
+    },
+    {
+     "name": "Red bell pepper",
+     "grams": 150.0,
+     "display": "1 red bell pepper, sliced",
+     "fdcId": 170108
+    },
+    {
+     "name": "Green beans",
+     "grams": 150.0,
+     "display": "1 cup green beans, cut",
+     "fdcId": 169961
+    },
+    {
+     "name": "Green chili",
+     "grams": 20.0,
+     "display": "4 green chilies",
+     "fdcId": 170497
+    },
+    {
+     "name": "Lemongrass",
+     "grams": 20.0,
+     "display": "1 stalk, minced",
+     "fdcId": 168573
+    },
+    {
+     "name": "Garlic",
+     "grams": 12.0,
+     "display": "4 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Fresh ginger",
+     "grams": 12.0,
+     "display": "1 tbsp",
+     "fdcId": 169231
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "handful cilantro (stems and leaves)",
+     "fdcId": 169997
+    },
+    {
+     "name": "Basil (Thai or sweet)",
+     "grams": 15.0,
+     "display": "handful Thai basil",
+     "fdcId": 172232
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 16.0,
+     "display": "1 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 8.0,
+     "display": "2 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Lime juice",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Canola oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 555.0,
+     "display": "3 cups cooked rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Blend the chilies, lemongrass, garlic, ginger and cilantro with 2 tbsp of the coconut milk into a green paste.",
+    "Fry the paste in the oil for 2 minutes until fragrant. Add the rest of the coconut milk and ½ cup water and bring to a simmer.",
+    "Add the eggplant and simmer 8 minutes, then the green beans, bell pepper and tofu for 5 minutes more.",
+    "Season with soy sauce, sugar and lime juice, fold in the basil, and serve over rice."
+   ]
+  },
+  {
+   "id": "larb-gai-lettuce-cups",
+   "name": "Larb Gai Lettuce Cups",
+   "cuisine": "thai",
+   "meals": [
+    "lunch",
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 20,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 2,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "fish"
+   ],
+   "tags": [
+    "high-protein",
+    "fresh"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "cilantro",
+    "rice",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 431,
+    "protein": 43.9,
+    "carbs": 42.5,
+    "fat": 8.8,
+    "fiber": 3.9,
+    "sugar": 3.9,
+    "sodium": 681
+   },
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 340.0,
+     "display": "12 oz chicken breast, minced",
+     "fdcId": 171077
+    },
+    {
+     "name": "White rice, uncooked",
+     "grams": 15.0,
+     "display": "1 tbsp uncooked rice, toasted and ground",
+     "fdcId": 168877
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 15.0,
+     "display": "1 tbsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Onion",
+     "grams": 50.0,
+     "display": "1 shallot, thinly sliced",
+     "fdcId": 170000
+    },
+    {
+     "name": "Scallions",
+     "grams": 30.0,
+     "display": "3 scallions, sliced",
+     "fdcId": 170005
+    },
+    {
+     "name": "Mint",
+     "grams": 10.0,
+     "display": "handful mint leaves",
+     "fdcId": 173475
+    },
+    {
+     "name": "Cilantro",
+     "grams": 10.0,
+     "display": "handful cilantro",
+     "fdcId": 169997
+    },
+    {
+     "name": "Red chili flakes / cayenne",
+     "grams": 2.0,
+     "display": "½ tsp chili flakes",
+     "fdcId": 170932
+    },
+    {
+     "name": "Canola oil",
+     "grams": 7.0,
+     "display": "1½ tsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Romaine lettuce",
+     "grams": 150.0,
+     "display": "1 head little gem or romaine",
+     "fdcId": 169247
+    },
+    {
+     "name": "Cucumber",
+     "grams": 100.0,
+     "display": "½ cucumber, sliced",
+     "fdcId": 168409
+    },
+    {
+     "name": "Jasmine rice, cooked",
+     "grams": 185.0,
+     "display": "1 cup cooked jasmine or sticky rice",
+     "fdcId": 168878
+    }
+   ],
+   "steps": [
+    "Toast the raw rice in a dry pan until deep golden, then grind it to a coarse powder.",
+    "Cook the minced chicken in the oil with 2 tbsp water, breaking it up, until just cooked (5 minutes).",
+    "Off the heat, stir in the lime juice, fish sauce, chili flakes, shallot and scallions.",
+    "Fold in the herbs and half the toasted rice powder. Spoon into lettuce leaves, sprinkle with the rest of the powder, and serve with cucumber and rice."
+   ]
+  },
+  {
+   "id": "green-papaya-salad",
+   "name": "Green Papaya Salad with Shrimp",
+   "cuisine": "thai",
+   "meals": [
+    "lunch"
+   ],
+   "servings": 2,
+   "timeMin": 15,
+   "difficulty": "easy",
+   "cost": 1,
+   "spice": 3,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "fish",
+    "peanut",
+    "shellfish"
+   ],
+   "tags": [
+    "no-cook",
+    "fresh",
+    "spicy"
+   ],
+   "ingredientTags": [
+    "peanut",
+    "seafood",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 314,
+    "protein": 26.5,
+    "carbs": 38.0,
+    "fat": 8.7,
+    "fiber": 6.3,
+    "sugar": 25.6,
+    "sodium": 927
+   },
+   "ingredients": [
+    {
+     "name": "Green papaya",
+     "grams": 400.0,
+     "display": "1 small green papaya, shredded",
+     "fdcId": 169926
+    },
+    {
+     "name": "Shrimp, peeled",
+     "grams": 200.0,
+     "display": "7 oz shrimp, grilled or poached",
+     "fdcId": 175179
+    },
+    {
+     "name": "Tomato",
+     "grams": 100.0,
+     "display": "8 cherry tomatoes, halved",
+     "fdcId": 170457
+    },
+    {
+     "name": "Green beans",
+     "grams": 60.0,
+     "display": "handful long beans, in 2-inch lengths",
+     "fdcId": 169961
+    },
+    {
+     "name": "Garlic",
+     "grams": 6.0,
+     "display": "2 cloves",
+     "fdcId": 169230
+    },
+    {
+     "name": "Green chili",
+     "grams": 10.0,
+     "display": "2 bird's eye chilies",
+     "fdcId": 170497
+    },
+    {
+     "name": "Lime juice",
+     "grams": 30.0,
+     "display": "2 tbsp",
+     "fdcId": 168156
+    },
+    {
+     "name": "Fish sauce",
+     "grams": 20.0,
+     "display": "4 tsp",
+     "fdcId": 174531
+    },
+    {
+     "name": "Sugar",
+     "grams": 12.0,
+     "display": "1 tbsp (or palm sugar)",
+     "fdcId": 169655
+    },
+    {
+     "name": "Roasted peanuts",
+     "grams": 30.0,
+     "display": "3 tbsp roasted peanuts",
+     "fdcId": 173806
+    }
+   ],
+   "steps": [
+    "Pound the garlic and chilies in a large mortar (or mash in a bowl).",
+    "Add the beans and tomatoes and bruise lightly, then the sugar, fish sauce and lime juice. Stir until the sugar dissolves.",
+    "Add the shredded papaya and pound-toss for a minute so it soaks up the dressing.",
+    "Top with the shrimp and peanuts and eat right away."
+   ]
+  },
+  {
+   "id": "pad-see-ew",
+   "name": "Lighter Pad See Ew",
+   "cuisine": "thai",
+   "meals": [
+    "dinner"
+   ],
+   "servings": 2,
+   "timeMin": 25,
+   "difficulty": "medium",
+   "cost": 1,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": false
+   },
+   "allergens": [
+    "egg",
+    "gluten",
+    "soy"
+   ],
+   "tags": [
+    "noodles"
+   ],
+   "ingredientTags": [
+    "chicken",
+    "egg",
+    "noodles",
+    "soy"
+   ],
+   "perServing": {
+    "kcal": 546,
+    "protein": 36.5,
+    "carbs": 61.6,
+    "fat": 16.7,
+    "fiber": 5.0,
+    "sugar": 6.0,
+    "sodium": 1037
+   },
+   "ingredients": [
+    {
+     "name": "Rice noodles, cooked",
+     "grams": 400.0,
+     "display": "8 oz wide rice noodles, softened",
+     "fdcId": 168914
+    },
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 225.0,
+     "display": "8 oz chicken breast, thinly sliced",
+     "fdcId": 171077
+    },
+    {
+     "name": "Broccoli",
+     "grams": 200.0,
+     "display": "2 cups Chinese broccoli or broccoli",
+     "fdcId": 170379
+    },
+    {
+     "name": "Egg",
+     "grams": 50.0,
+     "display": "1 large egg",
+     "fdcId": 171287
+    },
+    {
+     "name": "Garlic",
+     "grams": 10.0,
+     "display": "3 cloves, minced",
+     "fdcId": 169230
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 32.0,
+     "display": "2 tbsp",
+     "fdcId": 174277
+    },
+    {
+     "name": "Sugar",
+     "grams": 8.0,
+     "display": "2 tsp",
+     "fdcId": 169655
+    },
+    {
+     "name": "Canola oil",
+     "grams": 21.0,
+     "display": "1½ tbsp",
+     "fdcId": 172336
+    },
+    {
+     "name": "Black pepper",
+     "grams": 1.0,
+     "display": "plenty of pepper",
+     "fdcId": 170931
+    }
+   ],
+   "steps": [
+    "Stir together the soy sauce and sugar.",
+    "Heat 1 tbsp oil in a wok over high heat. Stir-fry the garlic and chicken until opaque, then add the broccoli and a splash of water for 1 minute.",
+    "Push everything aside, add the remaining oil and the noodles, and let them sit untouched for 30 seconds to char.",
+    "Pour over the sauce, toss, then crack in the egg and scramble it through. Finish with pepper."
+   ]
+  },
+  {
+   "id": "fresh-spring-rolls",
+   "name": "Fresh Shrimp Spring Rolls with Peanut Dip",
+   "cuisine": "thai",
+   "meals": [
+    "snack",
+    "lunch"
+   ],
+   "servings": 4,
+   "timeMin": 30,
+   "difficulty": "medium",
+   "cost": 2,
+   "spice": 0,
+   "diet": {
+    "vegan": false,
+    "vegetarian": false,
+    "pescatarian": true
+   },
+   "allergens": [
+    "gluten",
+    "peanut",
+    "shellfish",
+    "soy"
+   ],
+   "tags": [
+    "no-cook",
+    "fresh"
+   ],
+   "ingredientTags": [
+    "noodles",
+    "peanut",
+    "seafood",
+    "soy",
+    "spicy"
+   ],
+   "perServing": {
+    "kcal": 228,
+    "protein": 14.8,
+    "carbs": 32.1,
+    "fat": 4.9,
+    "fiber": 2.6,
+    "sugar": 3.7,
+    "sodium": 331
+   },
+   "ingredients": [
+    {
+     "name": "Rice paper wrappers",
+     "grams": 80.0,
+     "display": "8 rice-paper wrappers",
+     "fdcId": 169714
+    },
+    {
+     "name": "Shrimp, peeled",
+     "grams": 200.0,
+     "display": "7 oz cooked shrimp, halved",
+     "fdcId": 175179
+    },
+    {
+     "name": "Rice noodles, cooked",
+     "grams": 150.0,
+     "display": "2 oz thin rice noodles, cooked",
+     "fdcId": 168914
+    },
+    {
+     "name": "Romaine lettuce",
+     "grams": 80.0,
+     "display": "8 lettuce leaves",
+     "fdcId": 169247
+    },
+    {
+     "name": "Carrot",
+     "grams": 80.0,
+     "display": "1 carrot, julienned",
+     "fdcId": 170393
+    },
+    {
+     "name": "Cucumber",
+     "grams": 80.0,
+     "display": "½ cucumber, julienned",
+     "fdcId": 168409
+    },
+    {
+     "name": "Mint",
+     "grams": 10.0,
+     "display": "mint leaves",
+     "fdcId": 173475
+    },
+    {
+     "name": "Basil (Thai or sweet)",
+     "grams": 10.0,
+     "display": "Thai basil leaves",
+     "fdcId": 172232
+    },
+    {
+     "name": "Peanut butter",
+     "grams": 32.0,
+     "display": "2 tbsp peanut butter (dip)",
+     "fdcId": 172470
+    },
+    {
+     "name": "Soy sauce",
+     "grams": 16.0,
+     "display": "1 tbsp (dip)",
+     "fdcId": 174277
+    },
+    {
+     "name": "Lime juice",
+     "grams": 15.0,
+     "display": "1 tbsp (dip)",
+     "fdcId": 168156
+    },
+    {
+     "name": "Sriracha",
+     "grams": 5.0,
+     "display": "1 tsp (dip)",
+     "fdcId": 171186
+    },
+    {
+     "name": "Sugar",
+     "grams": 4.0,
+     "display": "1 tsp (dip)",
+     "fdcId": 169655
+    }
+   ],
+   "steps": [
+    "Whisk the peanut butter, soy sauce, lime juice, sriracha, sugar and 3 tbsp warm water into a smooth dip.",
+    "Dip one wrapper in warm water for 5 seconds and lay it on a damp board.",
+    "Line up shrimp halves, then lettuce, noodles, vegetables and herbs on the lower third. Fold the sides in and roll up tightly.",
+    "Repeat with the rest. Serve two rolls per person with the dip."
+   ]
   }
  ]
 }

@@ -1,0 +1,253 @@
+# Thai recipes: original WATCH versions. Grams are edible-portion weights (rice cooked, meat raw).
+
+- id: thai-omelette-rice
+  name: Thai Omelette over Jasmine Rice
+  cuisine: thai
+  meals: [breakfast, lunch]
+  servings: 1
+  time_min: 15
+  difficulty: easy
+  cost: 1
+  spice: 1
+  tags: [quick, street-food]
+  ingredients:
+    - { item: egg, grams: 100, display: "2 large eggs" }
+    - { item: fish_sauce, grams: 6, display: "1 tsp" }
+    - { item: canola_oil, grams: 10, display: "2 tsp" }
+    - { item: jasmine_rice_cooked, grams: 185, display: "1 cup cooked jasmine rice" }
+    - { item: scallion, grams: 10, display: "1 scallion, sliced" }
+    - { item: cucumber, grams: 60, display: "a few cucumber slices" }
+    - { item: sriracha, grams: 10, display: "2 tsp sriracha" }
+  steps:
+    - "Beat the eggs hard with the fish sauce and scallion until frothy."
+    - "Heat the oil in a small pan over high heat until shimmering, then pour the eggs in from a little height so they puff."
+    - "Cook 1 minute until the edges are crisp and lacy, flip, and cook 30 seconds more."
+    - "Slide over a mound of hot rice and serve with cucumber and sriracha."
+
+- id: khao-tom-gai
+  name: Khao Tom Gai (Thai Rice Soup)
+  cuisine: thai
+  meals: [breakfast, dinner]
+  servings: 4
+  time_min: 35
+  difficulty: easy
+  cost: 1
+  spice: 0
+  tags: [comfort, one-pot]
+  ingredients:
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked jasmine rice" }
+    - { item: chicken_broth, grams: 1200, display: "5 cups low-sodium broth" }
+    - { item: chicken_breast, grams: 340, display: "12 oz chicken breast, thinly sliced" }
+    - { item: garlic, grams: 15, display: "5 cloves, minced" }
+    - { item: canola_oil, grams: 7, display: "1½ tsp (for crispy garlic)" }
+    - { item: ginger, grams: 15, display: "1-inch piece, julienned" }
+    - { item: fish_sauce, grams: 24, display: "4 tsp" }
+    - { item: cilantro, grams: 10, display: "small handful cilantro" }
+    - { item: scallion, grams: 20, display: "2 scallions, sliced" }
+    - { item: black_pepper, grams: 1, display: "white pepper to taste" }
+  steps:
+    - "Fry the garlic in the oil over low heat until pale gold and crisp. Scoop it out with the oil and set aside."
+    - "Bring the broth and ginger to a simmer, add the chicken, and poach for 4 minutes."
+    - "Stir in the rice and fish sauce and simmer 3 minutes so the grains swell but stay whole."
+    - "Ladle into bowls and top with crispy garlic, scallions, cilantro and white pepper."
+
+- id: pad-krapow-gai
+  name: Basil Chicken (Pad Krapow Gai)
+  cuisine: thai
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 3
+  tags: [quick, spicy, high-protein]
+  ingredients:
+    - { item: chicken_thigh, grams: 340, display: "12 oz chicken thigh, finely chopped" }
+    - { item: basil, grams: 30, display: "1 packed cup Thai (holy) basil" }
+    - { item: garlic, grams: 15, display: "5 cloves" }
+    - { item: green_chili, grams: 15, display: "3–5 bird's eye chilies" }
+    - { item: soy_sauce, grams: 16, display: "1 tbsp" }
+    - { item: fish_sauce, grams: 10, display: "2 tsp" }
+    - { item: sugar, grams: 6, display: "1½ tsp" }
+    - { item: canola_oil, grams: 14, display: "1 tbsp" }
+    - { item: egg, grams: 100, display: "2 eggs, fried" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked jasmine rice" }
+  steps:
+    - "Pound the garlic and chilies to a rough paste."
+    - "Heat the oil in a wok over high heat and fry the paste for 15 seconds, then add the chicken and stir-fry until no longer pink (3–4 minutes)."
+    - "Add the soy sauce, fish sauce, sugar and 2 tbsp water and toss until glossy. Turn off the heat and fold in the basil until wilted."
+    - "Fry the eggs in the same pan until the edges are crisp. Serve the chicken over rice with an egg on top."
+
+- id: tom-yum-shrimp
+  name: Tom Yum Shrimp Soup
+  cuisine: thai
+  meals: [lunch, dinner]
+  servings: 3
+  time_min: 30
+  difficulty: easy
+  cost: 2
+  spice: 2
+  tags: [spicy, low-fat, high-protein]
+  ingredients:
+    - { item: shrimp, grams: 340, display: "12 oz shrimp, peeled" }
+    - { item: chicken_broth, grams: 960, display: "4 cups low-sodium broth" }
+    - { item: lemongrass, grams: 40, display: "2 stalks, bruised and cut in lengths" }
+    - { item: ginger, grams: 20, display: "1-inch ginger or galangal, sliced" }
+    - { item: shiitake, grams: 150, display: "6 mushrooms, sliced" }
+    - { item: tomato, grams: 150, display: "1 large tomato, in wedges" }
+    - { item: lime_juice, grams: 45, display: "3 tbsp lime juice" }
+    - { item: fish_sauce, grams: 30, display: "2 tbsp" }
+    - { item: green_chili, grams: 10, display: "2–3 chilies, smashed" }
+    - { item: cilantro, grams: 10, display: "cilantro to finish" }
+    - { item: jasmine_rice_cooked, grams: 370, display: "2 cups cooked rice, to serve" }
+  steps:
+    - "Simmer the broth with the lemongrass, ginger and chilies for 10 minutes to perfume it."
+    - "Add the mushrooms and tomato and simmer 3 minutes."
+    - "Drop in the shrimp and cook just until pink and curled, about 2 minutes."
+    - "Off the heat, stir in the fish sauce and lime juice. Taste: it should be sour, salty and hot. Top with cilantro and serve with rice on the side."
+
+- id: green-curry-vegetables
+  name: Green Curry with Vegetables and Tofu
+  cuisine: thai
+  meals: [lunch, dinner]
+  servings: 4
+  time_min: 35
+  difficulty: medium
+  cost: 2
+  spice: 2
+  tags: [one-pot, meal-prep]
+  ingredients:
+    - { item: firm_tofu, grams: 400, display: "14 oz firm tofu, cubed" }
+    - { item: coconut_milk, grams: 400, display: "1 can (13.5 oz) coconut milk" }
+    - { item: eggplant, grams: 250, display: "1 small eggplant, cubed" }
+    - { item: bell_pepper, grams: 150, display: "1 red bell pepper, sliced" }
+    - { item: green_beans, grams: 150, display: "1 cup green beans, cut" }
+    - { item: green_chili, grams: 20, display: "4 green chilies" }
+    - { item: lemongrass, grams: 20, display: "1 stalk, minced" }
+    - { item: garlic, grams: 12, display: "4 cloves" }
+    - { item: ginger, grams: 12, display: "1 tbsp" }
+    - { item: cilantro, grams: 10, display: "handful cilantro (stems and leaves)" }
+    - { item: basil, grams: 15, display: "handful Thai basil" }
+    - { item: soy_sauce, grams: 16, display: "1 tbsp" }
+    - { item: sugar, grams: 8, display: "2 tsp" }
+    - { item: lime_juice, grams: 15, display: "1 tbsp" }
+    - { item: canola_oil, grams: 7, display: "1½ tsp" }
+    - { item: jasmine_rice_cooked, grams: 555, display: "3 cups cooked rice" }
+  steps:
+    - "Blend the chilies, lemongrass, garlic, ginger and cilantro with 2 tbsp of the coconut milk into a green paste."
+    - "Fry the paste in the oil for 2 minutes until fragrant. Add the rest of the coconut milk and ½ cup water and bring to a simmer."
+    - "Add the eggplant and simmer 8 minutes, then the green beans, bell pepper and tofu for 5 minutes more."
+    - "Season with soy sauce, sugar and lime juice, fold in the basil, and serve over rice."
+
+- id: larb-gai-lettuce-cups
+  name: Larb Gai Lettuce Cups
+  cuisine: thai
+  meals: [lunch, dinner]
+  servings: 2
+  time_min: 20
+  difficulty: easy
+  cost: 1
+  spice: 2
+  tags: [high-protein, fresh]
+  ingredients:
+    - { item: chicken_breast, grams: 340, display: "12 oz chicken breast, minced" }
+    - { item: white_rice_raw, grams: 15, display: "1 tbsp uncooked rice, toasted and ground" }
+    - { item: lime_juice, grams: 30, display: "2 tbsp" }
+    - { item: fish_sauce, grams: 15, display: "1 tbsp" }
+    - { item: onion, grams: 50, display: "1 shallot, thinly sliced" }
+    - { item: scallion, grams: 30, display: "3 scallions, sliced" }
+    - { item: mint, grams: 10, display: "handful mint leaves" }
+    - { item: cilantro, grams: 10, display: "handful cilantro" }
+    - { item: cayenne, grams: 2, display: "½ tsp chili flakes" }
+    - { item: canola_oil, grams: 7, display: "1½ tsp" }
+    - { item: lettuce, grams: 150, display: "1 head little gem or romaine" }
+    - { item: cucumber, grams: 100, display: "½ cucumber, sliced" }
+    - { item: jasmine_rice_cooked, grams: 185, display: "1 cup cooked jasmine or sticky rice" }
+  steps:
+    - "Toast the raw rice in a dry pan until deep golden, then grind it to a coarse powder."
+    - "Cook the minced chicken in the oil with 2 tbsp water, breaking it up, until just cooked (5 minutes)."
+    - "Off the heat, stir in the lime juice, fish sauce, chili flakes, shallot and scallions."
+    - "Fold in the herbs and half the toasted rice powder. Spoon into lettuce leaves, sprinkle with the rest of the powder, and serve with cucumber and rice."
+
+- id: green-papaya-salad
+  name: Green Papaya Salad with Shrimp
+  cuisine: thai
+  meals: [lunch]
+  servings: 2
+  time_min: 15
+  difficulty: easy
+  cost: 1
+  spice: 3
+  tags: [no-cook, fresh, spicy]
+  ingredients:
+    - { item: papaya, grams: 400, display: "1 small green papaya, shredded" }
+    - { item: shrimp, grams: 200, display: "7 oz shrimp, grilled or poached" }
+    - { item: tomato, grams: 100, display: "8 cherry tomatoes, halved" }
+    - { item: green_beans, grams: 60, display: "handful long beans, in 2-inch lengths" }
+    - { item: garlic, grams: 6, display: "2 cloves" }
+    - { item: green_chili, grams: 10, display: "2 bird's eye chilies" }
+    - { item: lime_juice, grams: 30, display: "2 tbsp" }
+    - { item: fish_sauce, grams: 20, display: "4 tsp" }
+    - { item: sugar, grams: 12, display: "1 tbsp (or palm sugar)" }
+    - { item: peanuts, grams: 30, display: "3 tbsp roasted peanuts" }
+  steps:
+    - "Pound the garlic and chilies in a large mortar (or mash in a bowl)."
+    - "Add the beans and tomatoes and bruise lightly, then the sugar, fish sauce and lime juice. Stir until the sugar dissolves."
+    - "Add the shredded papaya and pound-toss for a minute so it soaks up the dressing."
+    - "Top with the shrimp and peanuts and eat right away."
+
+- id: pad-see-ew
+  name: Lighter Pad See Ew
+  cuisine: thai
+  meals: [dinner]
+  servings: 2
+  time_min: 25
+  difficulty: medium
+  cost: 1
+  spice: 0
+  tags: [noodles]
+  ingredients:
+    - { item: rice_noodles_cooked, grams: 400, display: "8 oz wide rice noodles, softened" }
+    - { item: chicken_breast, grams: 225, display: "8 oz chicken breast, thinly sliced" }
+    - { item: broccoli, grams: 200, display: "2 cups Chinese broccoli or broccoli" }
+    - { item: egg, grams: 50, display: "1 large egg" }
+    - { item: garlic, grams: 10, display: "3 cloves, minced" }
+    - { item: soy_sauce, grams: 32, display: "2 tbsp" }
+    - { item: sugar, grams: 8, display: "2 tsp" }
+    - { item: canola_oil, grams: 21, display: "1½ tbsp" }
+    - { item: black_pepper, grams: 1, display: "plenty of pepper" }
+  steps:
+    - "Stir together the soy sauce and sugar."
+    - "Heat 1 tbsp oil in a wok over high heat. Stir-fry the garlic and chicken until opaque, then add the broccoli and a splash of water for 1 minute."
+    - "Push everything aside, add the remaining oil and the noodles, and let them sit untouched for 30 seconds to char."
+    - "Pour over the sauce, toss, then crack in the egg and scramble it through. Finish with pepper."
+
+- id: fresh-spring-rolls
+  name: Fresh Shrimp Spring Rolls with Peanut Dip
+  cuisine: thai
+  meals: [snack, lunch]
+  servings: 4
+  time_min: 30
+  difficulty: medium
+  cost: 2
+  spice: 0
+  tags: [no-cook, fresh]
+  ingredients:
+    - { item: rice_paper, grams: 80, display: "8 rice-paper wrappers" }
+    - { item: shrimp, grams: 200, display: "7 oz cooked shrimp, halved" }
+    - { item: rice_noodles_cooked, grams: 150, display: "2 oz thin rice noodles, cooked" }
+    - { item: lettuce, grams: 80, display: "8 lettuce leaves" }
+    - { item: carrot, grams: 80, display: "1 carrot, julienned" }
+    - { item: cucumber, grams: 80, display: "½ cucumber, julienned" }
+    - { item: mint, grams: 10, display: "mint leaves" }
+    - { item: basil, grams: 10, display: "Thai basil leaves" }
+    - { item: peanut_butter, grams: 32, display: "2 tbsp peanut butter (dip)" }
+    - { item: soy_sauce, grams: 16, display: "1 tbsp (dip)" }
+    - { item: lime_juice, grams: 15, display: "1 tbsp (dip)" }
+    - { item: sriracha, grams: 5, display: "1 tsp (dip)" }
+    - { item: sugar, grams: 4, display: "1 tsp (dip)" }
+  steps:
+    - "Whisk the peanut butter, soy sauce, lime juice, sriracha, sugar and 3 tbsp warm water into a smooth dip."
+    - "Dip one wrapper in warm water for 5 seconds and lay it on a damp board."
+    - "Line up shrimp halves, then lettuce, noodles, vegetables and herbs on the lower third. Fold the sides in and roll up tightly."
+    - "Repeat with the rest. Serve two rolls per person with the dip."
